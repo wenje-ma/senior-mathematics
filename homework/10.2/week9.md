@@ -1,81 +1,124 @@
 # week9
 
-## 习题 5.3 | 5.3 诱导公式
+## 练习 | 8.6 空间直线、平面的垂直 (直线与平面垂直的性质)
 
-10. 借助单位圆, 还可以建立角的终边之间的哪些特殊位置关系? 由此还能得到三角函数值之间的哪些恒等关系?
+4. 求证: 垂直于同一条直线的两个平面互相平行. (提示: 过这条直线作平面与这两个平面相交, 则它们的交线平行.)
 
-## 练习 | 5.4 三角函数的图象与性质 (周期性、奇偶性)
+## 练习 | 8.6 空间直线、平面的垂直 (平面与平面垂直的判定)
 
-1. 等式 $\sin\left(\frac{\pi}{6}+\frac{2}{3}\pi\right)=\sin\frac{\pi}{6}$ 是否成立? 如果这个等式成立, 能否说 $\frac{2}{3}\pi$ 是正弦函数 $y=\sin x$, $x\in\mathbf{R}$ 的一个周期? 为什么?
+1. 如图, 检查工件的相邻两个 (平) 面是否垂直时, 只要用曲尺的一边紧靠在工件的一个面上, 另一边在工件的另一个面上转动, 观察尺边和这个面是否密合就可以了. 这是为什么?
+(图: 木块直角处放置曲尺, 曲尺两臂分别贴合两面)
 
-2. 求下列函数的周期, 并借助信息技术画出下列函数的图象进行检验:
-(1) $y=\sin\frac{3}{4}x$, $x\in\mathbf{R}$; (2) $y=\cos4x$, $x\in\mathbf{R}$;
-(3) $y=\frac{1}{2}\cos\left(2x-\frac{\pi}{3}\right)$, $x\in\mathbf{R}$; (4) $y=\sin\left(\frac{1}{3}x+\frac{\pi}{4}\right)$, $x\in\mathbf{R}$.
+2. 已知直线 $a$, $b$ 与平面 $\alpha$, $\beta$, $\gamma$, 能使 $\alpha\perp\beta$ 的充分条件是（  ）.
+(A) $\alpha\perp\gamma$, $\beta\perp\gamma$ (B) $a\cap\beta=a$, $b\perp a$, $b\subset\beta$
+(C) $a\parallel\beta$, $a\parallel\alpha$ (D) $a\parallel\alpha$, $a\perp\beta$
 
-3. 下列函数中, 哪些是奇函数? 哪些是偶函数?
-(1) $y=2\sin x$; (2) $y=1-\cos x$; (3) $y=x+\sin x$; (4) $y=-\sin x\cos x$.
+3. 如图, $AB\perp$ 平面 $BCD$, $BC\perp CD$, 你能发现哪些平面互相垂直? 为什么?
+(图: 三棱锥 $A-BCD$, $AB$ 垂直底面 $BCD$, 底面 $BC\perp CD$; 另一幅正三棱柱 $ABC-A'B'C'$ 中截面 $BDC'$ 标底纹)
 
-4. 设函数 $f(x)\,(x\in\mathbf{R})$ 是以 2 为最小正周期的周期函数, 且当 $x\in[0,2)$ 时, $f(x)=(x-1)^2$. 求 $f(3)$, $f\left(\frac{7}{2}\right)$ 的值.
+4. 如图, 在正三棱柱 $ABC-A'B'C'$ 中, $D$ 为棱 $AC$ 的中点. 求证: 平面 $BDC'\perp$ 平面 $ACC'A'$.
+(图: 正三棱柱 $ABC-A'B'C'$, $AC$ 中点 $D$, 截面 $BDC'$ 标蓝)
 
-## 练习 | 5.4 三角函数的图象与性质 (单调性与最值)
+## 练习 | 8.6 空间直线、平面的垂直 (平面与平面垂直的性质)
 
-1. 观察正弦曲线和余弦曲线, 写出满足下列条件的 $x$ 所在的区间:
-(1) $\sin x>0$; (2) $\sin x<0$; (3) $\cos x>0$; (4) $\cos x<0$.
+1. 判断下列命题是否正确, 正确的在括号内画 "$\checkmark$", 错误的画 "$\times$".
+(1) 如果平面 $\alpha\perp$ 平面 $\beta$, 那么平面 $\alpha$ 内所有直线都垂直于平面 $\beta$. ( )
+(2) 如果平面 $\alpha\perp$ 平面 $\beta$, 那么平面 $\alpha$ 内一定存在直线平行于平面 $\beta$. ( )
+(3) 如果平面 $\alpha$ 不垂直于平面 $\beta$, 那么平面 $\alpha$ 内一定不存在直线垂直于平面 $\beta$. ( )
 
-2. 求使下列函数取得最大值、最小值的自变量的集合, 并求出最大值、最小值.
-(1) $y=2\sin x$, $x\in\mathbf{R}$; (2) $y=2-\cos\frac{x}{3}$, $x\in\mathbf{R}$.
+2. 若平面 $\alpha\perp$ 平面 $\beta$, 且 $\alpha\cap\beta=l$, 则下列命题中正确的个数是（  ）.
+(1) 平面 $\alpha$ 内的直线必垂直于平面 $\beta$ 内的任意一条直线.
+(2) 平面 $\alpha$ 内的已知直线必垂直于平面 $\beta$ 内的无数条直线.
+(3) 平面 $\alpha$ 内的任一条直线必垂直于平面 $\beta$.
+(4) 过平面 $\alpha$ 内任意一点作交线 $l$ 的垂线, 则此垂线必垂直于平面 $\beta$.
+(A) 3 (B) 2 (C) 1 (D) 0
 
-3. 下列关于函数 $y=4\sin x$, $x\in[0,2\pi]$ 的单调性的叙述, 正确的是（  ）.
-(A) 在 $[0,\pi]$ 上单调递增, 在 $[\pi,2\pi]$ 上单调递减
-(B) 在 $\left[0,\frac{\pi}{2}\right]$ 上单调递增, 在 $\left[\frac{3\pi}{2},2\pi\right]$ 上单调递减
-(C) 在 $\left[0,\frac{\pi}{2}\right]$ 及 $\left[\frac{3\pi}{2},2\pi\right]$ 上单调递增, 在 $\left[\frac{\pi}{2},\frac{3\pi}{2}\right]$ 上单调递减
-(D) 在 $\left[\frac{\pi}{2},\frac{3\pi}{2}\right]$ 上单调递增, 在 $\left[0,\frac{\pi}{2}\right]$ 及 $\left[\frac{3\pi}{2},2\pi\right]$ 上单调递减
+3. 已知 $\alpha$, $\beta$ 是两个不同的平面, $m$ 为平面 $\alpha$ 内的一条直线, 则 "$a\perp\beta$" 是 "$m\perp\beta$" 的（  ）.
+(A) 充分不必要条件 (B) 必要不充分条件
+(C) 充要条件 (D) 既不充分也不必要条件
 
-4. 不通过求值, 比较下列各组中两个三角函数值的大小:
-(1) $\cos\frac{2}{7}\pi$ 与 $\cos\left(-\frac{3\pi}{5}\right)$; (2) $\sin250^\circ$ 与 $\sin260^\circ$.
+4. 已知平面 $\alpha$, $\beta$, 直线 $a$, 且 $\alpha\perp\beta$, $\alpha\cap\beta=AB$, $a\parallel\alpha$, $a\perp AB$, 判断直线 $a$ 与平面 $\beta$ 的位置关系, 并说明理由.
 
-5. 求函数 $y=3\sin\left(2x+\frac{\pi}{4}\right)$, $x\in[0,\pi]$ 的单调递减区间.
-
-## 练习 | 5.4 三角函数的图象与性质 (正切函数的性质)
-
-1. 借助函数 $y=\tan x$ 的图象解不等式 $\tan x\ge-1$, $x\in\left[0,\frac{\pi}{2}\right)\cup\left(\frac{\pi}{2},\pi\right)$.
-
-2. 观察正切曲线, 写出满足下列条件的 $x$ 值的范围:
-(1) $\tan x>0$; (2) $\tan x=0$; (3) $\tan x<0$.
-
-3. 求函数 $y=\tan3x$ 的定义域.
-
-4. 求下列函数的周期:
-(1) $y=\tan2x$, $x\neq\frac{\pi}{4}+\frac{k\pi}{2}\,(k\in\mathbf{Z})$; (2) $y=5\tan\frac{x}{2}$, $x\neq(2k+1)\pi\,(k\in\mathbf{Z})$.
-
-5. 不通过求值, 比较下列各组中两个正切值的大小:
-(1) $\tan(-52^\circ)$ 与 $\tan(-47^\circ)$; (2) $\tan\frac{13\pi}{4}$ 与 $\tan\frac{17\pi}{5}$.
-
-## 习题 5.4 | 5.4 三角函数的图象与性质
+## 习题 8.6 | 8.6 空间直线、平面的垂直
 
 复习巩固
 
-1. 画出下列函数的简图:
-(1) $y=1-\sin x$, $x\in[0,2\pi]$; (2) $y=3\cos x+1$, $x\in[0,2\pi]$.
+1. 选择题
+(1) 若空间中四条不同的直线 $l_1$, $l_2$, $l_3$, $l_4$ 满足 $l_1\perp l_2$, $l_2\perp l_3$, $l_3\perp l_4$, 则下面结论正确的是（  ）.
+(A) $l_1\perp l_4$ (B) $l_1\parallel l_4$
+(C) $l_1$, $l_4$ 既不垂直也不平行 (D) $l_1$, $l_4$ 的位置关系不确定
+(2) 设 $l$, $m$, $n$ 均为直线, 其中 $m$, $n$ 在平面 $\alpha$ 内, 则 "$l\perp\alpha$" 是 "$l\perp m$ 且 $l\perp n$" 的（  ）.
+(A) 充分不必要条件 (B) 必要不充分条件
+(C) 充要条件 (D) 既不充分也不必要条件
+(3) 直线 $l_1$, $l_2$ 互相平行的一个充分条件是（  ）.
+(A) $l_1$, $l_2$ 都平行于同一个平面 (B) $l_1$, $l_2$ 与同一个平面所成的角相等
+(C) $l_1$, $l_2$ 都垂直于同一个平面 (D) $l_1$ 平行于 $l_2$ 所在的平面
 
-2. 求下列函数的周期:
-(1) $y=\sin\frac{2}{3}x$, $x\in\mathbf{R}$; (2) $y=\frac{1}{2}\cos4x$, $x\in\mathbf{R}$.
+2. 判断下列命题是否正确, 正确的在括号内画 "$\checkmark$", 错误的画 "$\times$".
+(1) 过平面外一点, 有且只有一条直线与这个平面垂直. ( )
+(2) 过平面外一点, 有且只有一条直线与这个平面平行. ( )
+(3) 过直线外一点, 有且只有一个平面与这条直线垂直. ( )
+(4) 过直线外一点, 有且只有一个平面与这条直线平行. ( )
+(5) 过直线外一点, 有且只有一条直线与这条直线平行. ( )
 
-3. 下列函数中, 哪些是奇函数? 哪些是偶函数? 哪些既不是奇函数, 也不是偶函数?
-(1) $y=|\sin x|$; (2) $y=1-\cos2x$;
-(3) $y=-3\sin2x$; (4) $y=1+2\tan x$.
+3. 判断下列命题是否正确, 正确的说明理由, 错误的举例说明.
+(1) 一条直线平行于一个平面, 另一条直线与这个平面垂直, 则这两条直线互相垂直;
+(2) 如果平面 $\alpha\parallel$ 平面 $\alpha_1$, 平面 $\beta\parallel$ 平面 $\beta_1$, 那么平面 $\alpha$ 与平面 $\beta$ 所成的二面角和平面 $\alpha_1$ 与平面 $\beta_1$ 所成的二面角相等或互补;
+(3) 如果平面 $\alpha\perp$ 平面 $\beta$, 平面 $\beta\perp$ 平面 $\gamma$, 那么平面 $\alpha\perp$ 平面 $\gamma$.
 
-4. 求使下列函数取得最大值、最小值的自变量 $x$ 的集合, 并求出最大值、最小值:
-(1) $y=1-\frac{1}{2}\cos\frac{\pi}{3}x$, $x\in\mathbf{R}$; (2) $y=3\sin\left(2x+\frac{\pi}{4}\right)$, $x\in\mathbf{R}$;
-(3) $y=-\frac{3}{2}\cos\left(\frac{1}{2}x-\frac{\pi}{6}\right)$, $x\in\mathbf{R}$; (4) $y=\frac{1}{2}\sin\left(\frac{1}{2}x+\frac{\pi}{3}\right)$, $x\in\mathbf{R}$.
+4. 如图, 在直三棱柱 $ABC-A_1B_1C_1$ 中, $CA=CB$, $P$ 为 $A_1B$ 的中点, $Q$ 为棱 $C_1C$ 的中点. 求证:
+(1) $PQ\perp AB$; (2) $PQ\perp C_1C$; (3) $PQ\perp A_1B$.
+(图: 直三棱柱 $ABC-A_1B_1C_1$, $A_1B$ 中点 $P$, $C_1C$ 中点 $Q$, 连 $PQ$)
 
-5. 利用函数的单调性比较下列各组中两个三角函数值的大小:
-(1) $\sin103^\circ15'$ 与 $\sin164^\circ30'$; (2) $\cos\left(-\frac{3}{10}\pi\right)$ 与 $\cos\left(-\frac{4}{9}\pi\right)$;
-(3) $\sin508^\circ$ 与 $\sin144^\circ$; (4) $\cos\left(\frac{47}{10}\pi\right)$ 与 $\cos\left(\frac{44}{9}\pi\right)$.
+5. 如图, 在三棱锥 $P-ABC$ 中, $CD\perp AB$, 垂足为 $D$, $PO\perp$ 底面 $ABC$, 垂足为 $O$, 且 $O$ 在 $CD$ 上, 求证 $AB\perp PC$.
+(图: 三棱锥 $P-ABC$, 底面 $ABC$ 内 $CD\perp AB$ 于 $D$, $PO$ 垂直底面, $O$ 落在 $CD$ 上)
 
-6. 求下列函数的单调区间:
-(1) $y=1+\sin x$, $x\in[0,2\pi]$; (2) $y=-\cos x$, $x\in[0,2\pi]$.
+6. 如图, 在正方体 $ABCD-A'B'C'D'$ 中, 平面 $ABC'D'$ 与正方体的各个面所在的平面所成的二面角的大小分别是多少?
+(图: 正方体 $ABCD-A'B'C'D'$, 截面 $ABC'D'$ 标蓝)
 
-7. 求函数 $y=-\tan\left(x+\frac{\pi}{6}\right)+2$ 的定义域.
+7. 如图, 在三棱锥 $V-ABC$ 中, 已知 $\angle VAB=\angle VAC=\angle ABC=90^\circ$, 判断平面 $VAB$ 与平面 $VBC$ 的位置关系, 并说明理由.
+(图: 三棱锥 $V-ABC$, 棱 $VA$, $AB$, $BC$ 两两垂直的示意)
 
-8. 求函数 $y=\tan\left(2x-\frac{\pi}{3}\right)$, $x\neq\frac{5\pi}{12}+\frac{k\pi}{2}\,(k\in\mathbf{Z})$ 的周期.
+8. 求证: 如果共点的三条直线两两垂直, 那么它们中每两条直线确定的平面也两两垂直.
+
+9. 已知平面 $\alpha$, $\beta$, $\gamma$, 且 $\alpha\perp\gamma$, $\beta\parallel\alpha$, 求证 $\beta\perp\gamma$.
+
+10. 已知平面 $\alpha$, $\beta$, $\gamma$, 且 $\alpha\perp\gamma$, $\beta\perp\gamma$, $\alpha\cap\beta=l$, 求证 $l\perp\gamma$.
+
+综合运用
+
+11. 如下页图, 在正方体 $ABCD-A_1B_1C_1D_1$ 中, 点 $P$, $Q$ 分别为棱 $AD$, $CC_1$ 的中点. 求证 $A_1P\perp BQ$.
+(图: 正方体 $ABCD-A_1B_1C_1D_1$, $AD$ 中点 $P$, $CC_1$ 中点 $Q$, 连 $A_1P$ 与 $BQ$)
+
+12. 如图, $m$, $n$ 是两条相交直线, $l_1$, $l_2$ 是与 $m$, $n$ 都垂直的两条直线, 且直线 $l$ 与 $l_1$, $l_2$ 都相交, 求证 $\angle1=\angle2$.
+(图: 两平行竖线 $l_1$, $l_2$ 与斜线 $l$ 相交, 标出 $\angle1$, $\angle2$; 另附相交直线 $m$, $n$ 交于 $O$ 图示)
+
+13. 求证: 两条平行直线与同一个平面所成的角相等.
+
+14. 如图, 在棱锥 $V-ABC$ 中, $VO\perp$ 平面 $ABC$, $O\in CD$, $VA=VB$, $AD=BD$, 你能判定 $CD\perp AB$, 以及 $AC=BC$ 吗?
+(图: 三棱锥 $V-ABC$, 顶点 $V$, 高 $VO$ 落在底面 $CD$ 上)
+
+15. 如图, 在正方形 $SG_1G_2G_3$ 中, $E$, $F$ 分别是 $G_1G_2$, $G_2G_3$ 的中点, $D$ 是 $EF$ 的中点. 若沿 $SE$, $SF$ 及 $EF$ 把这个正方形折成一个四面体, 使 $G_1$, $G_2$, $G_3$ 三点重合, 重合后的点记为 $G$, 则在四面体 $S-EFG$ 中, 哪些棱与面互相垂直?
+(图: 正方形 $SG_1G_2G_3$, $E$ 在 $G_1G_2$, $F$ 在 $G_2G_3$, $D$ 为 $EF$ 中点, 画出 $SE$, $SF$, $EF$)
+
+16. 求证: 垂直于两个平行平面中的一个平面的直线也垂直于另一个平面.
+
+17. 求证: 三个两两垂直的平面的交线也两两垂直.
+
+18. 如图, 在三棱锥 $V-ABC$ 中, $VA=VB=AB=AC=BC=2$, $VC=1$, 作出二面角 $V-AB-C$ 的平面角, 并求出它的余弦值.
+(图: 三棱锥 $V-ABC$, 侧棱 $VA$, $VB$, 底边 $AB$, 棱长标注)
+
+拓广探索
+
+19. 如图, 在直三棱柱 $ABC-A_1B_1C_1$ 中, $\angle ABC=90^\circ$, $AA_1=AB$, 求证 $A_1C\perp AB_1$.
+(图: 直三棱柱 $ABC-A_1B_1C_1$, 底面 $\angle ABC=90^\circ$, 连 $A_1C$ 与 $AB_1$; 另附圆锥 $V-AB$, 底面上标出 $E$, $D$, $O$)
+
+20. 如上页图, $AB$ 是 $\odot O$ 的直径, 点 $C$ 是 $\odot O$ 上的动点, 过动点 $C$ 的直线 $VC$ 垂直于 $\odot O$ 所在平面, $D$, $E$ 分别是 $VA$, $VC$ 的中点. 判断直线 $DE$ 与平面 $VBC$ 的位置关系, 并说明理由.
+
+21. 如图, 在四棱锥 $P-ABCD$ 中, 底面 $ABCD$ 为正方形, $PA\perp$ 底面 $ABCD$, $PA=AB$, $E$ 为线段 $PB$ 的中点, $F$ 为线段 $BC$ 上的动点. 平面 $AEF$ 与平面 $PBC$ 是否互相垂直? 如果垂直, 请证明; 如果不垂直, 请说明理由.
+(图: 四棱锥 $P-ABCD$, 底面正方形, $PB$ 中点 $E$, $BC$ 上动点 $F$, 截面 $AEF$ 标出)
+
+## 练习 | 9.1 随机抽样 (分层随机抽样)
+
+1. 数据 $x_1$, $x_2$, $\cdots$, $x_m$ 的平均数为 $\overline{x}$, 数据 $y_1$, $y_2$, $\cdots$, $y_n$ 的平均数为 $\overline{y}$, 证明:
+$$\frac{\sum_{i=1}^{m}x_i+\sum_{i=1}^{n}y_i}{m+n}=\frac{m}{m+n}\overline{x}+\frac{n}{m+n}\overline{y}.$$
