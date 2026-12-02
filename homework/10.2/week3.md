@@ -2,19 +2,19 @@
 
 ## 习题 6.3 | 6.3 平面向量基本定理及坐标表示
 
-14. 求证: 以 $A\left(1,0\right)$, $B\left(5,-2\right)$, $C\left(8,4\right)$, $D\left(4,6\right)$ 为顶点的四边形是一个矩形.
+14. 求证: 以 $A(1,0)$, $B(5,-2)$, $C(8,4)$, $D(4,6)$ 为顶点的四边形是一个矩形.
 
 拓广探索
 
-15. 如图, 设 $Ox$, $Oy$ 是平面内相交成 $60^\circ$ 角的两条数轴, $e_1$, $e_2$ 分别是与 $x$ 轴、$y$ 轴正方向同向的单位向量. 若向量 $\overrightarrow{OP}=xe_1+ye_2$, 则把有序数对 $\left(x,y\right)$ 叫做向量 $\overrightarrow{OP}$ 在坐标系 $Oxy$ 中的坐标. 设 $\overrightarrow{OP}=3e_1+2e_2$.
-(1) 计算 $\left|\overrightarrow{OP}\right|$ 的大小;
+15. 如图, 设 $Ox$, $Oy$ 是平面内相交成 $60^\circ$ 角的两条数轴, $e_1$, $e_2$ 分别是与 $x$ 轴、$y$ 轴正方向同向的单位向量. 若向量 $\overrightarrow{OP}=xe_1+ye_2$, 则把有序数对 $(x,y)$ 叫做向量 $\overrightarrow{OP}$ 在坐标系 $Oxy$ 中的坐标. 设 $\overrightarrow{OP}=3e_1+2e_2$.
+(1) 计算 $|\overrightarrow{OP}|$ 的大小;
 (2) 根据平面向量基本定理判断, 本题中对向量坐标的规定是否合理.
 (图: 斜坐标系 $Ox$, $Oy$ 夹角 $60^\circ$, 单位向量 $e_1$, $e_2$, 向量 $a$ 及其分解虚线)
 
 16. 用向量方法证明: 对于任意的 $a$, $b$, $c$, $d\in\mathbf{R}$, 恒有不等式
 
 $$
-\left(ac+bd\right)^2\le\left(a^2+b^2\right)\left(c^2+d^2\right).
+(ac+bd)^2\le(a^2+b^2)(c^2+d^2).
 $$
 
 ## 练习 | 6.4 平面向量的应用 (余弦定理)
@@ -42,7 +42,7 @@ $$
 1. 如图, 一艘船向正北航行, 航行速度的大小为 32.2 n mile/h, 在 $A$ 处看灯塔 $S$ 在船的北偏东 $20^\circ$ 的方向上. 30 min 后, 船航行到 $B$ 处, 在 $B$ 处看灯塔在船的北偏东 $65^\circ$ 的方向上. 已知距离此灯塔 6.5 n mile 以外的海区为航行安全区域, 这艘船可以继续沿正北方向航行吗?
 (图: 北向箭头, $B$ 在 $A$ 正北方向, 灯塔 $S$ 在右侧, $\angle{}SAB=20^\circ$, $\angle{}SBA=180^\circ-65^\circ$)
 
-2. 如下页图, 在山脚 $A$ 测得山顶 $P$ 的仰角为 $\alpha$, 沿倾斜角为 $\beta$ 的斜坡向上走 $a$ m 到达 $B$ 处, 在 $B$ 处测得山顶 $P$ 的仰角为 $\gamma$. 求证: 山高 $h=\frac{a\sin\alpha\sin\left(\gamma-\beta\right)}{\sin\left(\gamma-\alpha\right)}$.
+2. 如下页图, 在山脚 $A$ 测得山顶 $P$ 的仰角为 $\alpha$, 沿倾斜角为 $\beta$ 的斜坡向上走 $a$ m 到达 $B$ 处, 在 $B$ 处测得山顶 $P$ 的仰角为 $\gamma$. 求证: 山高 $h=\frac{a\sin\alpha\sin(\gamma-\beta)}{\sin(\gamma-\alpha)}$.
 (图: 山坡剖面, $A$ 在山脚, 斜坡 $AB$ 与水平线夹角 $\beta$, 山顶 $P$, $Q$ 为 $P$ 在地面的垂足, 图中标出 $\alpha$, $\gamma$)
 
 3. 如下页图, 一艘海轮从 $A$ 出发, 沿北偏东 $75^\circ$ 的方向航行 67.5 n mile 后到达海岛 $B$, 然后从 $B$ 出发, 沿北偏东 $32^\circ$ 的方向航行 54 n mile 后到达海岛 $C$. 如果下次航行直接从 $A$ 出发到达 $C$, 那么这艘船应该沿怎样的方向航行, 需要航行的距离是多少? (角度精确到 $0.1^\circ$, 距离精确到 0.01 n mile)
@@ -52,17 +52,17 @@ $$
 
 复习巩固
 
-1. 若非零向量 $\overrightarrow{AB}$ 与 $\overrightarrow{AC}$ 满足 $\left(\frac{\overrightarrow{AB}}{\left|\overrightarrow{AB}\right|}+\frac{\overrightarrow{AC}}{\left|\overrightarrow{AC}\right|}\right)\cdot\overrightarrow{BC}=0$, 且 $\frac{\overrightarrow{AB}}{\left|\overrightarrow{AB}\right|}\cdot\frac{\overrightarrow{AC}}{\left|\overrightarrow{AC}\right|}=\frac{1}{2}$, 则 $\triangle{}ABC$ 为（  ）.
+1. 若非零向量 $\overrightarrow{AB}$ 与 $\overrightarrow{AC}$ 满足 $(\frac{\overrightarrow{AB}}{|\overrightarrow{AB}|}+\frac{\overrightarrow{AC}}{|\overrightarrow{AC}|})\cdot\overrightarrow{BC}=0$, 且 $\frac{\overrightarrow{AB}}{|\overrightarrow{AB}|}\cdot\frac{\overrightarrow{AC}}{|\overrightarrow{AC}|}=\frac{1}{2}$, 则 $\triangle{}ABC$ 为（  ）.
 (A) 三边均不相等的三角形 (B) 直角三角形
 (C) 底边和腰不相等的等腰三角形 (D) 等边三角形
 
-2. 已知 $O$, $N$, $P$ 在 $\triangle{}ABC$ 所在平面内, 满足 $\left|\overrightarrow{OA}\right|=\left|\overrightarrow{OB}\right|=\left|\overrightarrow{OC}\right|$, $\overrightarrow{NA}+\overrightarrow{NB}+\overrightarrow{NC}=0$, 且 $\overrightarrow{PA}\cdot\overrightarrow{PB}=\overrightarrow{PB}\cdot\overrightarrow{PC}=\overrightarrow{PC}\cdot\overrightarrow{PA}$, 则点 $O$, $N$, $P$ 依次是 $\triangle{}ABC$ 的（  ）.
+2. 已知 $O$, $N$, $P$ 在 $\triangle{}ABC$ 所在平面内, 满足 $|\overrightarrow{OA}|=|\overrightarrow{OB}|=|\overrightarrow{OC}|$, $\overrightarrow{NA}+\overrightarrow{NB}+\overrightarrow{NC}=0$, 且 $\overrightarrow{PA}\cdot\overrightarrow{PB}=\overrightarrow{PB}\cdot\overrightarrow{PC}=\overrightarrow{PC}\cdot\overrightarrow{PA}$, 则点 $O$, $N$, $P$ 依次是 $\triangle{}ABC$ 的（  ）.
 (A) 重心, 外心, 垂心 (B) 重心, 外心, 内心
 (C) 外心, 重心, 垂心 (D) 外心, 重心, 内心
 
 3. 用向量法证明: 直径所对的圆周角是直角.
 
-4. 两个粒子 $A$, $B$ 从同一发射源发射出来, 在某一时刻, 它们的位移分别为 $s_A=\left(4,3\right)$, $s_B=\left(2,10\right)$.
+4. 两个粒子 $A$, $B$ 从同一发射源发射出来, 在某一时刻, 它们的位移分别为 $s_A=(4,3)$, $s_B=(2,10)$.
 (1) 写出此时粒子 $B$ 相对粒子 $A$ 的位移 $s$;
 (2) 计算 $s$ 在 $s_A$ 上的投影向量.
 
@@ -86,12 +86,12 @@ $$
 
 综合运用
 
-11. 已知对任意平面向量 $\overrightarrow{AB}=\left(x,y\right)$, 把 $\overrightarrow{AB}$ 绕其起点沿逆时针方向旋转 $\theta$ 角得到向量 $\overrightarrow{AP}=\left(x\cos\theta-y\sin\theta,x\sin\theta+y\cos\theta\right)$, 叫做把点 $B$ 绕点 $A$ 沿逆时针方向旋转 $\theta$ 角得到点 $P$. 已知平面内点 $A\left(1,2\right)$, 点 $B\left(1+\sqrt{2},2-2\sqrt{2}\right)$, 把点 $B$ 绕点 $A$ 沿顺时针方向旋转 $\frac{\pi}{4}$ 后得到点 $P$, 求点 $P$ 的坐标.
+11. 已知对任意平面向量 $\overrightarrow{AB}=(x,y)$, 把 $\overrightarrow{AB}$ 绕其起点沿逆时针方向旋转 $\theta$ 角得到向量 $\overrightarrow{AP}=(x\cos\theta-y\sin\theta,x\sin\theta+y\cos\theta)$, 叫做把点 $B$ 绕点 $A$ 沿逆时针方向旋转 $\theta$ 角得到点 $P$. 已知平面内点 $A(1,2)$, 点 $B(1+\sqrt{2},2-2\sqrt{2})$, 把点 $B$ 绕点 $A$ 沿顺时针方向旋转 $\frac{\pi}{4}$ 后得到点 $P$, 求点 $P$ 的坐标.
 
 12. 如图, 在 $\triangle{}ABC$ 中, 已知 $AB=2$, $AC=5$, $\angle{}BAC=60^\circ$, $BC$, $AC$ 边上的两条中线 $AM$, $BN$ 相交于点 $P$, 求 $\angle{}MPN$ 的余弦值.
 (图: 三角形 $ABC$, $BC$ 中点 $M$, $AC$ 中点 $N$, 两条中线交于 $P$)
 
-13. 一条河的两岸平行, 河的宽度 $d=500$ m, 一艘船从河岸边的 $A$ 处出发到河对岸. 已知船在静水中的速度 $v_1$ 的大小为 $\left|v_1\right|=10$ km/h, 水流速度 $v_2$ 的大小为 $\left|v_2\right|=2$ km/h. 如果要是使船行驶的时间最短, 那么船行驶的距离与合速度的大小的比值必须最小. 此时我们分三种情况讨论:
+13. 一条河的两岸平行, 河的宽度 $d=500$ m, 一艘船从河岸边的 $A$ 处出发到河对岸. 已知船在静水中的速度 $v_1$ 的大小为 $|v_1|=10$ km/h, 水流速度 $v_2$ 的大小为 $|v_2|=2$ km/h. 如果要是使船行驶的时间最短, 那么船行驶的距离与合速度的大小的比值必须最小. 此时我们分三种情况讨论:
 (1) 当船逆流行驶, 与水流成钝角时;
 (2) 当船顺流行驶, 与水流成锐角时;
 (3) 当船垂直于对岸行驶, 与水流成直角时.
@@ -102,18 +102,18 @@ $$
 15. $\triangle{}ABC$ 的三边分别为 $a$, $b$, $c$, 边 $BC$, $CA$, $AB$ 上的中线分别记为 $m_a$, $m_b$, $m_c$, 利用余弦定理证明
 
 $$
-m_a=\frac{1}{2}\sqrt{2\left(b^2+c^2\right)-a^2},
+m_a=\frac{1}{2}\sqrt{2(b^2+c^2)-a^2},
 $$
 
 $$
-m_b=\frac{1}{2}\sqrt{2\left(a^2+c^2\right)-b^2},
+m_b=\frac{1}{2}\sqrt{2(a^2+c^2)-b^2},
 $$
 
 $$
-m_c=\frac{1}{2}\sqrt{2\left(a^2+b^2\right)-c^2}.
+m_c=\frac{1}{2}\sqrt{2(a^2+b^2)-c^2}.
 $$
 
-16. 在 $\triangle{}ABC$ 中, 求证: $c\left(a\cos{}B-b\cos{}A\right)=a^2-b^2$.
+16. 在 $\triangle{}ABC$ 中, 求证: $c(a\cos{}B-b\cos{}A)=a^2-b^2$.
 
 17. 证明: 设三角形的外接圆的半径是 $R$, 则 $a=2R\sin{}A$, $b=2R\sin{}B$, $c=2R\sin{}C$.
 

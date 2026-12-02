@@ -7,18 +7,18 @@
 8. 如图, 在正方体 $ABCD-A_1B_1C_1D_1$ 中, $M$, $N$ 分别为棱 $A_1A$ 和 $B_1B$ 的中点, 求 $CM$ 和 $D_1N$ 所成角的余弦值.
 (图: 正方体 $ABCD-A_1B_1C_1D_1$, $A_1A$ 中点 $M$, $B_1B$ 中点 $N$, 连 $CM$ 与 $D_1N$)
 
-9. $\left\{a,b,c\right\}$ 是空间的一个单位正交基底, 向量 $p=a+2b+3c$, $\left\{a+b,a-b,c\right\}$ 是空间的另一个基底, 用基底 $\left\{a+b,a-b,c\right\}$ 表示向量 $p$.
+9. $\{a,b,c\}$ 是空间的一个单位正交基底, 向量 $p=a+2b+3c$, $\{a+b,a-b,c\}$ 是空间的另一个基底, 用基底 $\{a+b,a-b,c\}$ 表示向量 $p$.
 
 ## 练习 | 1.4 空间向量的应用 (用空间向量研究直线、平面的位置关系)
 
 1. 判断下列命题是否正确, 正确的在括号内打 "$\checkmark$", 错误的打 "$\times$".
 (1) 零向量不能作为直线的方向向量和平面的法向量. ( )
 (2) 若 $v$ 是直线 $l$ 的方向向量, 则 $\lambda{}v$ ($\lambda\in\mathbf{R}$) 也是直线 $l$ 的方向向量. ( )
-(3) 在空间直角坐标系中, $j=\left(0,0,1\right)$ 是坐标平面 $Oxy$ 的一个法向量. ( )
+(3) 在空间直角坐标系中, $j=(0,0,1)$ 是坐标平面 $Oxy$ 的一个法向量. ( )
 
-2. 在平行六面体 $ABCD-A_1B_1C_1D_1$ 中, $\overrightarrow{AB}=a$, $\overrightarrow{AD}=b$, $\overrightarrow{AA_1}=c$, $O$ 是 $BD_1$ 与 $B_1D$ 的交点. 以 $\left\{a,b,c\right\}$ 为空间的一个基底, 求直线 $OA$ 的一个方向向量.
+2. 在平行六面体 $ABCD-A_1B_1C_1D_1$ 中, $\overrightarrow{AB}=a$, $\overrightarrow{AD}=b$, $\overrightarrow{AA_1}=c$, $O$ 是 $BD_1$ 与 $B_1D$ 的交点. 以 $\{a,b,c\}$ 为空间的一个基底, 求直线 $OA$ 的一个方向向量.
 
-3. 在长方体 $ABCD-A_1B_1C_1D_1$ 中, $AB=4$, $BC=3$, $CC_1=2$. 以 $D$ 为原点, 以 $\left\{\frac{1}{3}\overrightarrow{DA},\frac{1}{4}\overrightarrow{DC},\frac{1}{2}\overrightarrow{DD_1}\right\}$ 为空间的一个单位正交基底, 建立空间直角坐标系 $Oxyz$, 求平面 $ACD_1$ 的一个法向量.
+3. 在长方体 $ABCD-A_1B_1C_1D_1$ 中, $AB=4$, $BC=3$, $CC_1=2$. 以 $D$ 为原点, 以 $\{\frac{1}{3}\overrightarrow{DA},\frac{1}{4}\overrightarrow{DC},\frac{1}{2}\overrightarrow{DD_1}\}$ 为空间的一个单位正交基底, 建立空间直角坐标系 $Oxyz$, 求平面 $ACD_1$ 的一个法向量.
 
 ## 练习 | 1.4 空间向量的应用 (用空间向量研究直线、平面的位置关系)
 
@@ -32,10 +32,10 @@
 
 ## 练习 | 1.4 空间向量的应用 (用空间向量研究直线、平面的位置关系)
 
-1. 已知 $u=\left(3,a+b,a-b\right)$ ($a,b\in\mathbf{R}$) 是直线 $l$ 的方向向量, $n=\left(1,2,3\right)$ 是平面 $\alpha$ 的法向量.
+1. 已知 $u=(3,a+b,a-b)$ ($a,b\in\mathbf{R}$) 是直线 $l$ 的方向向量, $n=(1,2,3)$ 是平面 $\alpha$ 的法向量.
 (1) 若 $l\parallel\alpha$, 求 $a$, $b$ 的关系式; (2) 若 $l\perp\alpha$, 求 $a$, $b$ 的值.
 
-2. 已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $1$, 以 $D$ 为原点, $\left\{\overrightarrow{DA},\overrightarrow{DC},\overrightarrow{DD_1}\right\}$ 为单位正交基底建立空间直角坐标系. 求证: $A_1C\perp{}BC_1$.
+2. 已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $1$, 以 $D$ 为原点, $\{\overrightarrow{DA},\overrightarrow{DC},\overrightarrow{DD_1}\}$ 为单位正交基底建立空间直角坐标系. 求证: $A_1C\perp{}BC_1$.
 (图: 正方体 $ABCD-A_1B_1C_1D_1$, 连 $A_1C$ 与 $BC_1$)
 
 3. 如图, 在长方体 $ABCD-A_1B_1C_1D_1$ 中, $AB=2$, $BC=CC_1=1$, $E$ 是 $CD$ 的中点, $F$ 是 $BC$ 的中点. 求证: 平面 $EAD_1\perp$ 平面 $EFD_1$.

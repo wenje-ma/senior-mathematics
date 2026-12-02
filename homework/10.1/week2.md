@@ -9,13 +9,13 @@
 
 综合运用
 
-4. 已知集合 $A=\{x\mid 3\le x<7\}$, $B=\{x\mid 2<x<10\}$, 求 $\complement_\mathbf{R}(A\cup B)$, $\complement_\mathbf{R}(A\cap B)$, $\left(\complement_\mathbf{R} A\right)\cap B$, $A\cup\left(\complement_\mathbf{R} B\right)$.
+4. 已知集合 $A=\{x\mid 3\le x<7\}$, $B=\{x\mid 2<x<10\}$, 求 $\complement_\mathbf{R}(A\cup B)$, $\complement_\mathbf{R}(A\cap B)$, $(\complement_\mathbf{R} A)\cap B$, $A\cup(\complement_\mathbf{R} B)$.
 
 5. 设集合 $A=\{x\mid (x-3)(x-a)=0, a\in\mathbf{R}\}$, $B=\{x\mid (x-4)(x-1)=0\}$, 求 $A\cup B$, $A\cap B$.
 
 拓广探索
 
-6. 已知全集 $U=A\cup B=\{x\in\mathbf{N}\mid 0\le x\le10\}$, $A\cap\left(\complement_U B\right)=\{1,3,5,7\}$, 试求集合 $B$.
+6. 已知全集 $U=A\cup B=\{x\in\mathbf{N}\mid 0\le x\le10\}$, $A\cap(\complement_U B)=\{1,3,5,7\}$, 试求集合 $B$.
 
 ## 练习 | 4.1 指数 (4.1.1 根式与分数指数幂)
 
@@ -27,17 +27,17 @@
 (3) $\sqrt{p^6\sqrt{p^5}}$ ($p>0$); (4) $\frac{a^3}{\sqrt{a}}$ ($a>0$).
 
 3. 计算下列各式:
-(1) $\left(\frac{36}{49}\right)^{\frac{3}{2}}$; (2) $2\sqrt{3}\times\sqrt[3]{1.5}\times\sqrt[6]{12}$;
-(3) $a^{\frac{1}{3}}a^{\frac{1}{4}}a^{\frac{1}{12}}$ ($a>0$); (4) $2x^{-\frac{1}{3}}\left(\frac{1}{2}x^{\frac{1}{3}}-2x^{-\frac{2}{3}}\right)$.
+(1) $(\frac{36}{49})^{\frac{3}{2}}$; (2) $2\sqrt{3}\times\sqrt[3]{1.5}\times\sqrt[6]{12}$;
+(3) $a^{\frac{1}{3}}a^{\frac{1}{4}}a^{\frac{1}{12}}$ ($a>0$); (4) $2x^{-\frac{1}{3}}(\frac{1}{2}x^{\frac{1}{3}}-2x^{-\frac{2}{3}})$.
 
 ## 练习 | 4.1 指数 (4.1.2 无理数指数幂及其运算性质)
 
 1. 计算下列各式:
-(1) $\left(2^{\sqrt{3}}\sqrt{m^{\sqrt{3}}}\right)^{\frac{2\sqrt{3}}{3}}$; (2) $a^{\frac{5}{2}}a^{-\frac{1}{4}}a^{-\frac{1}{8}}a^{-\frac{1}{8}}$.
+(1) $(2^{\sqrt{3}}\sqrt{m^{\sqrt{3}}})^{\frac{2\sqrt{3}}{3}}$; (2) $a^{\frac{5}{2}}a^{-\frac{1}{4}}a^{-\frac{1}{8}}a^{-\frac{1}{8}}$.
 
 2. 利用计算工具, 探究下列实数指数幂的变化规律:
 (1) $x$ 取负实数, 使得 $|x|$ 的值逐渐增大并趋向于无穷大, 计算相应的 $2^x$ ($x\in\mathbf{R}$) 的值, 观察变化趋势;
-(2) $x$ 取正实数, 使得 $x$ 的值逐渐增大并趋向于无穷大, 计算相应的 $\left(\frac{1}{2}\right)^x$ ($x\in\mathbf{R}$) 的值, 观察变化趋势.
+(2) $x$ 取正实数, 使得 $x$ 的值逐渐增大并趋向于无穷大, 计算相应的 $(\frac{1}{2})^x$ ($x\in\mathbf{R}$) 的值, 观察变化趋势.
 
 复习巩固
 
@@ -48,7 +48,7 @@
 
 2. 选择题
 (1) 设 $a>0$, 则下列运算中正确的是（  ）.
-(A) $a^{\frac{2}{3}}a^{\frac{3}{2}}=a$ (B) $a\div a^{\frac{2}{3}}=a^{\frac{2}{3}}$ (C) $a^{\frac{2}{3}}a^{-\frac{2}{3}}=0$ (D) $\left(a^{\frac{1}{2}}\right)^3=a$
+(A) $a^{\frac{2}{3}}a^{\frac{3}{2}}=a$ (B) $a\div a^{\frac{2}{3}}=a^{\frac{2}{3}}$ (C) $a^{\frac{2}{3}}a^{-\frac{2}{3}}=0$ (D) $(a^{\frac{1}{2}})^3=a$
 (2) 设 $a>0$, $m$, $n$ 是正整数, 且 $n>1$, 则下列各式
 \[
 a^{\frac{m}{n}}=\sqrt[n]{a^m},\quad a^0=1,\quad a^{-\frac{m}{n}}=\frac{1}{\sqrt[n]{a^m}},
@@ -57,15 +57,15 @@ a^{\frac{m}{n}}=\sqrt[n]{a^m},\quad a^0=1,\quad a^{-\frac{m}{n}}=\frac{1}{\sqrt[
 (A) 3 (B) 2 (C) 1 (D) 0
 
 3. 填空题
-(1) 在 $\left(-\frac{1}{2}\right)^{-1}$, $2^{-\frac{1}{2}}$, $\left(\frac{1}{2}\right)^{-1}$, $2^{-1}$ 中, 最大的数是______;
+(1) 在 $(-\frac{1}{2})^{-1}$, $2^{-\frac{1}{2}}$, $(\frac{1}{2})^{-1}$, $2^{-1}$ 中, 最大的数是______;
 (2) 按从小到大的顺序, 可将 $2^{\sqrt{3}}$, $3^{\sqrt{2}}$, $\pi^{\sqrt{2}}$, $2^2$ 重新排列为______ (可用计算工具).
 
 4. 用分数指数幂表示并计算下列各式 (式中字母均为正数):
-(1) $\sqrt{\frac{b^3}{a}\sqrt{\frac{a}{b^5}}}$; (2) $\sqrt{a\sqrt[3]{a\sqrt{a}}}$; (3) $\frac{\sqrt{m\sqrt[3]{m\sqrt{m}}}}{\left(\sqrt[6]{m}\right)^5}m^{\frac{1}{4}}$.
+(1) $\sqrt{\frac{b^3}{a}\sqrt{\frac{a}{b^5}}}$; (2) $\sqrt{a\sqrt[3]{a\sqrt{a}}}$; (3) $\frac{\sqrt{m\sqrt[3]{m\sqrt{m}}}}{(\sqrt[6]{m})^5}m^{\frac{1}{4}}$.
 
 5. 计算下列各式 (式中字母均为正数):
 (1) $a^{\frac{1}{3}}a^{\frac{3}{4}}a^{\frac{7}{12}}$; (2) $a^{\frac{1}{3}}a^{\frac{3}{4}}\div a^{\frac{5}{6}}$.
-(3) $\left(x^{\frac{1}{2}}y^{-\frac{1}{3}}\right)^{12}$; (4) $4a^{\frac{2}{3}}b^{-\frac{1}{3}}\div\left(-\frac{2}{3}a^{-\frac{1}{3}}b^{-\frac{1}{3}}\right)$.
+(3) $(x^{\frac{1}{2}}y^{-\frac{1}{3}})^{12}$; (4) $4a^{\frac{2}{3}}b^{-\frac{1}{3}}\div(-\frac{2}{3}a^{-\frac{1}{3}}b^{-\frac{1}{3}})$.
 
 综合运用
 
@@ -83,8 +83,8 @@ a^{\frac{m}{n}}=\sqrt[n]{a^m},\quad a^0=1,\quad a^{-\frac{m}{n}}=\frac{1}{\sqrt[
 (1) 连续进行 5 次, 容器中的纯酒精还剩下多少?
 (2) 连续进行 $n$ 次, 容器中的纯酒精还剩下多少?
 
-10. (1) 当 $n=1,2,3,10,100,1\,000,100\,000,100\,000\,000,\cdots$ 时, 用计算工具计算 $\left(1+\frac{1}{n}\right)^n$ ($n\in\mathbf{N}^*$) 的值;
-(2) 当 $n$ 越来越大时, $\left(1+\frac{1}{n}\right)^n$ 的底数越来越小, 而指数越来越大, 那么 $\left(1+\frac{1}{n}\right)^n$ 是否也会越来越大? 有没有最大值?
+10. (1) 当 $n=1,2,3,10,100,1\,000,100\,000,100\,000\,000,\cdots$ 时, 用计算工具计算 $(1+\frac{1}{n})^n$ ($n\in\mathbf{N}^*$) 的值;
+(2) 当 $n$ 越来越大时, $(1+\frac{1}{n})^n$ 的底数越来越小, 而指数越来越大, 那么 $(1+\frac{1}{n})^n$ 是否也会越来越大? 有没有最大值?
 
 ## 练习 | 4.2 指数函数 (4.2.1 指数函数的概念)
 
@@ -97,4 +97,4 @@ a^{\frac{m}{n}}=\sqrt[n]{a^m},\quad a^0=1,\quad a^{-\frac{m}{n}}=\frac{1}{\sqrt[
 
 ## 练习 | 4.2 指数函数 (4.2.2 指数函数的图象和性质)
 
-1. 在同一直角坐标系中画出函数 $y=3^x$ 和 $y=\left(\frac{1}{3}\right)^x$ 的图象, 并说明它们的关系.
+1. 在同一直角坐标系中画出函数 $y=3^x$ 和 $y=(\frac{1}{3})^x$ 的图象, 并说明它们的关系.

@@ -37,9 +37,9 @@
 
 ## 练习 | 7.5 正态分布
 
-1. 设随机变量 $X\sim{}N\left(0,1\right)$, 则 $X$ 的密度函数为____, $P\left(X\leqslant0\right)=$____, $P\left(\left|X\right|\leqslant1\right)=$____, $P\left(X\leqslant1\right)=$____, $P\left(X>1\right)=$____. (精确到 $0.0001$.)
+1. 设随机变量 $X\sim{}N(0,1)$, 则 $X$ 的密度函数为____, $P(X\leqslant0)=$____, $P(|X|\leqslant1)=$____, $P(X\leqslant1)=$____, $P(X>1)=$____. (精确到 $0.0001$.)
 
-2. 设随机变量 $X\sim{}N\left(0,2^2\right)$, 随机变量 $Y\sim{}N\left(0,3^2\right)$, 画出分布密度曲线草图, 并指出 $P\left(X\leqslant-2\right)$ 与 $P\left(X\leqslant2\right)$ 的关系, 以及 $P\left(\left|X\right|\leqslant1\right)$ 与 $P\left(\left|Y\right|\leqslant1\right)$ 之间的大小关系.
+2. 设随机变量 $X\sim{}N(0,2^2)$, 随机变量 $Y\sim{}N(0,3^2)$, 画出分布密度曲线草图, 并指出 $P(X\leqslant-2)$ 与 $P(X\leqslant2)$ 的关系, 以及 $P(|X|\leqslant1)$ 与 $P(|Y|\leqslant1)$ 之间的大小关系.
 
 3. 举出两个服从正态分布的随机变量的例子.
 
@@ -47,9 +47,9 @@
 
 复习巩固
 
-1. 对某地区数学考试成绩的数据分析, 男生成绩 $X$ 服从正态分布 $N\left(72,8^2\right)$, 女生成绩 $Y$ 服从正态分布 $N\left(74,6^2\right)$. 请你从不同角度比较男生、女生的考试成绩.
+1. 对某地区数学考试成绩的数据分析, 男生成绩 $X$ 服从正态分布 $N(72,8^2)$, 女生成绩 $Y$ 服从正态分布 $N(74,6^2)$. 请你从不同角度比较男生、女生的考试成绩.
 
-2. 某市高二年级男生的身高 $X$ (单位: $\mathrm{cm}$) 近似服从正态分布 $N\left(170,5^2\right)$, 随机选择一名本市高二年级的男生, 求下列事件的概率:
-(1) $\left\{165<{}X\leqslant175\right\}$; (2) $\left\{X\leqslant165\right\}$; (3) $\left\{X>175\right\}$.
+2. 某市高二年级男生的身高 $X$ (单位: $\mathrm{cm}$) 近似服从正态分布 $N(170,5^2)$, 随机选择一名本市高二年级的男生, 求下列事件的概率:
+(1) $\{165<{}X\leqslant175\}$; (2) $\{X\leqslant165\}$; (3) $\{X>175\}$.
 
-3. 若 $X\sim{}N\left(\mu,\sigma^2\right)$, 则 $X$ 位于区域 $\left[\mu,\mu+\sigma\right]$ 内的概率是多少?
+3. 若 $X\sim{}N(\mu,\sigma^2)$, 则 $X$ 位于区域 $[\mu,\mu+\sigma]$ 内的概率是多少?

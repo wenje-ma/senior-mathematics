@@ -10,9 +10,9 @@
 
 4. 计算表 $8.2$-$2$ 中的所有残差之和, 你能发现什么规律?
 
-5. 假设变量 $x$ 与变量 $Y$ 的 $n$ 对观测数据为 $\left(x_1,y_1\right)$, $\left(x_2,y_2\right)$, $\cdots$, $\left(x_n,y_n\right)$, 两个变量满足一元线性回归模型
+5. 假设变量 $x$ 与变量 $Y$ 的 $n$ 对观测数据为 $(x_1,y_1)$, $(x_2,y_2)$, $\cdots$, $(x_n,y_n)$, 两个变量满足一元线性回归模型
 
-$$\begin{cases}Y=bx+e,\\E\left(e\right)=0,D\left(e\right)=\sigma^2.\end{cases}$$
+$$\begin{cases}Y=bx+e,\\E(e)=0,D(e)=\sigma^2.\end{cases}$$
 
 请写出参数 $b$ 的最小二乘估计.
 

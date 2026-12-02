@@ -79,7 +79,7 @@ $A=\{x\mid x$ 是四边形$\}$, $B=\{x\mid x$ 是平行四边形$\}$, $C=\{x\mid
 (1) $A=\{x\mid x$ 是立德中学的学生$\}$; (2) $B=\{x\mid x$ 是三角形$\}$;
 (3) $C=\{0\}$; (4) $D=\{x\in\mathbf{Z}\mid 3<x<30\}$.
 
-4. 在平面直角坐标系中, 集合 $C=\{(x,y)\mid y=x\}$ 表示直线 $y=x$, 从这个角度看, 集合 $D=\left\{(x,y)\left|\begin{array}{l}2x-y=1\\x+4y=5\end{array}\right.\right\}$ 表示什么? 集合 $C,D$ 之间有什么关系?
+4. 在平面直角坐标系中, 集合 $C=\{(x,y)\mid y=x\}$ 表示直线 $y=x$, 从这个角度看, 集合 $D=\{(x,y)|\begin{array}{l}2x-y=1\\x+4y=5\end{array}.\}$ 表示什么? 集合 $C,D$ 之间有什么关系?
 
 拓广探索
 
@@ -98,12 +98,12 @@ $A=\{x\mid x$ 是四边形$\}$, $B=\{x\mid x$ 是平行四边形$\}$, $C=\{x\mid
 
 ## 练习 | 1.3 集合的基本运算
 
-1. 已知 $U=\{1,2,3,4,5,6,7\}$, $A=\{2,4,5\}$, $B=\{1,3,5,7\}$, 求 $A\cap\left(\complement_U B\right)$, $\left(\complement_U A\right)\cap\left(\complement_U B\right)$.
+1. 已知 $U=\{1,2,3,4,5,6,7\}$, $A=\{2,4,5\}$, $B=\{1,3,5,7\}$, 求 $A\cap(\complement_U B)$, $(\complement_U A)\cap(\complement_U B)$.
 
 2. 设 $S=\{x\mid x$ 是平行四边形或梯形$\}$, $A=\{x\mid x$ 是平行四边形$\}$, $B=\{x\mid x$ 是菱形$\}$, $C=\{x\mid x$ 是矩形$\}$, 求 $B\cap C$, $\complement_S B$, $\complement_S A$.
 
 3. 图中 $U$ 是全集, $A,B$ 是 $U$ 的两个子集, 用阴影表示:
-(1) $\left(\complement_U A\right)\cap\left(\complement_U B\right)$; (2) $\left(\complement_U A\right)\cup\left(\complement_U B\right)$.
+(1) $(\complement_U A)\cap(\complement_U B)$; (2) $(\complement_U A)\cup(\complement_U B)$.
 (图: $U$ 为矩形全集, 内含两个相交的圆 $A,B$; 小题 (1)(2) 各附一幅相同的两圆相交图, 待涂阴影)
 
 复习巩固
