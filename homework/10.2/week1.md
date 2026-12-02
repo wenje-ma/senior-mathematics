@@ -12,16 +12,16 @@
 
 4. 将向量用具有同一点 $O$ 的有向线段表示.
 (1) 当 $\overrightarrow{OM}$ 与 $\overrightarrow{ON}$ 是相等向量时, 判断终点 $M$ 与 $N$ 的位置关系;
-(2) 当 $\overrightarrow{OM}$ 与 $\overrightarrow{ON}$ 是平行向量, 且 $\left|\overrightarrow{OM}\right|=2\left|\overrightarrow{ON}\right|=1$ 时, 求向量 $\overrightarrow{MN}$ 的长度, 并判断 $\overrightarrow{MN}$ 的方向与 $\overrightarrow{ON}$ 的方向之间的关系.
+(2) 当 $\overrightarrow{OM}$ 与 $\overrightarrow{ON}$ 是平行向量, 且 $\lvert\overrightarrow{OM}\rvert=2\lvert\overrightarrow{ON}\rvert=1$ 时, 求向量 $\overrightarrow{MN}$ 的长度, 并判断 $\overrightarrow{MN}$ 的方向与 $\overrightarrow{ON}$ 的方向之间的关系.
 
 ## 习题 6.1 | 6.1 平面向量的概念
 
 复习巩固
 
 1. 在如图所示的坐标纸 (规定小方格的边长为 1) 中, 用直尺和圆规画出下列向量:
-(1) $\left|\overrightarrow{OA}\right|=4$, 点 $A$ 在点 $O$ 正南方向;
-(2) $\left|\overrightarrow{OB}\right|=2\sqrt{2}$, 点 $B$ 在点 $O$ 北偏西 $45^\circ$ 方向;
-(3) $\left|\overrightarrow{OC}\right|=2$, 点 $C$ 在点 $O$ 南偏西 $30^\circ$ 方向.
+(1) $\lvert\overrightarrow{OA}\rvert=4$, 点 $A$ 在点 $O$ 正南方向;
+(2) $\lvert\overrightarrow{OB}\rvert=2\sqrt{2}$, 点 $B$ 在点 $O$ 北偏西 $45^\circ$ 方向;
+(3) $\lvert\overrightarrow{OC}\rvert=2$, 点 $C$ 在点 $O$ 南偏西 $30^\circ$ 方向.
 (图: 空白方格坐标纸; 与 (第 2 题) 的折线图 $MPQRST$ 分列左右)
 
 2. 如图, 点 $O$ 是 $\square{A}BCD$ 的对角线的交点, 且 $\overrightarrow{OA}=a$, $\overrightarrow{OB}=b$, $\overrightarrow{AB}=c$, 分别写出 $\square{A}BCD$ 和折线 $MPQRST$ 中与 $a$, $b$, $c$ 相等的向量.
@@ -44,18 +44,18 @@
 
 ## 练习 | 6.2 平面向量的运算 (数量积)
 
-1. 已知 $\left|p\right|=8$, $\left|q\right|=6$, $p$ 和 $q$ 的夹角是 $60^\circ$, 求 $p\cdot{}q$.
+1. 已知 $\lvert{}p\rvert=8$, $\lvert{}q\rvert=6$, $p$ 和 $q$ 的夹角是 $60^\circ$, 求 $p\cdot{}q$.
 
 2. 已知 $\triangle{}ABC$ 中, $\overrightarrow{AB}=a$, $\overrightarrow{AC}=b$, 当 $a\cdot{}b<0$ 或 $a\cdot{}b=0$ 时, 试判断 $\triangle{}ABC$ 的形状.
 
-3. 已知 $\left|a\right|=6$, $e$ 为单位向量, 当向量 $a$, $e$ 的夹角 $\theta$ 分别等于 $45^\circ$, $90^\circ$, $135^\circ$ 时, 求向量 $a$ 在向量 $e$ 上的投影向量.
+3. 已知 $\lvert{}a\rvert=6$, $e$ 为单位向量, 当向量 $a$, $e$ 的夹角 $\theta$ 分别等于 $45^\circ$, $90^\circ$, $135^\circ$ 时, 求向量 $a$ 在向量 $e$ 上的投影向量.
 
 ## 练习 | 6.2 平面向量的运算 (数量积的运算律)
 
-1. 已知 $\left|a\right|=1$, $\left|b\right|=2$, $\left|c\right|=3$, 向量 $a$ 与 $b$ 的夹角为 $\frac{\pi}{6}$, 向量 $b$ 与 $c$ 的夹角为 $\frac{\pi}{4}$, 计算:
+1. 已知 $\lvert{}a\rvert=1$, $\lvert{}b\rvert=2$, $\lvert{}c\rvert=3$, 向量 $a$ 与 $b$ 的夹角为 $\frac{\pi}{6}$, 向量 $b$ 与 $c$ 的夹角为 $\frac{\pi}{4}$, 计算:
 (1) $(a\cdot{}b)c$; (2) $a(b\cdot{}c)$.
 
-2. 已知 $\left|a\right|=\sqrt{2}$, $\left|b\right|=1$, 且 $a-b$ 与 $a+2b$ 互相垂直, 求证 $a\perp{}b$.
+2. 已知 $\lvert{}a\rvert=\sqrt{2}$, $\lvert{}b\rvert=1$, 且 $a-b$ 与 $a+2b$ 互相垂直, 求证 $a\perp{}b$.
 
 3. 求证: $(a+b)^2-(a-b)^2=4a\cdot{}b$.
 
@@ -85,7 +85,7 @@
 
 7. 已知 $a$, $b$ 为两个非零向量,
 (1) 求作向量 $a+b$, $a-b$;
-(2) 当向量 $a$, $b$ 成什么位置关系时, 满足 $\left|a+b\right|=\left|a-b\right|$? (不要求证明)
+(2) 当向量 $a$, $b$ 成什么位置关系时, 满足 $\lvert{}a+b\rvert=\lvert{}a-b\rvert$? (不要求证明)
 
 8. 化简:
 (1) $5(2a-2b)+4(2b-3a)$;
@@ -97,11 +97,11 @@
 (图: 三角形 $ABC$, $AB$ 上取 $M$, $AC$ 上取 $N$, 连 $MN$)
 
 10. 填空:
-(1) 若 $a$, $b$ 满足 $\left|a\right|=2$, $\left|b\right|=3$, 则 $\left|a+b\right|$ 的最大值为______, 最小值为______;
+(1) 若 $a$, $b$ 满足 $\lvert{}a\rvert=2$, $\lvert{}b\rvert=3$, 则 $\lvert{}a+b\rvert$ 的最大值为______, 最小值为______;
 (2) 当不共线的向量 $a$, $b$ 满足______时, $a+b$ 平分 $a$ 与 $b$ 的夹角.
 
-11. (1) 已知 $\left|a\right|=3$, $\left|b\right|=4$, 且 $a$ 与 $b$ 的夹角 $\theta=150^\circ$, 求 $a\cdot{}b$, $(a+b)^2$, $\left|a+b\right|$;
-(2) 已知 $\left|a\right|=2$, $\left|b\right|=5$, 且 $a\cdot{}b=-3$, 求 $\left|a+b\right|$, $\left|a-b\right|$.
+11. (1) 已知 $\lvert{}a\rvert=3$, $\lvert{}b\rvert=4$, 且 $a$ 与 $b$ 的夹角 $\theta=150^\circ$, 求 $a\cdot{}b$, $(a+b)^2$, $\lvert{}a+b\rvert$;
+(2) 已知 $\lvert{}a\rvert=2$, $\lvert{}b\rvert=5$, 且 $a\cdot{}b=-3$, 求 $\lvert{}a+b\rvert$, $\lvert{}a-b\rvert$.
 
 12. 求证:
 
@@ -112,7 +112,7 @@ $$
 综合运用
 
 13. 根据下列各小题中的条件, 分别判断四边形 $ABCD$ 的形状, 并给出证明:
-(1) $\overrightarrow{AD}=\overrightarrow{BC}$; (2) $\overrightarrow{AD}=\frac{1}{3}\overrightarrow{BC}$; (3) $\overrightarrow{AB}=\overrightarrow{DC}$, 且 $\left|\overrightarrow{AB}\right|=\left|\overrightarrow{AD}\right|$.
+(1) $\overrightarrow{AD}=\overrightarrow{BC}$; (2) $\overrightarrow{AD}=\frac{1}{3}\overrightarrow{BC}$; (3) $\overrightarrow{AB}=\overrightarrow{DC}$, 且 $\lvert\overrightarrow{AB}\rvert=\lvert\overrightarrow{AD}\rvert$.
 
 14. 在 $\triangle{}ABC$ 中, $\overrightarrow{AD}=\frac{1}{4}\overrightarrow{AB}$, $DE\parallel{}BC$, 且与边 $AC$ 相交于点 $E$, $\triangle{}ABC$ 的中线 $AM$ 与 $DE$ 相交于点 $N$. 设 $\overrightarrow{AB}=a$, $\overrightarrow{AC}=b$, 用 $a$, $b$ 分别表示向量 $\overrightarrow{AE}$, $\overrightarrow{BC}$, $\overrightarrow{DE}$, $\overrightarrow{DB}$, $\overrightarrow{EC}$, $\overrightarrow{DN}$, $\overrightarrow{AN}$.
 
