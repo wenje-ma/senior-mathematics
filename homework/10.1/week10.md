@@ -15,7 +15,7 @@
 (1) $\sin{}x\ge\frac{\sqrt{3}}{2}\,(x\in\mathbf{R})$; (2) $\sqrt{2}+2\cos{}x\ge0\,(x\in\mathbf{R})$.
 
 12. 下列四个函数中, 以 $\pi$ 为最小正周期, 且在区间 $(\frac{\pi}{2},\pi)$ 上单调递减的是（  ）.
-(A) $y=|\sin{}x|$ (B) $y=\cos{}x$ (C) $y=\tan{}x$ (D) $y=\cos\frac{x}{2}$
+(A) $y=\left|\sin{}x\right|$ (B) $y=\cos{}x$ (C) $y=\tan{}x$ (D) $y=\cos\frac{x}{2}$
 
 13. 若 $x$ 是斜三角形的一个内角, 写出使下列不等式成立的 $x$ 的集合:
 (1) $1+\tan{}x\le0$; (2) $\tan{}x-\sqrt{3}\ge0$.

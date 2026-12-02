@@ -42,7 +42,7 @@ $A(0,2,4)$, $B(1,0,5)$, $C(0,2,0)$, $D(1,3,4)$.
 (2) 写出向量 $\overrightarrow{BB'}$, $\overrightarrow{A'C'}$ 的坐标.
 (图: 长方体 $OABC-D'A'B'C'$, $O$ 为原点, $OA$ 沿 $x$ 轴, $OC$ 沿 $y$ 轴, $OD'$ 沿 $z$ 轴, 上底面 $A'C'$ 与 $B'D'$ 交于 $P$)
 
-4. 已知点 $B$ 是点 $A(3,4,5)$ 在坐标平面 $Oxy$ 内的射影, 求 $|\overrightarrow{OB}|$.
+4. 已知点 $B$ 是点 $A(3,4,5)$ 在坐标平面 $Oxy$ 内的射影, 求 $\left|\overrightarrow{OB}\right|$.
 
 ## 练习 | 1.3 空间向量及其运算的坐标表示 (空间向量运算的坐标表示)
 

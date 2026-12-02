@@ -37,9 +37,9 @@
 
 ## 练习 | 7.5 正态分布
 
-1. 设随机变量 $X\sim{}N(0,1)$, 则 $X$ 的密度函数为____, $P(X\leqslant0)=$____, $P(|X|\leqslant1)=$____, $P(X\leqslant1)=$____, $P(X>1)=$____. (精确到 $0.0001$.)
+1. 设随机变量 $X\sim{}N(0,1)$, 则 $X$ 的密度函数为____, $P(X\leqslant0)=$____, $P(\left|X\right|\leqslant1)=$____, $P(X\leqslant1)=$____, $P(X>1)=$____. (精确到 $0.0001$.)
 
-2. 设随机变量 $X\sim{}N(0,2^2)$, 随机变量 $Y\sim{}N(0,3^2)$, 画出分布密度曲线草图, 并指出 $P(X\leqslant-2)$ 与 $P(X\leqslant2)$ 的关系, 以及 $P(|X|\leqslant1)$ 与 $P(|Y|\leqslant1)$ 之间的大小关系.
+2. 设随机变量 $X\sim{}N(0,2^2)$, 随机变量 $Y\sim{}N(0,3^2)$, 画出分布密度曲线草图, 并指出 $P(X\leqslant-2)$ 与 $P(X\leqslant2)$ 的关系, 以及 $P(\left|X\right|\leqslant1)$ 与 $P(\left|Y\right|\leqslant1)$ 之间的大小关系.
 
 3. 举出两个服从正态分布的随机变量的例子.
 

@@ -7,7 +7,7 @@
 拓广探索
 
 15. 如图, 设 $Ox$, $Oy$ 是平面内相交成 $60^\circ$ 角的两条数轴, $e_1$, $e_2$ 分别是与 $x$ 轴、$y$ 轴正方向同向的单位向量. 若向量 $\overrightarrow{OP}=xe_1+ye_2$, 则把有序数对 $(x,y)$ 叫做向量 $\overrightarrow{OP}$ 在坐标系 $Oxy$ 中的坐标. 设 $\overrightarrow{OP}=3e_1+2e_2$.
-(1) 计算 $|\overrightarrow{OP}|$ 的大小;
+(1) 计算 $\left|\overrightarrow{OP}\right|$ 的大小;
 (2) 根据平面向量基本定理判断, 本题中对向量坐标的规定是否合理.
 (图: 斜坐标系 $Ox$, $Oy$ 夹角 $60^\circ$, 单位向量 $e_1$, $e_2$, 向量 $a$ 及其分解虚线)
 
@@ -52,11 +52,11 @@ $$
 
 复习巩固
 
-1. 若非零向量 $\overrightarrow{AB}$ 与 $\overrightarrow{AC}$ 满足 $(\frac{\overrightarrow{AB}}{|\overrightarrow{AB}|}+\frac{\overrightarrow{AC}}{|\overrightarrow{AC}|})\cdot\overrightarrow{BC}=0$, 且 $\frac{\overrightarrow{AB}}{|\overrightarrow{AB}|}\cdot\frac{\overrightarrow{AC}}{|\overrightarrow{AC}|}=\frac{1}{2}$, 则 $\triangle{}ABC$ 为（  ）.
+1. 若非零向量 $\overrightarrow{AB}$ 与 $\overrightarrow{AC}$ 满足 $(\frac{\overrightarrow{AB}}{\left|\overrightarrow{AB}\right|}+\frac{\overrightarrow{AC}}{\left|\overrightarrow{AC}\right|})\cdot\overrightarrow{BC}=0$, 且 $\frac{\overrightarrow{AB}}{\left|\overrightarrow{AB}\right|}\cdot\frac{\overrightarrow{AC}}{\left|\overrightarrow{AC}\right|}=\frac{1}{2}$, 则 $\triangle{}ABC$ 为（  ）.
 (A) 三边均不相等的三角形 (B) 直角三角形
 (C) 底边和腰不相等的等腰三角形 (D) 等边三角形
 
-2. 已知 $O$, $N$, $P$ 在 $\triangle{}ABC$ 所在平面内, 满足 $|\overrightarrow{OA}|=|\overrightarrow{OB}|=|\overrightarrow{OC}|$, $\overrightarrow{NA}+\overrightarrow{NB}+\overrightarrow{NC}=0$, 且 $\overrightarrow{PA}\cdot\overrightarrow{PB}=\overrightarrow{PB}\cdot\overrightarrow{PC}=\overrightarrow{PC}\cdot\overrightarrow{PA}$, 则点 $O$, $N$, $P$ 依次是 $\triangle{}ABC$ 的（  ）.
+2. 已知 $O$, $N$, $P$ 在 $\triangle{}ABC$ 所在平面内, 满足 $\left|\overrightarrow{OA}\right|=\left|\overrightarrow{OB}\right|=\left|\overrightarrow{OC}\right|$, $\overrightarrow{NA}+\overrightarrow{NB}+\overrightarrow{NC}=0$, 且 $\overrightarrow{PA}\cdot\overrightarrow{PB}=\overrightarrow{PB}\cdot\overrightarrow{PC}=\overrightarrow{PC}\cdot\overrightarrow{PA}$, 则点 $O$, $N$, $P$ 依次是 $\triangle{}ABC$ 的（  ）.
 (A) 重心, 外心, 垂心 (B) 重心, 外心, 内心
 (C) 外心, 重心, 垂心 (D) 外心, 重心, 内心
 
@@ -91,7 +91,7 @@ $$
 12. 如图, 在 $\triangle{}ABC$ 中, 已知 $AB=2$, $AC=5$, $\angle{}BAC=60^\circ$, $BC$, $AC$ 边上的两条中线 $AM$, $BN$ 相交于点 $P$, 求 $\angle{}MPN$ 的余弦值.
 (图: 三角形 $ABC$, $BC$ 中点 $M$, $AC$ 中点 $N$, 两条中线交于 $P$)
 
-13. 一条河的两岸平行, 河的宽度 $d=500$ m, 一艘船从河岸边的 $A$ 处出发到河对岸. 已知船在静水中的速度 $v_1$ 的大小为 $|v_1|=10$ km/h, 水流速度 $v_2$ 的大小为 $|v_2|=2$ km/h. 如果要是使船行驶的时间最短, 那么船行驶的距离与合速度的大小的比值必须最小. 此时我们分三种情况讨论:
+13. 一条河的两岸平行, 河的宽度 $d=500$ m, 一艘船从河岸边的 $A$ 处出发到河对岸. 已知船在静水中的速度 $v_1$ 的大小为 $\left|v_1\right|=10$ km/h, 水流速度 $v_2$ 的大小为 $\left|v_2\right|=2$ km/h. 如果要是使船行驶的时间最短, 那么船行驶的距离与合速度的大小的比值必须最小. 此时我们分三种情况讨论:
 (1) 当船逆流行驶, 与水流成钝角时;
 (2) 当船顺流行驶, 与水流成锐角时;
 (3) 当船垂直于对岸行驶, 与水流成直角时.
