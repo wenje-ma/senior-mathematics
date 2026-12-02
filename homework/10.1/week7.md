@@ -20,9 +20,9 @@
 
 ## 练习 | 5.2 三角函数的概念 (5.2.1 三角函数的概念)
 
-1. 利用三角函数定义, 求 $0$, $\frac{\pi}{2}$, $\pi$, $\frac{3\pi}{2}$ 的三个三角函数值.
+1. 利用三角函数定义, 求 $0$, $\fr{\pi}{2}$, $\pi$, $\fr{3\pi}{2}$ 的三个三角函数值.
 
-2. 利用三角函数定义, 求 $\frac{7\pi}{6}$ 的三个三角函数值.
+2. 利用三角函数定义, 求 $\fr{7\pi}{6}$ 的三个三角函数值.
 
 3. 已知角 $\theta$ 的终边过点 $P(-12,5)$, 求角 $\theta$ 的三角函数值.
 
@@ -30,13 +30,13 @@
 
 ## 练习 | 5.2 三角函数的概念 (5.2.1 三角函数的概念)
 
-1. 填表: (表: $\alpha$ 取 $2\pi$, $\frac{13\pi}{6}$, $-\pi$, $-\frac{4\pi}{3}$, $\frac{15\pi}{4}$, 填写 $\sin\alpha$, $\cos\alpha$, $\tan\alpha$ 的值)
+1. 填表: (表: $\alpha$ 取 $2\pi$, $\fr{13\pi}{6}$, $-\pi$, $-\fr{4\pi}{3}$, $\fr{15\pi}{4}$, 填写 $\sin\alpha$, $\cos\alpha$, $\tan\alpha$ 的值)
 
-2. (口答) 设 $\alpha$ 是三角形的一个内角, 在 $\sin\alpha$, $\cos\alpha$, $\tan\alpha$, $\tan\frac{\alpha}{2}$ 中, 哪些有可能取负值?
+2. (口答) 设 $\alpha$ 是三角形的一个内角, 在 $\sin\alpha$, $\cos\alpha$, $\tan\alpha$, $\tan\fr{\alpha}{2}$ 中, 哪些有可能取负值?
 
 3. 确定下列三角函数值的符号:
-(1) $\sin156^\circ$; (2) $\cos\frac{16}{5}\pi$; (3) $\cos(-450^\circ)$;
-(4) $\tan(-\frac{17}{8}\pi)$; (5) $\sin(-\frac{4\pi}{3})$; (6) $\tan556^\circ$.
+(1) $\sin156^\circ$; (2) $\cos\fr{16}{5}\pi$; (3) $\cos(-450^\circ)$;
+(4) $\tan(-\fr{17}{8}\pi)$; (5) $\sin(-\fr{4\pi}{3})$; (6) $\tan556^\circ$.
 
 4. 对于 ①$\sin\theta>0$, ②$\sin\theta<0$, ③$\cos\theta>0$, ④$\cos\theta<0$, ⑤$\tan\theta>0$ 与 ⑥$\tan\theta<0$, 选择恰当的关系式序号填空:
 (1) 角 $\theta$ 为第一象限角的充要条件是______;
@@ -45,18 +45,18 @@
 (4) 角 $\theta$ 为第四象限角的充要条件是______.
 
 5. 求下列三角函数值 (可用计算工具, 第 (1) 题精确到 0.000 1):
-(1) $\cos1\,109^\circ$; (2) $\tan\frac{19\pi}{3}$; (3) $\sin(-1\,050^\circ)$; (4) $\tan(-\frac{31\pi}{4})$.
+(1) $\cos1\,109^\circ$; (2) $\tan\fr{19\pi}{3}$; (3) $\sin(-1\,050^\circ)$; (4) $\tan(-\fr{31\pi}{4})$.
 
 ## 练习 | 5.2 三角函数的概念 (5.2.2 同角三角函数的基本关系)
 
-1. 已知 $\cos\alpha=-\frac{4}{5}$, 且 $\alpha$ 为第三象限角, 求 $\sin\alpha$, $\tan\alpha$ 的值.
+1. 已知 $\cos\alpha=-\fr{4}{5}$, 且 $\alpha$ 为第三象限角, 求 $\sin\alpha$, $\tan\alpha$ 的值.
 
 2. 已知 $\tan\varphi=-\sqrt{3}$, 求 $\sin\varphi$, $\cos\varphi$ 的值.
 
 3. 已知 $\sin\theta=0.35$, 求 $\cos\theta$, $\tan\theta$ 的值 (精确到 0.01).
 
 4. 化简:
-(1) $\cos\theta\tan\theta$; (2) $\frac{2\cos^2\alpha-1}{1-2\sin^2\alpha}$; (3) $(1+\tan^2\alpha)\cos^2\alpha$.
+(1) $\cos\theta\tan\theta$; (2) $\fr{2\cos^2\alpha-1}{1-2\sin^2\alpha}$; (3) $(1+\tan^2\alpha)\cos^2\alpha$.
 
 5. 求证: $\sin^4\alpha+\sin^2\alpha\cos^2\alpha+\cos^2\alpha=1$.
 
@@ -65,22 +65,22 @@
 ## 习题 5.2 | 5.2 三角函数的概念
 
 1. 用定义法、公式一求下列角的三个三角函数值 (可用计算工具):
-(1) $-\frac{17\pi}{3}$; (2) $\frac{21\pi}{4}$; (3) $-\frac{23\pi}{6}$; (4) $1\,500^\circ$.
+(1) $-\fr{17\pi}{3}$; (2) $\fr{21\pi}{4}$; (3) $-\fr{23\pi}{6}$; (4) $1\,500^\circ$.
 
 2. 已知角 $\alpha$ 的终边上有一点 $P$ 的坐标是 $(3a,4a)$, 其中 $a\neq0$, 求 $\sin\alpha$, $\cos\alpha$, $\tan\alpha$ 的值.
 
 3. 计算:
 (1) $6\sin(-90^\circ)+3\sin0^\circ-8\sin270^\circ+12\cos180^\circ$;
 (2) $10\cos270^\circ+4\sin0^\circ+9\tan0^\circ+15\cos360^\circ$;
-(3) $2\cos\frac{\pi}{2}-\tan\frac{\pi}{4}+\frac{3}{4}\tan^2\frac{\pi}{6}-\sin\frac{\pi}{6}+\cos^2\frac{\pi}{6}+\sin\frac{3\pi}{2}$;
-(4) $\sin^2\frac{\pi}{3}+\cos^4\frac{3\pi}{2}-\tan^2\frac{\pi}{3}$.
+(3) $2\cos\fr{\pi}{2}-\tan\fr{\pi}{4}+\fr{3}{4}\tan^2\fr{\pi}{6}-\sin\fr{\pi}{6}+\cos^2\fr{\pi}{6}+\sin\fr{3\pi}{2}$;
+(4) $\sin^2\fr{\pi}{3}+\cos^4\fr{3\pi}{2}-\tan^2\fr{\pi}{3}$.
 
 4. 化简:
 (1) $a\sin0^\circ+b\cos90^\circ+c\tan180^\circ$;
 (2) $-p^2\cos180^\circ+q^2\sin90^\circ-2pq\cos0^\circ$;
-(3) $a^2\cos2\pi-b^2\sin\frac{3\pi}{2}+ab\cos\pi-ab\sin\frac{\pi}{2}$;
-(4) $m\tan0+n\cos\frac{1}{2}\pi-p\sin\pi-q\cos\frac{3}{2}\pi-r\sin2\pi$.
+(3) $a^2\cos2\pi-b^2\sin\fr{3\pi}{2}+ab\cos\pi-ab\sin\fr{\pi}{2}$;
+(4) $m\tan0+n\cos\fr{1}{2}\pi-p\sin\pi-q\cos\fr{3}{2}\pi-r\sin2\pi$.
 
 5. 确定下列三角函数值的符号:
 (1) $\sin186^\circ$; (2) $\tan505^\circ$; (3) $\sin7.6\pi$;
-(4) $\tan(-\frac{23\pi}{4})$; (5) $\cos940^\circ$; (6) $\cos(-\frac{59\pi}{17})$.
+(4) $\tan(-\fr{23\pi}{4})$; (5) $\cos940^\circ$; (6) $\cos(-\fr{59\pi}{17})$.

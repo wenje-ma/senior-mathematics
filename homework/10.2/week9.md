@@ -120,6 +120,6 @@
 
 ## 练习 | 9.1 随机抽样 (分层随机抽样)
 
-1. 数据 $x_1$, $x_2$, $\cdots$, $x_m$ 的平均数为 $\bar{x}$, 数据 $y_1$, $y_2$, $\cdots$, $y_n$ 的平均数为 $\bar{y}$, 证明:
+1. 数据 $x_1$, $x_2$, $\cd$, $x_m$ 的平均数为 $\bar{x}$, 数据 $y_1$, $y_2$, $\cd$, $y_n$ 的平均数为 $\bar{y}$, 证明:
 
-$$\frac{\sum_{i=1}^{m}x_i+\sum_{i=1}^{n}y_i}{m+n}=\frac{m}{m+n}\bar{x}+\frac{n}{m+n}\bar{y}.$$
+$$\fr{\sum_{i=1}^{m}x_i+\sum_{i=1}^{n}y_i}{m+n}=\fr{m}{m+n}\bar{x}+\fr{n}{m+n}\bar{y}.$$

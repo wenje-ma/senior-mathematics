@@ -54,4 +54,4 @@
 
 拓广探索
 
-10. 证明: 当 $P(AB)>0$ 时, $P(ABC)=P(A)P(B\left|A\right)P\left(C\right|AB)$. 据此你能发现计算 $P(A_1A_2\cdots{}A_n)$ 的公式吗?
+10. 证明: 当 $P(AB)>0$ 时, $P(ABC)=P(A)P(B\left|A\right)P\left(C\right|AB)$. 据此你能发现计算 $P(A_1A_2\cd{}A_n)$ 的公式吗?

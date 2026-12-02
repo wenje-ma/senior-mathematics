@@ -11,20 +11,20 @@
 (图: 方格纸上若干个有向线段 $AB$, $CD$, $EF$, $GH$ 等, 起点与终点落在格点上)
 
 4. 将向量用具有同一点 $O$ 的有向线段表示.
-(1) 当 $\overrightarrow{OM}$ 与 $\overrightarrow{ON}$ 是相等向量时, 判断终点 $M$ 与 $N$ 的位置关系;
-(2) 当 $\overrightarrow{OM}$ 与 $\overrightarrow{ON}$ 是平行向量, 且 $\lvert\overrightarrow{OM}\rvert=2\lvert\overrightarrow{ON}\rvert=1$ 时, 求向量 $\overrightarrow{MN}$ 的长度, 并判断 $\overrightarrow{MN}$ 的方向与 $\overrightarrow{ON}$ 的方向之间的关系.
+(1) 当 $\ov{OM}$ 与 $\ov{ON}$ 是相等向量时, 判断终点 $M$ 与 $N$ 的位置关系;
+(2) 当 $\ov{OM}$ 与 $\ov{ON}$ 是平行向量, 且 $\lv\ov{OM}\rv=2\lv\ov{ON}\rv=1$ 时, 求向量 $\ov{MN}$ 的长度, 并判断 $\ov{MN}$ 的方向与 $\ov{ON}$ 的方向之间的关系.
 
 ## 习题 6.1 | 6.1 平面向量的概念
 
 复习巩固
 
 1. 在如图所示的坐标纸 (规定小方格的边长为 1) 中, 用直尺和圆规画出下列向量:
-(1) $\lvert\overrightarrow{OA}\rvert=4$, 点 $A$ 在点 $O$ 正南方向;
-(2) $\lvert\overrightarrow{OB}\rvert=2\sqrt{2}$, 点 $B$ 在点 $O$ 北偏西 $45^\circ$ 方向;
-(3) $\lvert\overrightarrow{OC}\rvert=2$, 点 $C$ 在点 $O$ 南偏西 $30^\circ$ 方向.
+(1) $\lv\ov{OA}\rv=4$, 点 $A$ 在点 $O$ 正南方向;
+(2) $\lv\ov{OB}\rv=2\sqrt{2}$, 点 $B$ 在点 $O$ 北偏西 $45^\circ$ 方向;
+(3) $\lv\ov{OC}\rv=2$, 点 $C$ 在点 $O$ 南偏西 $30^\circ$ 方向.
 (图: 空白方格坐标纸; 与 (第 2 题) 的折线图 $MPQRST$ 分列左右)
 
-2. 如图, 点 $O$ 是 $\square{A}BCD$ 的对角线的交点, 且 $\overrightarrow{OA}=a$, $\overrightarrow{OB}=b$, $\overrightarrow{AB}=c$, 分别写出 $\square{A}BCD$ 和折线 $MPQRST$ 中与 $a$, $b$, $c$ 相等的向量.
+2. 如图, 点 $O$ 是 $\sq{A}BCD$ 的对角线的交点, 且 $\ov{OA}=a$, $\ov{OB}=b$, $\ov{AB}=c$, 分别写出 $\sq{A}BCD$ 和折线 $MPQRST$ 中与 $a$, $b$, $c$ 相等的向量.
 (图: 上方为平行四边形 $ABCD$ 与折线 $MPQRST$ 叠在方格纸上, $M$ 在左端依次折到 $P$、$Q$、$R$、$S$、$T$)
 
 综合运用
@@ -34,7 +34,7 @@
 (2) 方向为南偏西 $60^\circ$ 的向量与北偏东 $60^\circ$ 的向量是共线向量. ( )
 (3) 直角坐标平面上的 $x$ 轴、$y$ 轴都是向量. ( )
 (4) 若 $a$ 与 $b$ 是平行向量, 则 $a=b$. ( )
-(5) 若用有向线段表示的向量 $\overrightarrow{AM}$ 与 $\overrightarrow{AN}$ 不相等, 则点 $M$ 与 $N$ 不重合. ( )
+(5) 若用有向线段表示的向量 $\ov{AM}$ 与 $\ov{AN}$ 不相等, 则点 $M$ 与 $N$ 不重合. ( )
 (6) 海拔、温度、角度都不是向量. ( )
 
 拓广探索
@@ -44,18 +44,18 @@
 
 ## 练习 | 6.2 平面向量的运算 (数量积)
 
-1. 已知 $\lvert{}p\rvert=8$, $\lvert{}q\rvert=6$, $p$ 和 $q$ 的夹角是 $60^\circ$, 求 $p\cdot{}q$.
+1. 已知 $\lv{}p\rv=8$, $\lv{}q\rv=6$, $p$ 和 $q$ 的夹角是 $60^\circ$, 求 $p\cdot{}q$.
 
-2. 已知 $\triangle{}ABC$ 中, $\overrightarrow{AB}=a$, $\overrightarrow{AC}=b$, 当 $a\cdot{}b<0$ 或 $a\cdot{}b=0$ 时, 试判断 $\triangle{}ABC$ 的形状.
+2. 已知 $\triangle{}ABC$ 中, $\ov{AB}=a$, $\ov{AC}=b$, 当 $a\cdot{}b<0$ 或 $a\cdot{}b=0$ 时, 试判断 $\triangle{}ABC$ 的形状.
 
-3. 已知 $\lvert{}a\rvert=6$, $e$ 为单位向量, 当向量 $a$, $e$ 的夹角 $\theta$ 分别等于 $45^\circ$, $90^\circ$, $135^\circ$ 时, 求向量 $a$ 在向量 $e$ 上的投影向量.
+3. 已知 $\lv{}a\rv=6$, $e$ 为单位向量, 当向量 $a$, $e$ 的夹角 $\theta$ 分别等于 $45^\circ$, $90^\circ$, $135^\circ$ 时, 求向量 $a$ 在向量 $e$ 上的投影向量.
 
 ## 练习 | 6.2 平面向量的运算 (数量积的运算律)
 
-1. 已知 $\lvert{}a\rvert=1$, $\lvert{}b\rvert=2$, $\lvert{}c\rvert=3$, 向量 $a$ 与 $b$ 的夹角为 $\frac{\pi}{6}$, 向量 $b$ 与 $c$ 的夹角为 $\frac{\pi}{4}$, 计算:
+1. 已知 $\lv{}a\rv=1$, $\lv{}b\rv=2$, $\lv{}c\rv=3$, 向量 $a$ 与 $b$ 的夹角为 $\fr{\pi}{6}$, 向量 $b$ 与 $c$ 的夹角为 $\fr{\pi}{4}$, 计算:
 (1) $(a\cdot{}b)c$; (2) $a(b\cdot{}c)$.
 
-2. 已知 $\lvert{}a\rvert=\sqrt{2}$, $\lvert{}b\rvert=1$, 且 $a-b$ 与 $a+2b$ 互相垂直, 求证 $a\perp{}b$.
+2. 已知 $\lv{}a\rv=\sqrt{2}$, $\lv{}b\rv=1$, 且 $a-b$ 与 $a+2b$ 互相垂直, 求证 $a\perp{}b$.
 
 3. 求证: $(a+b)^2-(a-b)^2=4a\cdot{}b$.
 
@@ -72,36 +72,36 @@
 3. 一艘船垂直于对岸航行, 航行速度的大小为 16 km/h, 同时河水流速的大小为 4 km/h. 求船实际航行的速度的大小与方向 (精确到 $1^\circ$).
 
 4. 化简:
-(1) $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA}$; (2) $(\overrightarrow{AB}+\overrightarrow{MB})+\overrightarrow{BO}+\overrightarrow{OM}$;
-(3) $\overrightarrow{OA}+\overrightarrow{OC}+\overrightarrow{BO}+\overrightarrow{CO}$; (4) $\overrightarrow{AB}-\overrightarrow{AC}+\overrightarrow{BD}-\overrightarrow{CD}$;
-(5) $\overrightarrow{OA}-\overrightarrow{OD}+\overrightarrow{AD}$; (6) $\overrightarrow{AB}-\overrightarrow{AD}-\overrightarrow{DC}$;
-(7) $\overrightarrow{NQ}+\overrightarrow{QP}+\overrightarrow{MN}-\overrightarrow{MP}$.
+(1) $\ov{AB}+\ov{BC}+\ov{CA}$; (2) $(\ov{AB}+\ov{MB})+\ov{BO}+\ov{OM}$;
+(3) $\ov{OA}+\ov{OC}+\ov{BO}+\ov{CO}$; (4) $\ov{AB}-\ov{AC}+\ov{BD}-\ov{CD}$;
+(5) $\ov{OA}-\ov{OD}+\ov{AD}$; (6) $\ov{AB}-\ov{AD}-\ov{DC}$;
+(7) $\ov{NQ}+\ov{QP}+\ov{MN}-\ov{MP}$.
 
 5. 作图验证:
-(1) $\frac{1}{2}(a+b)+\frac{1}{2}(a-b)=a$; (2) $\frac{1}{2}(a+b)-\frac{1}{2}(a-b)=b$.
+(1) $\fr{1}{2}(a+b)+\fr{1}{2}(a-b)=a$; (2) $\fr{1}{2}(a+b)-\fr{1}{2}(a-b)=b$.
 
 6. (1) 已知向量 $a$, $b$, 求作向量 $c$, 使 $a+b+c=0$.
 (2) (1) 中表示 $a$, $b$, $c$ 的有向线段能构成三角形吗?
 
 7. 已知 $a$, $b$ 为两个非零向量,
 (1) 求作向量 $a+b$, $a-b$;
-(2) 当向量 $a$, $b$ 成什么位置关系时, 满足 $\lvert{}a+b\rvert=\lvert{}a-b\rvert$? (不要求证明)
+(2) 当向量 $a$, $b$ 成什么位置关系时, 满足 $\lv{}a+b\rv=\lv{}a-b\rv$? (不要求证明)
 
 8. 化简:
 (1) $5(2a-2b)+4(2b-3a)$;
 (2) $6(a-3b+c)-4(-a+b-c)$;
-(3) $\frac{1}{2}[(3a-2b)+5a-\frac{1}{3}(6a-9b)]$;
+(3) $\fr{1}{2}[(3a-2b)+5a-\fr{1}{3}(6a-9b)]$;
 (4) $(x-y)(a+b)-(x-y)(a-b)$.
 
-9. 如图, $\overrightarrow{AM}=\frac{1}{3}\overrightarrow{AB}$, $\overrightarrow{AN}=\frac{1}{3}\overrightarrow{AC}$. 求证 $\overrightarrow{MN}=\frac{1}{3}\overrightarrow{BC}$.
+9. 如图, $\ov{AM}=\fr{1}{3}\ov{AB}$, $\ov{AN}=\fr{1}{3}\ov{AC}$. 求证 $\ov{MN}=\fr{1}{3}\ov{BC}$.
 (图: 三角形 $ABC$, $AB$ 上取 $M$, $AC$ 上取 $N$, 连 $MN$)
 
 10. 填空:
-(1) 若 $a$, $b$ 满足 $\lvert{}a\rvert=2$, $\lvert{}b\rvert=3$, 则 $\lvert{}a+b\rvert$ 的最大值为______, 最小值为______;
+(1) 若 $a$, $b$ 满足 $\lv{}a\rv=2$, $\lv{}b\rv=3$, 则 $\lv{}a+b\rv$ 的最大值为______, 最小值为______;
 (2) 当不共线的向量 $a$, $b$ 满足______时, $a+b$ 平分 $a$ 与 $b$ 的夹角.
 
-11. (1) 已知 $\lvert{}a\rvert=3$, $\lvert{}b\rvert=4$, 且 $a$ 与 $b$ 的夹角 $\theta=150^\circ$, 求 $a\cdot{}b$, $(a+b)^2$, $\lvert{}a+b\rvert$;
-(2) 已知 $\lvert{}a\rvert=2$, $\lvert{}b\rvert=5$, 且 $a\cdot{}b=-3$, 求 $\lvert{}a+b\rvert$, $\lvert{}a-b\rvert$.
+11. (1) 已知 $\lv{}a\rv=3$, $\lv{}b\rv=4$, 且 $a$ 与 $b$ 的夹角 $\theta=150^\circ$, 求 $a\cdot{}b$, $(a+b)^2$, $\lv{}a+b\rv$;
+(2) 已知 $\lv{}a\rv=2$, $\lv{}b\rv=5$, 且 $a\cdot{}b=-3$, 求 $\lv{}a+b\rv$, $\lv{}a-b\rv$.
 
 12. 求证:
 
@@ -112,16 +112,16 @@ $$
 综合运用
 
 13. 根据下列各小题中的条件, 分别判断四边形 $ABCD$ 的形状, 并给出证明:
-(1) $\overrightarrow{AD}=\overrightarrow{BC}$; (2) $\overrightarrow{AD}=\frac{1}{3}\overrightarrow{BC}$; (3) $\overrightarrow{AB}=\overrightarrow{DC}$, 且 $\lvert\overrightarrow{AB}\rvert=\lvert\overrightarrow{AD}\rvert$.
+(1) $\ov{AD}=\ov{BC}$; (2) $\ov{AD}=\fr{1}{3}\ov{BC}$; (3) $\ov{AB}=\ov{DC}$, 且 $\lv\ov{AB}\rv=\lv\ov{AD}\rv$.
 
-14. 在 $\triangle{}ABC$ 中, $\overrightarrow{AD}=\frac{1}{4}\overrightarrow{AB}$, $DE\parallel{}BC$, 且与边 $AC$ 相交于点 $E$, $\triangle{}ABC$ 的中线 $AM$ 与 $DE$ 相交于点 $N$. 设 $\overrightarrow{AB}=a$, $\overrightarrow{AC}=b$, 用 $a$, $b$ 分别表示向量 $\overrightarrow{AE}$, $\overrightarrow{BC}$, $\overrightarrow{DE}$, $\overrightarrow{DB}$, $\overrightarrow{EC}$, $\overrightarrow{DN}$, $\overrightarrow{AN}$.
+14. 在 $\triangle{}ABC$ 中, $\ov{AD}=\fr{1}{4}\ov{AB}$, $DE\parallel{}BC$, 且与边 $AC$ 相交于点 $E$, $\triangle{}ABC$ 的中线 $AM$ 与 $DE$ 相交于点 $N$. 设 $\ov{AB}=a$, $\ov{AC}=b$, 用 $a$, $b$ 分别表示向量 $\ov{AE}$, $\ov{BC}$, $\ov{DE}$, $\ov{DB}$, $\ov{EC}$, $\ov{DN}$, $\ov{AN}$.
 
-15. 如图, 在任意四边形 $ABCD$ 中, $E$, $F$ 分别为 $AD$, $BC$ 的中点, 求证: $\overrightarrow{AB}+\overrightarrow{DC}=2\overrightarrow{EF}$.
+15. 如图, 在任意四边形 $ABCD$ 中, $E$, $F$ 分别为 $AD$, $BC$ 的中点, 求证: $\ov{AB}+\ov{DC}=2\ov{EF}$.
 (图: 四边形 $ABCD$, $AD$ 中点 $E$, $BC$ 中点 $F$, 连 $EF$)
 
 16. 飞机从甲地沿北偏西 $15^\circ$ 的方向飞行 1 400 km 到达乙地, 再从乙地沿南偏东 $75^\circ$ 的方向飞行 1 400 km 到达丙地. 画出飞机飞行的位移示意图, 并说明丙地在甲地的什么方向? 丙地距甲地多远?
 
-17. (1) 如图 (1), 在 $\triangle{}ABC$ 中, 计算 $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA}$;
-(2) 如图 (2), 在四边形 $ABCD$ 中, 计算 $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}+\overrightarrow{DA}$;
-(3) 如图 (3), 在 $n$ 边形 $A_1A_2A_3\cdots{}A_n$ 中, $\overrightarrow{A_1A_2}+\overrightarrow{A_2A_3}+\overrightarrow{A_3A_4}+\cdots+\overrightarrow{A_{n-1}A_n}+\overrightarrow{A_nA_1}=$? 证明你的结论.
-(图: (1) 三角形 $ABC$ 三边依次标有向箭头 $A\to{}B\to{}C\to{}A$; (2) 四边形 $ABCD$ 四边依次标有向箭头; (3) $n$ 边形 $A_1A_2\cdots{}A_n$ 各边依次标有向箭头)
+17. (1) 如图 (1), 在 $\triangle{}ABC$ 中, 计算 $\ov{AB}+\ov{BC}+\ov{CA}$;
+(2) 如图 (2), 在四边形 $ABCD$ 中, 计算 $\ov{AB}+\ov{BC}+\ov{CD}+\ov{DA}$;
+(3) 如图 (3), 在 $n$ 边形 $A_1A_2A_3\cd{}A_n$ 中, $\ov{A_1A_2}+\ov{A_2A_3}+\ov{A_3A_4}+\cd+\ov{A_{n-1}A_n}+\ov{A_nA_1}=$? 证明你的结论.
+(图: (1) 三角形 $ABC$ 三边依次标有向箭头 $A\to{}B\to{}C\to{}A$; (2) 四边形 $ABCD$ 四边依次标有向箭头; (3) $n$ 边形 $A_1A_2\cd{}A_n$ 各边依次标有向箭头)

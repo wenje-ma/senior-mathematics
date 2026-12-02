@@ -6,8 +6,8 @@
 
 拓广探索
 
-15. 如图, 设 $Ox$, $Oy$ 是平面内相交成 $60^\circ$ 角的两条数轴, $e_1$, $e_2$ 分别是与 $x$ 轴、$y$ 轴正方向同向的单位向量. 若向量 $\overrightarrow{OP}=xe_1+ye_2$, 则把有序数对 $(x,y)$ 叫做向量 $\overrightarrow{OP}$ 在坐标系 $Oxy$ 中的坐标. 设 $\overrightarrow{OP}=3e_1+2e_2$.
-(1) 计算 $\lvert\overrightarrow{OP}\rvert$ 的大小;
+15. 如图, 设 $Ox$, $Oy$ 是平面内相交成 $60^\circ$ 角的两条数轴, $e_1$, $e_2$ 分别是与 $x$ 轴、$y$ 轴正方向同向的单位向量. 若向量 $\ov{OP}=xe_1+ye_2$, 则把有序数对 $(x,y)$ 叫做向量 $\ov{OP}$ 在坐标系 $Oxy$ 中的坐标. 设 $\ov{OP}=3e_1+2e_2$.
+(1) 计算 $\lv\ov{OP}\rv$ 的大小;
 (2) 根据平面向量基本定理判断, 本题中对向量坐标的规定是否合理.
 (图: 斜坐标系 $Ox$, $Oy$ 夹角 $60^\circ$, 单位向量 $e_1$, $e_2$, 向量 $a$ 及其分解虚线)
 
@@ -20,11 +20,11 @@ $$
 ## 练习 | 6.4 平面向量的应用 (余弦定理)
 
 1. (1) 在 $\triangle{}ABC$ 中, 已知 $b=12.9$ cm, $c=15.4$ cm, $A=42.3^\circ$, 解这个三角形 (角度精确到 $0.1^\circ$, 边长精确到 $0.1$ cm);
-(2) 在 $\triangle{}ABC$ 中, 已知 $a=5$, $b=2$, $C=\frac{\pi}{3}$, 求 $c$.
+(2) 在 $\triangle{}ABC$ 中, 已知 $a=5$, $b=2$, $C=\fr{\pi}{3}$, 求 $c$.
 
 2. 在 $\triangle{}ABC$ 中, 已知 $a=2$, $b=\sqrt{2}$, $c=\sqrt{3}+1$, 解这个三角形.
 
-3. 在 $\triangle{}ABC$ 中, 已知 $b=5$, $c=2$, 锐角 $A$ 满足 $\sin{}A=\frac{\sqrt{231}}{20}$, 求 $C$ (精确到 $1^\circ$).
+3. 在 $\triangle{}ABC$ 中, 已知 $b=5$, $c=2$, 锐角 $A$ 满足 $\sin{}A=\fr{\sqrt{231}}{20}$, 求 $C$ (精确到 $1^\circ$).
 
 ## 练习 | 6.4 平面向量的应用 (正弦定理)
 
@@ -32,17 +32,17 @@ $$
 (1) 在 $\triangle{}ABC$ 中, 已知 $A=60^\circ$, $B=45^\circ$, $c=20$ cm;
 (2) 在 $\triangle{}ABC$ 中, 已知 $a=20$ cm, $b=11$ cm, $B=30^\circ$.
 
-2. (1) 在 $\triangle{}ABC$ 中, 已知 $a=2$, $c=\frac{2\sqrt{3}}{3}$, $A=120^\circ$, 求 $b$ 和 $C$;
+2. (1) 在 $\triangle{}ABC$ 中, 已知 $a=2$, $c=\fr{2\sqrt{3}}{3}$, $A=120^\circ$, 求 $b$ 和 $C$;
 (2) 在 $\triangle{}ABC$ 中, 已知 $b=2$, $A=45^\circ$, $C=75^\circ$, 求 $c$.
 
-3. 在 $\triangle{}ABC$ 中, 已知 $\cos{}A=\frac{4}{5}$, $B=\frac{\pi}{3}$, $b=\sqrt{3}$, 求 $a$, $c$.
+3. 在 $\triangle{}ABC$ 中, 已知 $\cos{}A=\fr{4}{5}$, $B=\fr{\pi}{3}$, $b=\sqrt{3}$, 求 $a$, $c$.
 
 ## 练习 | 6.4 平面向量的应用 (余弦定理、正弦定理应用举例)
 
 1. 如图, 一艘船向正北航行, 航行速度的大小为 32.2 n mile/h, 在 $A$ 处看灯塔 $S$ 在船的北偏东 $20^\circ$ 的方向上. 30 min 后, 船航行到 $B$ 处, 在 $B$ 处看灯塔在船的北偏东 $65^\circ$ 的方向上. 已知距离此灯塔 6.5 n mile 以外的海区为航行安全区域, 这艘船可以继续沿正北方向航行吗?
 (图: 北向箭头, $B$ 在 $A$ 正北方向, 灯塔 $S$ 在右侧, $\angle{}SAB=20^\circ$, $\angle{}SBA=180^\circ-65^\circ$)
 
-2. 如下页图, 在山脚 $A$ 测得山顶 $P$ 的仰角为 $\alpha$, 沿倾斜角为 $\beta$ 的斜坡向上走 $a$ m 到达 $B$ 处, 在 $B$ 处测得山顶 $P$ 的仰角为 $\gamma$. 求证: 山高 $h=\frac{a\sin\alpha\sin(\gamma-\beta)}{\sin(\gamma-\alpha)}$.
+2. 如下页图, 在山脚 $A$ 测得山顶 $P$ 的仰角为 $\alpha$, 沿倾斜角为 $\beta$ 的斜坡向上走 $a$ m 到达 $B$ 处, 在 $B$ 处测得山顶 $P$ 的仰角为 $\gamma$. 求证: 山高 $h=\fr{a\sin\alpha\sin(\gamma-\beta)}{\sin(\gamma-\alpha)}$.
 (图: 山坡剖面, $A$ 在山脚, 斜坡 $AB$ 与水平线夹角 $\beta$, 山顶 $P$, $Q$ 为 $P$ 在地面的垂足, 图中标出 $\alpha$, $\gamma$)
 
 3. 如下页图, 一艘海轮从 $A$ 出发, 沿北偏东 $75^\circ$ 的方向航行 67.5 n mile 后到达海岛 $B$, 然后从 $B$ 出发, 沿北偏东 $32^\circ$ 的方向航行 54 n mile 后到达海岛 $C$. 如果下次航行直接从 $A$ 出发到达 $C$, 那么这艘船应该沿怎样的方向航行, 需要航行的距离是多少? (角度精确到 $0.1^\circ$, 距离精确到 0.01 n mile)
@@ -52,11 +52,11 @@ $$
 
 复习巩固
 
-1. 若非零向量 $\overrightarrow{AB}$ 与 $\overrightarrow{AC}$ 满足 $(\frac{\overrightarrow{AB}}{\lvert\overrightarrow{AB}\rvert}+\frac{\overrightarrow{AC}}{\lvert\overrightarrow{AC}\rvert})\cdot\overrightarrow{BC}=0$, 且 $\frac{\overrightarrow{AB}}{\lvert\overrightarrow{AB}\rvert}\cdot\frac{\overrightarrow{AC}}{\lvert\overrightarrow{AC}\rvert}=\frac{1}{2}$, 则 $\triangle{}ABC$ 为（  ）.
+1. 若非零向量 $\ov{AB}$ 与 $\ov{AC}$ 满足 $(\fr{\ov{AB}}{\lv\ov{AB}\rv}+\fr{\ov{AC}}{\lv\ov{AC}\rv})\cdot\ov{BC}=0$, 且 $\fr{\ov{AB}}{\lv\ov{AB}\rv}\cdot\fr{\ov{AC}}{\lv\ov{AC}\rv}=\fr{1}{2}$, 则 $\triangle{}ABC$ 为（  ）.
 (A) 三边均不相等的三角形 (B) 直角三角形
 (C) 底边和腰不相等的等腰三角形 (D) 等边三角形
 
-2. 已知 $O$, $N$, $P$ 在 $\triangle{}ABC$ 所在平面内, 满足 $\lvert\overrightarrow{OA}\rvert=\lvert\overrightarrow{OB}\rvert=\lvert\overrightarrow{OC}\rvert$, $\overrightarrow{NA}+\overrightarrow{NB}+\overrightarrow{NC}=0$, 且 $\overrightarrow{PA}\cdot\overrightarrow{PB}=\overrightarrow{PB}\cdot\overrightarrow{PC}=\overrightarrow{PC}\cdot\overrightarrow{PA}$, 则点 $O$, $N$, $P$ 依次是 $\triangle{}ABC$ 的（  ）.
+2. 已知 $O$, $N$, $P$ 在 $\triangle{}ABC$ 所在平面内, 满足 $\lv\ov{OA}\rv=\lv\ov{OB}\rv=\lv\ov{OC}\rv$, $\ov{NA}+\ov{NB}+\ov{NC}=0$, 且 $\ov{PA}\cdot\ov{PB}=\ov{PB}\cdot\ov{PC}=\ov{PC}\cdot\ov{PA}$, 则点 $O$, $N$, $P$ 依次是 $\triangle{}ABC$ 的（  ）.
 (A) 重心, 外心, 垂心 (B) 重心, 外心, 内心
 (C) 外心, 重心, 垂心 (D) 外心, 重心, 内心
 
@@ -86,12 +86,12 @@ $$
 
 综合运用
 
-11. 已知对任意平面向量 $\overrightarrow{AB}=(x,y)$, 把 $\overrightarrow{AB}$ 绕其起点沿逆时针方向旋转 $\theta$ 角得到向量 $\overrightarrow{AP}=(x\cos\theta-y\sin\theta,x\sin\theta+y\cos\theta)$, 叫做把点 $B$ 绕点 $A$ 沿逆时针方向旋转 $\theta$ 角得到点 $P$. 已知平面内点 $A(1,2)$, 点 $B(1+\sqrt{2},2-2\sqrt{2})$, 把点 $B$ 绕点 $A$ 沿顺时针方向旋转 $\frac{\pi}{4}$ 后得到点 $P$, 求点 $P$ 的坐标.
+11. 已知对任意平面向量 $\ov{AB}=(x,y)$, 把 $\ov{AB}$ 绕其起点沿逆时针方向旋转 $\theta$ 角得到向量 $\ov{AP}=(x\cos\theta-y\sin\theta,x\sin\theta+y\cos\theta)$, 叫做把点 $B$ 绕点 $A$ 沿逆时针方向旋转 $\theta$ 角得到点 $P$. 已知平面内点 $A(1,2)$, 点 $B(1+\sqrt{2},2-2\sqrt{2})$, 把点 $B$ 绕点 $A$ 沿顺时针方向旋转 $\fr{\pi}{4}$ 后得到点 $P$, 求点 $P$ 的坐标.
 
 12. 如图, 在 $\triangle{}ABC$ 中, 已知 $AB=2$, $AC=5$, $\angle{}BAC=60^\circ$, $BC$, $AC$ 边上的两条中线 $AM$, $BN$ 相交于点 $P$, 求 $\angle{}MPN$ 的余弦值.
 (图: 三角形 $ABC$, $BC$ 中点 $M$, $AC$ 中点 $N$, 两条中线交于 $P$)
 
-13. 一条河的两岸平行, 河的宽度 $d=500$ m, 一艘船从河岸边的 $A$ 处出发到河对岸. 已知船在静水中的速度 $v_1$ 的大小为 $\lvert{}v_1\rvert=10$ km/h, 水流速度 $v_2$ 的大小为 $\lvert{}v_2\rvert=2$ km/h. 如果要是使船行驶的时间最短, 那么船行驶的距离与合速度的大小的比值必须最小. 此时我们分三种情况讨论:
+13. 一条河的两岸平行, 河的宽度 $d=500$ m, 一艘船从河岸边的 $A$ 处出发到河对岸. 已知船在静水中的速度 $v_1$ 的大小为 $\lv{}v_1\rv=10$ km/h, 水流速度 $v_2$ 的大小为 $\lv{}v_2\rv=2$ km/h. 如果要是使船行驶的时间最短, 那么船行驶的距离与合速度的大小的比值必须最小. 此时我们分三种情况讨论:
 (1) 当船逆流行驶, 与水流成钝角时;
 (2) 当船顺流行驶, 与水流成锐角时;
 (3) 当船垂直于对岸行驶, 与水流成直角时.
@@ -102,15 +102,15 @@ $$
 15. $\triangle{}ABC$ 的三边分别为 $a$, $b$, $c$, 边 $BC$, $CA$, $AB$ 上的中线分别记为 $m_a$, $m_b$, $m_c$, 利用余弦定理证明
 
 $$
-m_a=\frac{1}{2}\sqrt{2(b^2+c^2)-a^2},
+m_a=\fr{1}{2}\sqrt{2(b^2+c^2)-a^2},
 $$
 
 $$
-m_b=\frac{1}{2}\sqrt{2(a^2+c^2)-b^2},
+m_b=\fr{1}{2}\sqrt{2(a^2+c^2)-b^2},
 $$
 
 $$
-m_c=\frac{1}{2}\sqrt{2(a^2+b^2)-c^2}.
+m_c=\fr{1}{2}\sqrt{2(a^2+b^2)-c^2}.
 $$
 
 16. 在 $\triangle{}ABC$ 中, 求证: $c(a\cos{}B-b\cos{}A)=a^2-b^2$.
@@ -120,10 +120,10 @@ $$
 18. 利用第 10 题的结论, 证明三角形的面积公式
 
 $$
-S=\frac{1}{2}a^2\frac{\sin{}B\sin{}C}{\sin{}A}.
+S=\fr{1}{2}a^2\fr{\sin{}B\sin{}C}{\sin{}A}.
 $$
 
 拓广探索
 
-19. 如图, 在 $\square{A}BCD$ 中, 点 $E$, $F$ 分别是 $AD$, $DC$ 边的中点, $BE$, $BF$ 分别与 $AC$ 交于 $R$, $T$ 两点, 你能发现 $AR$, $RT$, $TC$ 之间的关系吗? 用向量方法证明你的结论.
+19. 如图, 在 $\sq{A}BCD$ 中, 点 $E$, $F$ 分别是 $AD$, $DC$ 边的中点, $BE$, $BF$ 分别与 $AC$ 交于 $R$, $T$ 两点, 你能发现 $AR$, $RT$, $TC$ 之间的关系吗? 用向量方法证明你的结论.
 (图: 平行四边形 $ABCD$, $AD$ 中点 $E$, $DC$ 中点 $F$, 对角线 $AC$ 与 $BE$, $BF$ 分别交于 $R$, $T$)

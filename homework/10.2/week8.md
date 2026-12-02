@@ -72,7 +72,7 @@
 12. 一木块如下页图所示, 点 $P$ 在平面 $VAC$ 内, 过点 $P$ 将木块锯开, 使截面平行于直线 $VB$ 和 $AC$, 在木块表面应该怎样画线?
 (图: 三棱锥 $V-ABC$, 面 $VAC$ 内标出点 $P$)
 
-13. 如图, $\alpha\parallel\beta\parallel\gamma$, 直线 $a$ 与 $b$ 分别交 $\alpha$, $\beta$, $\gamma$ 于点 $A$, $B$, $C$ 和点 $D$, $E$, $F$, 求证: $\frac{AB}{BC}=\frac{DE}{EF}$.
+13. 如图, $\alpha\parallel\beta\parallel\gamma$, 直线 $a$ 与 $b$ 分别交 $\alpha$, $\beta$, $\gamma$ 于点 $A$, $B$, $C$ 和点 $D$, $E$, $F$, 求证: $\fr{AB}{BC}=\fr{DE}{EF}$.
 (图: 三个平行平面 $\alpha$, $\beta$, $\gamma$, 直线 $a$ 与 $b$ 斜穿三层, 交点分别为 $A$, $B$, $C$ 与 $D$, $E$, $F$)
 
 拓广探索

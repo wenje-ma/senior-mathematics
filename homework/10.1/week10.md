@@ -3,29 +3,29 @@
 ## 习题 5.4 | 5.4 三角函数的图象与性质
 
 9. 利用正切函数的单调性比较下列各组中两个函数值的大小:
-(1) $\tan(-\frac{\pi}{5})$ 与 $\tan(-\frac{3\pi}{7})$; (2) $\tan1\,519^\circ$ 与 $\tan1\,493^\circ$;
-(3) $\tan6\frac{9}{11}\pi$ 与 $\tan(-5\frac{3}{11}\pi)$; (4) $\tan\frac{7\pi}{8}$ 与 $\tan\frac{\pi}{6}$.
+(1) $\tan(-\fr{\pi}{5})$ 与 $\tan(-\fr{3\pi}{7})$; (2) $\tan1\,519^\circ$ 与 $\tan1\,493^\circ$;
+(3) $\tan6\fr{9}{11}\pi$ 与 $\tan(-5\fr{3}{11}\pi)$; (4) $\tan\fr{7\pi}{8}$ 与 $\tan\fr{\pi}{6}$.
 
 综合运用
 
 10. 求下列函数的值域:
-(1) $y=\sin{}x$, $x\in[\frac{\pi}{4},\frac{5\pi}{4}]$; (2) $y=\cos(x+\frac{\pi}{3})$, $x\in[0,\frac{\pi}{2}]$.
+(1) $y=\sin{}x$, $x\in[\fr{\pi}{4},\fr{5\pi}{4}]$; (2) $y=\cos(x+\fr{\pi}{3})$, $x\in[0,\fr{\pi}{2}]$.
 
 11. 根据正弦函数、余弦函数的图象, 写出使下列不等式成立的 $x$ 的取值集合:
-(1) $\sin{}x\ge\frac{\sqrt{3}}{2}\,(x\in\mathbf{R})$; (2) $\sqrt{2}+2\cos{}x\ge0\,(x\in\mathbf{R})$.
+(1) $\sin{}x\ge\fr{\sqrt{3}}{2}\,(x\in\mathbf{R})$; (2) $\sqrt{2}+2\cos{}x\ge0\,(x\in\mathbf{R})$.
 
-12. 下列四个函数中, 以 $\pi$ 为最小正周期, 且在区间 $(\frac{\pi}{2},\pi)$ 上单调递减的是（  ）.
-(A) $y=\lvert\sin{}x\rvert$ (B) $y=\cos{}x$ (C) $y=\tan{}x$ (D) $y=\cos\frac{x}{2}$
+12. 下列四个函数中, 以 $\pi$ 为最小正周期, 且在区间 $(\fr{\pi}{2},\pi)$ 上单调递减的是（  ）.
+(A) $y=\lv\sin{}x\rv$ (B) $y=\cos{}x$ (C) $y=\tan{}x$ (D) $y=\cos\fr{x}{2}$
 
 13. 若 $x$ 是斜三角形的一个内角, 写出使下列不等式成立的 $x$ 的集合:
 (1) $1+\tan{}x\le0$; (2) $\tan{}x-\sqrt{3}\ge0$.
 
-14. 求函数 $y=-\tan(2x-\frac{3\pi}{4})$ 的单调区间.
+14. 求函数 $y=-\tan(2x-\fr{3\pi}{4})$ 的单调区间.
 
 15. 已知函数 $y=f(x)$ 是定义在 $\mathbf{R}$ 上周期为 2 的奇函数, 若 $f(0.5)=1$, 求 $f(1)$, $f(3.5)$ 的值.
 
-16. 已知函数 $f(x)=\frac{1}{2}\sin(2x-\frac{\pi}{3})$, $x\in\mathbf{R}$,
-(1) 求 $f(x)$ 的最小正周期; (2) 求 $f(x)$ 在区间 $[-\frac{\pi}{4},\frac{\pi}{4}]$ 上的最大值和最小值.
+16. 已知函数 $f(x)=\fr{1}{2}\sin(2x-\fr{\pi}{3})$, $x\in\mathbf{R}$,
+(1) 求 $f(x)$ 的最小正周期; (2) 求 $f(x)$ 在区间 $[-\fr{\pi}{4},\fr{\pi}{4}]$ 上的最大值和最小值.
 
 拓广探索
 
@@ -43,37 +43,37 @@
 1. 利用和 (差) 角公式, 求下列各式的值:
 (1) $\sin15^\circ$; (2) $\cos75^\circ$; (3) $\sin75^\circ$; (4) $\tan15^\circ$.
 
-2. (1) 已知 $\cos\theta=-\frac{3}{5}$, $\theta\in(\frac{\pi}{2},\pi)$, 求 $\sin(\theta+\frac{\pi}{3})$ 的值;
-(2) 已知 $\sin\theta=-\frac{12}{13}$, $\theta$ 是第三象限角, 求 $\cos(\frac{\pi}{6}+\theta)$ 的值;
-(3) 已知 $\tan\alpha=3$, 求 $\tan(\alpha+\frac{\pi}{4})$ 的值.
+2. (1) 已知 $\cos\theta=-\fr{3}{5}$, $\theta\in(\fr{\pi}{2},\pi)$, 求 $\sin(\theta+\fr{\pi}{3})$ 的值;
+(2) 已知 $\sin\theta=-\fr{12}{13}$, $\theta$ 是第三象限角, 求 $\cos(\fr{\pi}{6}+\theta)$ 的值;
+(3) 已知 $\tan\alpha=3$, 求 $\tan(\alpha+\fr{\pi}{4})$ 的值.
 
 3. 求下列各式的值:
 (1) $\sin72^\circ\cos18^\circ+\cos72^\circ\sin18^\circ$; (2) $\cos72^\circ\cos12^\circ+\sin72^\circ\sin12^\circ$;
-(3) $\frac{\tan12^\circ+\tan33^\circ}{1-\tan12^\circ\tan33^\circ}$; (4) $\cos74^\circ\sin14^\circ-\sin74^\circ\cos14^\circ$;
+(3) $\fr{\tan12^\circ+\tan33^\circ}{1-\tan12^\circ\tan33^\circ}$; (4) $\cos74^\circ\sin14^\circ-\sin74^\circ\cos14^\circ$;
 (5) $\sin34^\circ\sin26^\circ-\cos34^\circ\cos26^\circ$; (6) $\sin20^\circ\cos110^\circ+\cos160^\circ\sin70^\circ$.
 
 4. 化简:
-(1) $\frac{1}{2}\cos{}x-\frac{\sqrt{3}}{2}\sin{}x$; (2) $\sqrt{3}\sin{}x+\cos{}x$;
+(1) $\fr{1}{2}\cos{}x-\fr{\sqrt{3}}{2}\sin{}x$; (2) $\sqrt{3}\sin{}x+\cos{}x$;
 (3) $\sqrt{2}(\sin{}x-\cos{}x)$; (4) $\sqrt{2}\cos{}x-\sqrt{6}\sin{}x$.
 
-5. 已知 $\sin(\alpha-\beta)\cos\alpha-\cos(\beta-\alpha)\sin\alpha=\frac{3}{5}$, $\beta$ 是第三象限角, 求 $\sin(\beta+\frac{5\pi}{4})$ 的值.
+5. 已知 $\sin(\alpha-\beta)\cos\alpha-\cos(\beta-\alpha)\sin\alpha=\fr{3}{5}$, $\beta$ 是第三象限角, 求 $\sin(\beta+\fr{5\pi}{4})$ 的值.
 
 ## 练习 | 5.5 三角恒等变换 (二倍角公式)
 
-1. 已知 $\cos\frac{\alpha}{8}=-\frac{4}{5}$, $8\pi<\alpha<12\pi$, 求 $\sin\frac{\alpha}{4}$, $\cos\frac{\alpha}{4}$, $\tan\frac{\alpha}{4}$ 的值.
+1. 已知 $\cos\fr{\alpha}{8}=-\fr{4}{5}$, $8\pi<\alpha<12\pi$, 求 $\sin\fr{\alpha}{4}$, $\cos\fr{\alpha}{4}$, $\tan\fr{\alpha}{4}$ 的值.
 
-2. 已知 $\sin(a-\pi)=\frac{3}{5}$, 求 $\cos2a$ 的值.
+2. 已知 $\sin(a-\pi)=\fr{3}{5}$, 求 $\cos2a$ 的值.
 
-3. 已知 $\sin2a=-\sin{}a$, $a\in(\frac{\pi}{2},\pi)$, 求 $\tan{}a$ 的值.
+3. 已知 $\sin2a=-\sin{}a$, $a\in(\fr{\pi}{2},\pi)$, 求 $\tan{}a$ 的值.
 
-4. 已知 $\tan2a=\frac{1}{3}$, 求 $\tan{}a$ 的值.
+4. 已知 $\tan2a=\fr{1}{3}$, 求 $\tan{}a$ 的值.
 
 5. 求下列各式的值:
-(1) $\sin15^\circ\cos15^\circ$; (2) $\cos^2\frac{\pi}{8}-\sin^2\frac{\pi}{8}$;
-(3) $\frac{\tan22.5^\circ}{1-\tan^22.5^\circ}$; (4) $2\cos^222.5^\circ-1$.
+(1) $\sin15^\circ\cos15^\circ$; (2) $\cos^2\fr{\pi}{8}-\sin^2\fr{\pi}{8}$;
+(3) $\fr{\tan22.5^\circ}{1-\tan^22.5^\circ}$; (4) $2\cos^222.5^\circ-1$.
 
 ## 练习 | 5.5 三角恒等变换 (简单的三角恒等变换)
 
-1. 求证: $\tan\frac{a}{2}=\frac{\sin{}a}{1+\cos{}a}=\frac{1-\cos{}a}{\sin{}a}$.
+1. 求证: $\tan\fr{a}{2}=\fr{\sin{}a}{1+\cos{}a}=\fr{1-\cos{}a}{\sin{}a}$.
 
-2. 已知 $\cos\theta=\frac{1}{3}$, 且 $270^\circ<\theta<360^\circ$, 试求 $\sin\frac{\theta}{2}$ 和 $\cos\frac{\theta}{2}$ 的值.
+2. 已知 $\cos\theta=\fr{1}{3}$, 且 $270^\circ<\theta<360^\circ$, 试求 $\sin\fr{\theta}{2}$ 和 $\cos\fr{\theta}{2}$ 的值.

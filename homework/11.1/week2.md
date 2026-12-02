@@ -6,9 +6,9 @@
 (A) $b+c$, $b$, $b-c$ (B) $a$, $a+b$, $a-b$
 (C) $a+b$, $a-b$, $c$ (D) $a+b$, $a+b+c$, $c$
 
-3. 已知四面体 $OABC$, $M$, $N$ 分别是棱 $OA$, $BC$ 的中点, 且 $\overrightarrow{OA}=a$, $\overrightarrow{OB}=b$, $\overrightarrow{OC}=c$, 用 $a$, $b$, $c$ 表示向量 $\overrightarrow{MN}$.
+3. 已知四面体 $OABC$, $M$, $N$ 分别是棱 $OA$, $BC$ 的中点, 且 $\ov{OA}=a$, $\ov{OB}=b$, $\ov{OC}=c$, 用 $a$, $b$, $c$ 表示向量 $\ov{MN}$.
 
-4. 如图, 在空间平移 $\triangle{}ABC$ 到 $\triangle{}A'B'C'$, 连接对应顶点. 设 $\overrightarrow{AA'}=a$, $\overrightarrow{AB}=b$, $\overrightarrow{AC}=c$, $M$ 是 $BC'$ 的中点, $N$ 是 $B'C'$ 的中点, 用基底 $\{a,b,c\}$ 表示向量 $\overrightarrow{AM}$, $\overrightarrow{AN}$.
+4. 如图, 在空间平移 $\triangle{}ABC$ 到 $\triangle{}A'B'C'$, 连接对应顶点. 设 $\ov{AA'}=a$, $\ov{AB}=b$, $\ov{AC}=c$, $M$ 是 $BC'$ 的中点, $N$ 是 $B'C'$ 的中点, 用基底 $\{a,b,c\}$ 表示向量 $\ov{AM}$, $\ov{AN}$.
 (图: 三棱柱 $ABC-A'B'C'$, $BC'$ 中点 $M$, $B'C'$ 中点 $N$)
 
 综合运用
@@ -21,7 +21,7 @@
 
 拓广探索
 
-7. 如图, 在棱长为 $1$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中, $E$, $F$ 分别为 $DD_1$, $BD$ 的中点, 点 $G$ 在 $CD$ 上, 且 $CG=\frac{1}{4}CD$.
+7. 如图, 在棱长为 $1$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中, $E$, $F$ 分别为 $DD_1$, $BD$ 的中点, 点 $G$ 在 $CD$ 上, 且 $CG=\fr{1}{4}CD$.
 (1) 求证: $EF\perp{}B_1C$; (2) 求 $EF$ 与 $C_1G$ 所成角的余弦值.
 (图: 正方体 $ABCD-A_1B_1C_1D_1$, $DD_1$ 中点 $E$, $BD$ 中点 $F$, $G$ 在 $CD$ 上)
 
@@ -39,10 +39,10 @@ $A(0,2,4)$, $B(1,0,5)$, $C(0,2,0)$, $D(1,3,4)$.
 
 3. 在长方体 $OABC-D'A'B'C'$ 中, $OA=3$, $OC=4$, $OD'=3$, $A'C'$ 与 $B'D'$ 相交于点 $P$, 建立如图所示的空间直角坐标系 $Oxyz$.
 (1) 写出点 $C$, $B'$, $P$ 的坐标;
-(2) 写出向量 $\overrightarrow{BB'}$, $\overrightarrow{A'C'}$ 的坐标.
+(2) 写出向量 $\ov{BB'}$, $\ov{A'C'}$ 的坐标.
 (图: 长方体 $OABC-D'A'B'C'$, $O$ 为原点, $OA$ 沿 $x$ 轴, $OC$ 沿 $y$ 轴, $OD'$ 沿 $z$ 轴, 上底面 $A'C'$ 与 $B'D'$ 交于 $P$)
 
-4. 已知点 $B$ 是点 $A(3,4,5)$ 在坐标平面 $Oxy$ 内的射影, 求 $\lvert\overrightarrow{OB}\rvert$.
+4. 已知点 $B$ 是点 $A(3,4,5)$ 在坐标平面 $Oxy$ 内的射影, 求 $\lv\ov{OB}\rv$.
 
 ## 练习 | 1.3 空间向量及其运算的坐标表示 (空间向量运算的坐标表示)
 
@@ -84,4 +84,4 @@ $A(0,2,4)$, $B(1,0,5)$, $C(0,2,0)$, $D(1,3,4)$.
 
 6. 求证: 以 $A(4,1,9)$, $B(10,-1,6)$, $C(2,4,3)$ 为顶点的三角形是等腰直角三角形.
 
-7. 已知 $A(3,5,-7)$, $B(-2,4,3)$, 求 $\overrightarrow{AB}$, $\overrightarrow{BA}$, 线段 $AB$ 的中点坐标及线段 $AB$ 的长.
+7. 已知 $A(3,5,-7)$, $B(-2,4,3)$, 求 $\ov{AB}$, $\ov{BA}$, 线段 $AB$ 的中点坐标及线段 $AB$ 的长.
