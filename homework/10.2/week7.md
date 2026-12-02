@@ -82,8 +82,8 @@
 复习巩固
 
 1. 画出满足下列条件的图形:
-(1) $a\subset\alpha$, $b\subset\alpha$, $a\cap b=A$, $c\cap\alpha=A$;
-(2) $\alpha\cap\beta=l$, $AB\subset\alpha$, $CD\subset\beta$, $AB\parallel l$, $CD\parallel l$.
+(1) $a\subset\alpha$, $b\subset\alpha$, $a\cap{}b=A$, $c\cap\alpha=A$;
+(2) $\alpha\cap\beta=l$, $AB\subset\alpha$, $CD\subset\beta$, $AB\parallel{}l$, $CD\parallel{}l$.
 
 2. 选择题
 (1) 经过同一直线上的 3 个点的平面（  ）.
@@ -112,7 +112,7 @@
 7. 如图, 三条直线两两平行且不共面, 每两条直线确定一个平面, 一共可以确定几个平面? 如果三条直线相交于一点, 它们最多可以确定几个平面?
 (图: 三根平行直线两两连线围成三角形状; 另一幅三条直线交于一点, 附带截线)
 
-8. 如图, $\triangle ABC$ 在平面 $\alpha$ 外, $AB\cap\alpha=P$, $BC\cap\alpha=Q$, $AC\cap\alpha=R$, 求证: $P$, $Q$, $R$ 三点共线.
+8. 如图, $\triangle{}ABC$ 在平面 $\alpha$ 外, $AB\cap\alpha=P$, $BC\cap\alpha=Q$, $AC\cap\alpha=R$, 求证: $P$, $Q$, $R$ 三点共线.
 (图: 三角形 $ABC$ 与平面 $\alpha$ 相交, 三边交点分别为 $P$, $Q$, $R$)
 
 拓广探索
@@ -133,7 +133,7 @@
 2. 如上页图, 在正方体 $ABCD-A_1B_1C_1D_1$ 中, $E$ 为 $DD_1$ 的中点, 判断 $BD_1$ 与平面 $AEC$ 的位置关系, 并说明理由.
 
 3. 判断下列命题是否正确, 正确的在括号内画 "$\checkmark$", 错误的画 "$\times$".
-(1) 如果直线 $a\parallel b$, 那么 $a$ 平行于经过 $b$ 的任何平面. ( )
+(1) 如果直线 $a\parallel{}b$, 那么 $a$ 平行于经过 $b$ 的任何平面. ( )
 (2) 如果直线 $a$ 和平面 $\alpha$ 满足 $a\parallel\alpha$, 那么 $a$ 与 $\alpha$ 内的任何直线平行. ( )
-(3) 如果直线 $a$, $b$ 和平面 $\alpha$ 满足 $a\parallel\alpha$, $b\parallel\alpha$, 那么 $a\parallel b$. ( )
-(4) 如果直线 $a$, $b$ 和平面 $\alpha$ 满足 $a\parallel b$, $a\parallel\alpha$, $b\not\subset\alpha$, 那么 $b\parallel\alpha$. ( )
+(3) 如果直线 $a$, $b$ 和平面 $\alpha$ 满足 $a\parallel\alpha$, $b\parallel\alpha$, 那么 $a\parallel{}b$. ( )
+(4) 如果直线 $a$, $b$ 和平面 $\alpha$ 满足 $a\parallel{}b$, $a\parallel\alpha$, $b\not\subset\alpha$, 那么 $b\parallel\alpha$. ( )

@@ -12,11 +12,11 @@
 3. 在 1.1.1 节图 1.1-6 中, 用 $\overrightarrow{AB}$, $\overrightarrow{AD}$, $\overrightarrow{AA'}$ 表示 $\overrightarrow{AC'}$, $\overrightarrow{BD'}$ 及 $\overrightarrow{DB'}$.
 
 4. 如图, 已知四面体 $ABCD$, $E$, $F$ 分别是 $BC$, $CD$ 的中点. 化简下列表达式, 并在图中标出化简结果:
-(1) $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}$; (2) $\overrightarrow{AB}+\frac{1}{2}(\overrightarrow{BD}+\overrightarrow{BC})$; (3) $\overrightarrow{AF}-\frac{1}{2}(\overrightarrow{AB}+\overrightarrow{AC})$.
+(1) $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}$; (2) $\overrightarrow{AB}+\frac{1}{2}\left(\overrightarrow{BD}+\overrightarrow{BC}\right)$; (3) $\overrightarrow{AF}-\frac{1}{2}\left(\overrightarrow{AB}+\overrightarrow{AC}\right)$.
 (图: 四面体 $ABCD$, $BC$ 中点 $E$, $CD$ 中点 $F$)
 
 5. 如图, 已知正方体 $ABCD-A'B'C'D'$, $E$, $F$ 分别是上底面 $A'C'$ 和侧面 $CD'$ 的中心. 求下列各式中 $x$, $y$ 的值:
-(1) $\overrightarrow{AC'}=x(\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CC'})$; (2) $\overrightarrow{AE}=\overrightarrow{AA'}+x\overrightarrow{AB}+y\overrightarrow{AD}$; (3) $\overrightarrow{AF}=\overrightarrow{AD}+x\overrightarrow{AB}+y\overrightarrow{AA'}$.
+(1) $\overrightarrow{AC'}=x\left(\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CC'}\right)$; (2) $\overrightarrow{AE}=\overrightarrow{AA'}+x\overrightarrow{AB}+y\overrightarrow{AD}$; (3) $\overrightarrow{AF}=\overrightarrow{AD}+x\overrightarrow{AB}+y\overrightarrow{AA'}$.
 (图: 正方体 $ABCD-A'B'C'D'$, 上底面中心 $E$, 侧面 $CD'$ 中心 $F$)
 
 ## 练习 | 1.1 空间向量及其运算 (空间向量的数量积运算)
@@ -26,15 +26,15 @@
 (图: 正三棱柱 $ABC-A_1B_1C_1$, 连 $AB_1$ 与 $BC_1$)
 
 2. 如图, 正方体 $ABCD-A'B'C'D'$ 的棱长为 $1$, 设 $\overrightarrow{AB}=a$, $\overrightarrow{AD}=b$, $\overrightarrow{AA'}=c$, 求:
-(1) $a\cdot(b+c)$; (2) $a\cdot(a+b+c)$; (3) $(a+b)\cdot(b+c)$.
+(1) $a\cdot\left(b+c\right)$; (2) $a\cdot\left(a+b+c\right)$; (3) $\left(a+b\right)\cdot\left(b+c\right)$.
 (图: 正方体 $ABCD-A'B'C'D'$, 标出 $\overrightarrow{AB}=a$, $\overrightarrow{AD}=b$, $\overrightarrow{AA'}=c$)
 
-3. 如图, 在平行六面体 $ABCD-A'B'C'D'$ 中, $AB=4$, $AD=3$, $AA'=5$, $\angle BAD=90^\circ$, $\angle BAA'=\angle DAA'=60^\circ$. 求:
+3. 如图, 在平行六面体 $ABCD-A'B'C'D'$ 中, $AB=4$, $AD=3$, $AA'=5$, $\angle{}BAD=90^\circ$, $\angle{}BAA'=\angle{}DAA'=60^\circ$. 求:
 (1) $\overrightarrow{AA'}\cdot\overrightarrow{AB}$; (2) $AB'$ 的长; (3) $AC'$ 的长.
 (图: 平行六面体 $ABCD-A'B'C'D'$, 标出棱长与夹角)
 
-4. 如图, 线段 $AB$, $BD$ 在平面 $\alpha$ 内, $BD\perp AB$, $AC\perp\alpha$, 且 $AB=a$, $BD=b$, $AC=c$. 求 $C$, $D$ 两点间的距离.
-(图: 平面 $\alpha$ 内 $A$, $B$, $D$ 三点, $BD\perp AB$, $AC$ 垂直平面 $\alpha$)
+4. 如图, 线段 $AB$, $BD$ 在平面 $\alpha$ 内, $BD\perp{}AB$, $AC\perp\alpha$, 且 $AB=a$, $BD=b$, $AC=c$. 求 $C$, $D$ 两点间的距离.
+(图: 平面 $\alpha$ 内 $A$, $B$, $D$ 三点, $BD\perp{}AB$, $AC$ 垂直平面 $\alpha$)
 
 ## 习题 1.1 | 1.1 空间向量及其运算
 
@@ -48,7 +48,7 @@
 
 2. 如图, 已知平行六面体 $ABCD-A'B'C'D'$, 化简下列表达式, 并在图中标出化简结果:
 (1) $\overrightarrow{AB}+\overrightarrow{BC}$; (2) $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{CC'}$;
-(3) $\overrightarrow{AB}+\overrightarrow{AD}+\frac{1}{2}\overrightarrow{CC'}$; (4) $\frac{1}{3}(\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'})$.
+(3) $\overrightarrow{AB}+\overrightarrow{AD}+\frac{1}{2}\overrightarrow{CC'}$; (4) $\frac{1}{3}\left(\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}\right)$.
 (图: 平行六面体 $ABCD-A'B'C'D'$, 画出体对角线)
 
 3. 证明: 如果向量 $a$, $b$ 共线, 那么向量 $2a+b$ 与 $a$ 共线.
@@ -69,14 +69,14 @@
 (图: 四面体 $ABCD$, 各棱中点 $E$, $F$, $G$, $H$, 四边形 $EFGH$ 标底色)
 
 7. 如图, 正方体 $ABCD-A'B'C'D'$ 的棱长为 $a$.
-(1) 求 $A'B$ 和 $B'C$ 的夹角; (2) 求证: $A'B\perp AC'$.
+(1) 求 $A'B$ 和 $B'C$ 的夹角; (2) 求证: $A'B\perp{}AC'$.
 (图: 正方体 $ABCD-A'B'C'D'$, 连 $A'B$ 与 $B'C$、$AC'$)
 
 8. 用向量方法证明: 在平面内的一条直线, 如果与这个平面的一条斜线在这个平面上的射影垂直, 那么它也与这条斜线垂直 (三垂线定理).
 
 拓广探索
 
-9. 如图, 在四面体 $OABC$ 中, $OA\perp BC$, $OB\perp AC$. 求证: $OC\perp AB$.
+9. 如图, 在四面体 $OABC$ 中, $OA\perp{}BC$, $OB\perp{}AC$. 求证: $OC\perp{}AB$.
 (图: 四面体 $OABC$, 棱 $OA$ 与 $BC$、$OB$ 与 $AC$ 垂直的示意)
 
 10. 如图, 在四面体 $OABC$ 中, $OA=OB$, $CA=CB$, $E$, $F$, $G$, $H$ 分别是 $OA$, $OB$, $BC$, $CA$ 的中点. 求证: 四边形 $EFGH$ 是矩形.
@@ -84,13 +84,13 @@
 
 ## 练习 | 1.2 空间向量基本定理
 
-1. 已知 $\{a, b, c\}$ 是空间的一个基底, 从 $a$, $b$, $c$ 中选哪一个向量, 一定可以与向量 $p=a+b$, $q=a-b$ 构成空间的另一个基底?
+1. 已知 $\left\{a,b,c\right\}$ 是空间的一个基底, 从 $a$, $b$, $c$ 中选哪一个向量, 一定可以与向量 $p=a+b$, $q=a-b$ 构成空间的另一个基底?
 
 2. 已知 $O$, $A$, $B$, $C$ 为空间的四个点, 且向量 $\overrightarrow{OA}$, $\overrightarrow{OB}$, $\overrightarrow{OC}$ 不构成空间的一个基底, 那么点 $O$, $A$, $B$, $C$ 是否共面?
 
 3. 如图, 已知平行六面体 $OABC-O'A'B'C'$, 点 $G$ 是侧面 $BB'C'C$ 的中心, 且 $\overrightarrow{OA}=a$, $\overrightarrow{OC}=b$, $\overrightarrow{OO'}=c$.
-(1) $\{a, b, c\}$ 是否构成空间的一个基底?
-(2) 如果 $\{a, b, c\}$ 构成空间的一个基底, 那么用它表示下列向量: $\overrightarrow{OB'}$, $\overrightarrow{BA'}$, $\overrightarrow{CA'}$, $\overrightarrow{OG}$.
+(1) $\left\{a,b,c\right\}$ 是否构成空间的一个基底?
+(2) 如果 $\left\{a,b,c\right\}$ 构成空间的一个基底, 那么用它表示下列向量: $\overrightarrow{OB'}$, $\overrightarrow{BA'}$, $\overrightarrow{CA'}$, $\overrightarrow{OG}$.
 (图: 平行六面体 $OABC-O'A'B'C'$, 侧面 $BB'C'C$ 中心 $G$)
 
 ## 习题 1.2 | 1.2 空间向量基本定理

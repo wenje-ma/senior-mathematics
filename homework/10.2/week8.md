@@ -2,7 +2,7 @@
 
 ## 练习 | 8.5 空间直线、平面的平行 (直线与平面平行)
 
-4. 如图, $\alpha\cap\beta=a$, $b\subset\alpha$, $c\subset\beta$, $b\parallel c$, 求证 $a\parallel b\parallel c$.
+4. 如图, $\alpha\cap\beta=a$, $b\subset\alpha$, $c\subset\beta$, $b\parallel{}c$, 求证 $a\parallel{}b\parallel{}c$.
 (图: 两个相交平面 $\alpha$, $\beta$, 交线 $a$; $\alpha$ 内有直线 $b$, $\beta$ 内有直线 $c$, 均与交线平行)
 
 ## 练习 | 8.5 空间直线、平面的平行 (平面与平面平行)
@@ -23,7 +23,7 @@
 3. 如图, 在正方体 $ABCD-A_1B_1C_1D_1$ 中, $M$, $N$, $E$, $F$ 分别是棱 $A_1B_1$, $A_1D_1$, $B_1C_1$, $C_1D_1$ 的中点. 求证: 平面 $AMN\parallel$ 平面 $DBEF$.
 (图: 正方体 $ABCD-A_1B_1C_1D_1$, 顶面四边中点 $M$, $N$, $E$, $F$, 截面 $AMN$ 与 $DBEF$ 标为不同底纹)
 
-4. 如图, 平面 $\alpha\parallel\beta$, $\gamma\cap\alpha=a$, $\gamma\cap\beta=b$, $c\subset\beta$, $c\parallel b$. 判断 $c$ 与 $a$, $c$ 与 $\alpha$ 的位置关系, 并说明理由.
+4. 如图, 平面 $\alpha\parallel\beta$, $\gamma\cap\alpha=a$, $\gamma\cap\beta=b$, $c\subset\beta$, $c\parallel{}b$. 判断 $c$ 与 $a$, $c$ 与 $\alpha$ 的位置关系, 并说明理由.
 (图: 平行平面 $\alpha$, $\beta$ 被平面 $\gamma$ 所截, 交线 $a$, $b$; $\beta$ 内还有直线 $c$)
 
 ## 习题 8.5 | 8.5 空间直线、平面的平行
@@ -38,22 +38,22 @@
 (A) 只有一条, 不在平面 $\alpha$ 内 (B) 有无数条, 不一定在 $\alpha$ 内
 (C) 只有一条, 且在平面 $\alpha$ 内 (D) 有无数条, 一定在 $\alpha$ 内
 
-2. 已知平面 $\alpha$, $\beta$ 和直线 $a$, $b$, $c$, 且 $a\parallel b\parallel c$, $a\subset\alpha$, $b\subset\beta$, $c\subset\beta$, 则 $\alpha$ 与 $\beta$ 的位置关系是______.
+2. 已知平面 $\alpha$, $\beta$ 和直线 $a$, $b$, $c$, 且 $a\parallel{}b\parallel{}c$, $a\subset\alpha$, $b\subset\beta$, $c\subset\beta$, 则 $\alpha$ 与 $\beta$ 的位置关系是______.
 
 3. 如图, 在长方体木块 $ABCD-A_1B_1C_1D_1$ 中, 面 $A_1C_1$ 上有一点 $P$, 怎样过点 $P$ 画一条直线与棱 $CD$ 平行?
 (图: 长方体 $ABCD-A_1B_1C_1D_1$, 顶面 $A_1C_1$ 内标出点 $P$; 另一幅长方体 $ABCD-A'B'C'D'$ 中 $E$, $F$ 分别在 $AB$, $BC$ 上)
 
-4. 如图, 在长方体 $ABCD-A'B'C'D'$ 中, $E$, $F$ 分别是 $AB$, $BC$ 的中点, 求证 $EF\parallel A'C'$.
+4. 如图, 在长方体 $ABCD-A'B'C'D'$ 中, $E$, $F$ 分别是 $AB$, $BC$ 的中点, 求证 $EF\parallel{}A'C'$.
 
 5. 如下页图, 在四面体 $D-ABC$ 中, $E$, $F$, $G$ 分别是 $AB$, $BC$, $CD$ 的中点, 求证:
 (1) $BD\parallel$ 平面 $EFG$;
 (2) $AC\parallel$ 平面 $EFG$.
 (图: 四面体 $D-ABC$, 棱 $AB$, $BC$, $CD$ 的中点分别为 $E$, $F$, $G$)
 
-6. 如图, $a$, $b$ 是异面直线, 画出平面 $\alpha$, 使 $a\subset\alpha$, 且 $b\parallel a$, 并说明理由.
+6. 如图, $a$, $b$ 是异面直线, 画出平面 $\alpha$, 使 $a\subset\alpha$, 且 $b\parallel{}a$, 并说明理由.
 (图: 两条异面直线 $a$, $b$)
 
-7. 如图, $\alpha\cap\beta=CD$, $\alpha\cap\gamma=EF$, $\beta\cap\gamma=AB$, $AB\parallel\alpha$, 求证 $CD\parallel EF$.
+7. 如图, $\alpha\cap\beta=CD$, $\alpha\cap\gamma=EF$, $\beta\cap\gamma=AB$, $AB\parallel\alpha$, 求证 $CD\parallel{}EF$.
 (图: 三个平面两两相交, 交线分别为 $CD$, $EF$, $AB$)
 
 8. 如图, 直线 $AA'$, $BB'$, $CC'$ 相交于点 $O$, $AO=A'O$, $BO=B'O$, $CO=C'O$, 求证: 平面 $ABC\parallel$ 平面 $A'B'C'$.
@@ -61,10 +61,10 @@
 
 综合运用
 
-9. 如图, $E$, $E'$ 分别为长方体 $ABCD-A'B'C'D'$ 的棱 $AD$, $A'D'$ 的中点, 求证 $\angle BEC=\angle B'E'C'$.
+9. 如图, $E$, $E'$ 分别为长方体 $ABCD-A'B'C'D'$ 的棱 $AD$, $A'D'$ 的中点, 求证 $\angle{}BEC=\angle{}B'E'C'$.
 (图: 长方体 $ABCD-A'B'C'D'$, $AD$ 中点 $E$, $A'D'$ 中点 $E'$, 连 $BE$, $CE$, $B'E'$, $C'E'$)
 
-10. 如图, $AB\parallel\alpha$, $AC\parallel BD$, $C\in\alpha$, $D\in\alpha$, 求证 $AC=BD$.
+10. 如图, $AB\parallel\alpha$, $AC\parallel{}BD$, $C\in\alpha$, $D\in\alpha$, 求证 $AC=BD$.
 (图: 平行平面 $\alpha$ 下方, $AB$ 平行于 $\alpha$, $C$, $D$ 在 $\alpha$ 内, $AC$ 与 $BD$ 平行)
 
 11. 已知平面外的两条平行直线中的一条平行于这个平面, 求证: 另一条也平行于这个平面.
@@ -85,7 +85,7 @@
 (2) 没有水的部分始终呈棱柱形;
 (3) 水面 $EFGH$ 所在四边形的面积为定值;
 (4) 棱 $A_1D_1$ 始终与水面所在平面平行;
-(5) 当容器倾斜如图 (3) 所示时, $BE\cdot BF$ 是定值.
+(5) 当容器倾斜如图 (3) 所示时, $BE\cdot{}BF$ 是定值.
 其中所有正确命题的序号是______, 为什么?
 (图: 三幅倾斜状态的长方体容器, 水面 $EFGH$ 依次升高, 图 (3) 中水面过棱 $E$, $F$)
 
@@ -107,7 +107,7 @@
 (2) 直线 $AA'$ 和 $BC'$ 所成的角的大小.
 (图: 长方体 $ABCD-A'B'C'D'$, $AB$ 与 $AD$ 在底面, $AA'$ 为高; 另附正三棱柱 $ABC-A'B'C'$ 图)
 
-4. 如图, 在正三棱柱 $ABC-A'B'C'$ 中, $D$ 为棱 $AC$ 的中点, $AB=BB'=2$, 求证 $BD\perp AC'$.
+4. 如图, 在正三棱柱 $ABC-A'B'C'$ 中, $D$ 为棱 $AC$ 的中点, $AB=BB'=2$, 求证 $BD\perp{}AC'$.
 (图: 正三棱柱 $ABC-A'B'C'$, $AC$ 中点 $D$, 连 $BD$ 与 $AC'$)
 
 ## 练习 | 8.6 空间直线、平面的垂直 (直线与平面垂直的判定)
@@ -117,17 +117,17 @@
 2. 如图, 四棱锥 $S-ABCD$ 的底面是正方形, $SD\perp$ 平面 $ABCD$, 求证: $AC\perp$ 平面 $SDB$.
 (图: 四棱锥 $S-ABCD$, 底面正方形 $ABCD$, 侧棱 $SD$ 垂直底面, 画出底面两条对角线)
 
-3. 如图, 在直四棱柱 $A'B'C'D'-ABCD$ 中, 当底面四边形 $ABCD$ 满足什么条件时, $A'C\perp B'D'$?
+3. 如图, 在直四棱柱 $A'B'C'D'-ABCD$ 中, 当底面四边形 $ABCD$ 满足什么条件时, $A'C\perp{}B'D'$?
 (图: 直四棱柱 $A'B'C'D'-ABCD$, 顶面画出对角线 $A'C$, 底面画出对角线 $B'D'$ 的投影)
 
-4. 过 $\triangle ABC$ 所在平面 $\alpha$ 外一点 $P$, 作 $PO\perp\alpha$, 垂足为 $O$, 连接 $PA$, $PB$, $PC$.
-(1) 若 $PA=PB=PC$, 则点 $O$ 是 $\triangle ABC$ 的______心.
-(2) 若 $PA=PB=PC$, $\angle C=90^\circ$, 则点 $O$ 是 $AB$ 边的______点.
-(3) 若 $PA\perp PB$, $PB\perp PC$, $PC\perp PA$, 垂足都为 $P$, 则点 $O$ 是 $\triangle ABC$ 的______心.
+4. 过 $\triangle{}ABC$ 所在平面 $\alpha$ 外一点 $P$, 作 $PO\perp\alpha$, 垂足为 $O$, 连接 $PA$, $PB$, $PC$.
+(1) 若 $PA=PB=PC$, 则点 $O$ 是 $\triangle{}ABC$ 的______心.
+(2) 若 $PA=PB=PC$, $\angle{}C=90^\circ$, 则点 $O$ 是 $AB$ 边的______点.
+(3) 若 $PA\perp{}PB$, $PB\perp{}PC$, $PC\perp{}PA$, 垂足都为 $P$, 则点 $O$ 是 $\triangle{}ABC$ 的______心.
 
 ## 练习 | 8.6 空间直线、平面的垂直 (直线与平面垂直的性质)
 
-1. 已知直线 $a$, $b$ 和平面 $\alpha$, 且 $a\perp b$, $a\perp\alpha$, 则 $b$ 与 $\alpha$ 的位置关系是______.
+1. 已知直线 $a$, $b$ 和平面 $\alpha$, 且 $a\perp{}b$, $a\perp\alpha$, 则 $b$ 与 $\alpha$ 的位置关系是______.
 
 2. 已知 $A$, $B$ 两点在平面 $\alpha$ 的同侧, 且它们与 $\alpha$ 的距离相等, 求证: 直线 $AB\parallel\alpha$.
 

@@ -7,24 +7,24 @@
 8. 如图, 在正方体 $ABCD-A_1B_1C_1D_1$ 中, $M$, $N$ 分别为棱 $A_1A$ 和 $B_1B$ 的中点, 求 $CM$ 和 $D_1N$ 所成角的余弦值.
 (图: 正方体 $ABCD-A_1B_1C_1D_1$, $A_1A$ 中点 $M$, $B_1B$ 中点 $N$, 连 $CM$ 与 $D_1N$)
 
-9. $\{a, b, c\}$ 是空间的一个单位正交基底, 向量 $p=a+2b+3c$, $\{a+b, a-b, c\}$ 是空间的另一个基底, 用基底 $\{a+b, a-b, c\}$ 表示向量 $p$.
+9. $\left\{a,b,c\right\}$ 是空间的一个单位正交基底, 向量 $p=a+2b+3c$, $\left\{a+b,a-b,c\right\}$ 是空间的另一个基底, 用基底 $\left\{a+b,a-b,c\right\}$ 表示向量 $p$.
 
 ## 练习 | 1.4 空间向量的应用 (用空间向量研究直线、平面的位置关系)
 
 1. 判断下列命题是否正确, 正确的在括号内打 "$\checkmark$", 错误的打 "$\times$".
 (1) 零向量不能作为直线的方向向量和平面的法向量. ( )
-(2) 若 $v$ 是直线 $l$ 的方向向量, 则 $\lambda v$ ($\lambda\in\mathbf{R}$) 也是直线 $l$ 的方向向量. ( )
-(3) 在空间直角坐标系中, $j=(0, 0, 1)$ 是坐标平面 $Oxy$ 的一个法向量. ( )
+(2) 若 $v$ 是直线 $l$ 的方向向量, 则 $\lambda{}v$ ($\lambda\in\mathbf{R}$) 也是直线 $l$ 的方向向量. ( )
+(3) 在空间直角坐标系中, $j=\left(0,0,1\right)$ 是坐标平面 $Oxy$ 的一个法向量. ( )
 
-2. 在平行六面体 $ABCD-A_1B_1C_1D_1$ 中, $\overrightarrow{AB}=a$, $\overrightarrow{AD}=b$, $\overrightarrow{AA_1}=c$, $O$ 是 $BD_1$ 与 $B_1D$ 的交点. 以 $\{a, b, c\}$ 为空间的一个基底, 求直线 $OA$ 的一个方向向量.
+2. 在平行六面体 $ABCD-A_1B_1C_1D_1$ 中, $\overrightarrow{AB}=a$, $\overrightarrow{AD}=b$, $\overrightarrow{AA_1}=c$, $O$ 是 $BD_1$ 与 $B_1D$ 的交点. 以 $\left\{a,b,c\right\}$ 为空间的一个基底, 求直线 $OA$ 的一个方向向量.
 
-3. 在长方体 $ABCD-A_1B_1C_1D_1$ 中, $AB=4$, $BC=3$, $CC_1=2$. 以 $D$ 为原点, 以 $\left\{\frac{1}{3}\overrightarrow{DA}, \frac{1}{4}\overrightarrow{DC}, \frac{1}{2}\overrightarrow{DD_1}\right\}$ 为空间的一个单位正交基底, 建立空间直角坐标系 $Oxyz$, 求平面 $ACD_1$ 的一个法向量.
+3. 在长方体 $ABCD-A_1B_1C_1D_1$ 中, $AB=4$, $BC=3$, $CC_1=2$. 以 $D$ 为原点, 以 $\left\{\frac{1}{3}\overrightarrow{DA},\frac{1}{4}\overrightarrow{DC},\frac{1}{2}\overrightarrow{DD_1}\right\}$ 为空间的一个单位正交基底, 建立空间直角坐标系 $Oxyz$, 求平面 $ACD_1$ 的一个法向量.
 
 ## 练习 | 1.4 空间向量的应用 (用空间向量研究直线、平面的位置关系)
 
 1. 用向量方法证明 "直线与平面平行的判定定理": 若平面外一条直线与此平面内的一条直线平行, 则该直线与此平面平行.
 
-2. 如图, 在四面体 $ABCD$ 中, $E$ 是 $BC$ 的中点. 直线 $AD$ 上是否存在点 $F$, 使得 $AE\parallel CF$?
+2. 如图, 在四面体 $ABCD$ 中, $E$ 是 $BC$ 的中点. 直线 $AD$ 上是否存在点 $F$, 使得 $AE\parallel{}CF$?
 (图: 四面体 $ABCD$, $BC$ 中点 $E$, $AD$ 上点 $F$)
 
 3. 如图, 在正方体 $ABCD-A_1B_1C_1D_1$ 中, $E$, $F$ 分别是面 $AB_1$, 面 $A_1C_1$ 的中心. 求证: $EF\parallel$ 平面 $ACD_1$.
@@ -32,10 +32,10 @@
 
 ## 练习 | 1.4 空间向量的应用 (用空间向量研究直线、平面的位置关系)
 
-1. 已知 $u=(3, a+b, a-b)$ ($a, b\in\mathbf{R}$) 是直线 $l$ 的方向向量, $n=(1, 2, 3)$ 是平面 $\alpha$ 的法向量.
+1. 已知 $u=\left(3,a+b,a-b\right)$ ($a,b\in\mathbf{R}$) 是直线 $l$ 的方向向量, $n=\left(1,2,3\right)$ 是平面 $\alpha$ 的法向量.
 (1) 若 $l\parallel\alpha$, 求 $a$, $b$ 的关系式; (2) 若 $l\perp\alpha$, 求 $a$, $b$ 的值.
 
-2. 已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $1$, 以 $D$ 为原点, $\left\{\overrightarrow{DA}, \overrightarrow{DC}, \overrightarrow{DD_1}\right\}$ 为单位正交基底建立空间直角坐标系. 求证: $A_1C\perp BC_1$.
+2. 已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $1$, 以 $D$ 为原点, $\left\{\overrightarrow{DA},\overrightarrow{DC},\overrightarrow{DD_1}\right\}$ 为单位正交基底建立空间直角坐标系. 求证: $A_1C\perp{}BC_1$.
 (图: 正方体 $ABCD-A_1B_1C_1D_1$, 连 $A_1C$ 与 $BC_1$)
 
 3. 如图, 在长方体 $ABCD-A_1B_1C_1D_1$ 中, $AB=2$, $BC=CC_1=1$, $E$ 是 $CD$ 的中点, $F$ 是 $BC$ 的中点. 求证: 平面 $EAD_1\perp$ 平面 $EFD_1$.
@@ -57,7 +57,7 @@
 
 ## 练习 | 1.4 空间向量的应用 (用空间向量研究距离、夹角问题)
 
-1. 在直三棱柱 $ABC-A_1B_1C_1$ 中, $\angle BCA=90^\circ$, $D_1$, $F_1$ 分别是 $A_1B_1$, $A_1C_1$ 的中点, $BC=CA=CC_1$, 则 $BD_1$ 与 $AF_1$ 所成角的余弦值是（  ）.
+1. 在直三棱柱 $ABC-A_1B_1C_1$ 中, $\angle{}BCA=90^\circ$, $D_1$, $F_1$ 分别是 $A_1B_1$, $A_1C_1$ 的中点, $BC=CA=CC_1$, 则 $BD_1$ 与 $AF_1$ 所成角的余弦值是（  ）.
 (A) $\frac{\sqrt{30}}{10}$ (B) $\frac{1}{2}$ (C) $\frac{\sqrt{30}}{15}$ (D) $\frac{\sqrt{15}}{10}$
 
 2. $PA$, $PB$, $PC$ 是从点 $P$ 出发的三条射线, 每两条射线的夹角均为 $60^\circ$, 那么直线 $PC$ 与平面 $PAB$ 所成角的余弦值是（  ）.
@@ -66,16 +66,16 @@
 3. 如图, 正三棱柱 $ABC-A_1B_1C_1$ 的所有棱长都为 $2$, 求平面 $AA_1B$ 与平面 $A_1BC_1$ 夹角的余弦值.
 (图: 正三棱柱 $ABC-A_1B_1C_1$, 画出平面 $AA_1B$ 与平面 $A_1BC_1$)
 
-4. 如图, $\triangle ABC$ 和 $\triangle DBC$ 所在平面垂直, 且 $AB=BC=BD$, $\angle CBA=\angle DBC=120^\circ$. 求:
+4. 如图, $\triangle{}ABC$ 和 $\triangle{}DBC$ 所在平面垂直, 且 $AB=BC=BD$, $\angle{}CBA=\angle{}DBC=120^\circ$. 求:
 (1) 直线 $AD$ 与直线 $BC$ 所成角的大小;
 (2) 直线 $AD$ 与平面 $BCD$ 所成角的大小;
 (3) 平面 $ABD$ 和平面 $BDC$ 的夹角的余弦值.
-(图: $\triangle ABC$ 与 $\triangle DBC$ 沿 $BC$ 折成直二面角)
+(图: $\triangle{}ABC$ 与 $\triangle{}DBC$ 沿 $BC$ 折成直二面角)
 
 ## 练习 | 1.4 空间向量的应用 (用空间向量研究距离、夹角问题)
 
 1. 如图, 二面角 $\alpha-l-\beta$ 的棱上有两个点 $A$, $B$, 线段 $BD$ 与 $AC$ 分别在这个二面角的两个面内, 并且都垂直于棱 $l$. 若 $AB=4$, $AC=6$, $BD=8$, $CD=2\sqrt{17}$, 求平面 $\alpha$ 与平面 $\beta$ 的夹角.
-(图: 二面角 $\alpha-l-\beta$, 棱上 $A$, $B$, 面 $\alpha$ 内 $AC\perp l$, 面 $\beta$ 内 $BD\perp l$)
+(图: 二面角 $\alpha-l-\beta$, 棱上 $A$, $B$, 面 $\alpha$ 内 $AC\perp{}l$, 面 $\beta$ 内 $BD\perp{}l$)
 
 2. 如图, 在三棱锥 $A-BCD$ 中, $AB=AC=BD=CD=3$, $AD=BC=2$, $M$, $N$ 分别是 $AD$, $BC$ 的中点. 求异面直线 $AN$, $CM$ 所成角的余弦值.
 (图: 三棱锥 $A-BCD$, $AD$ 中点 $M$, $BC$ 中点 $N$)
@@ -90,6 +90,6 @@
 1. 如图, 在三棱锥 $A-BCD$ 中, $E$ 是 $CD$ 的中点, 点 $F$ 在 $AE$ 上, 且 $EF=2FA$. 设 $\overrightarrow{BC}=a$, $\overrightarrow{BD}=b$, $\overrightarrow{BA}=c$, 求直线 $AE$, $BF$ 的方向向量.
 (图: 三棱锥 $A-BCD$, $CD$ 中点 $E$, $AE$ 上点 $F$)
 
-2. 如图, 在直三棱柱 $ABC-A_1B_1C_1$ 中, $AB\perp AC$, $AB=AC=1$, $AA_1=2$. 以 $A$ 为原点, 建立如图所示空间直角坐标系.
+2. 如图, 在直三棱柱 $ABC-A_1B_1C_1$ 中, $AB\perp{}AC$, $AB=AC=1$, $AA_1=2$. 以 $A$ 为原点, 建立如图所示空间直角坐标系.
 (1) 求平面 $BCC_1B_1$ 的法向量; (2) 求平面 $A_1BC$ 的法向量.
 (图: 直三棱柱 $ABC-A_1B_1C_1$, $A$ 为原点建系, $AB$ 沿 $x$ 轴, $AC$ 沿 $y$ 轴, $AA_1$ 沿 $z$ 轴)

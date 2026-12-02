@@ -10,11 +10,11 @@
 (图: 木块直角处放置曲尺, 曲尺两臂分别贴合两面)
 
 2. 已知直线 $a$, $b$ 与平面 $\alpha$, $\beta$, $\gamma$, 能使 $\alpha\perp\beta$ 的充分条件是（  ）.
-(A) $\alpha\perp\gamma$, $\beta\perp\gamma$ (B) $a\cap\beta=a$, $b\perp a$, $b\subset\beta$
+(A) $\alpha\perp\gamma$, $\beta\perp\gamma$ (B) $a\cap\beta=a$, $b\perp{}a$, $b\subset\beta$
 (C) $a\parallel\beta$, $a\parallel\alpha$ (D) $a\parallel\alpha$, $a\perp\beta$
 
-3. 如图, $AB\perp$ 平面 $BCD$, $BC\perp CD$, 你能发现哪些平面互相垂直? 为什么?
-(图: 三棱锥 $A-BCD$, $AB$ 垂直底面 $BCD$, 底面 $BC\perp CD$; 另一幅正三棱柱 $ABC-A'B'C'$ 中截面 $BDC'$ 标底纹)
+3. 如图, $AB\perp$ 平面 $BCD$, $BC\perp{}CD$, 你能发现哪些平面互相垂直? 为什么?
+(图: 三棱锥 $A-BCD$, $AB$ 垂直底面 $BCD$, 底面 $BC\perp{}CD$; 另一幅正三棱柱 $ABC-A'B'C'$ 中截面 $BDC'$ 标底纹)
 
 4. 如图, 在正三棱柱 $ABC-A'B'C'$ 中, $D$ 为棱 $AC$ 的中点. 求证: 平面 $BDC'\perp$ 平面 $ACC'A'$.
 (图: 正三棱柱 $ABC-A'B'C'$, $AC$ 中点 $D$, 截面 $BDC'$ 标蓝)
@@ -37,17 +37,17 @@
 (A) 充分不必要条件 (B) 必要不充分条件
 (C) 充要条件 (D) 既不充分也不必要条件
 
-4. 已知平面 $\alpha$, $\beta$, 直线 $a$, 且 $\alpha\perp\beta$, $\alpha\cap\beta=AB$, $a\parallel\alpha$, $a\perp AB$, 判断直线 $a$ 与平面 $\beta$ 的位置关系, 并说明理由.
+4. 已知平面 $\alpha$, $\beta$, 直线 $a$, 且 $\alpha\perp\beta$, $\alpha\cap\beta=AB$, $a\parallel\alpha$, $a\perp{}AB$, 判断直线 $a$ 与平面 $\beta$ 的位置关系, 并说明理由.
 
 ## 习题 8.6 | 8.6 空间直线、平面的垂直
 
 复习巩固
 
 1. 选择题
-(1) 若空间中四条不同的直线 $l_1$, $l_2$, $l_3$, $l_4$ 满足 $l_1\perp l_2$, $l_2\perp l_3$, $l_3\perp l_4$, 则下面结论正确的是（  ）.
-(A) $l_1\perp l_4$ (B) $l_1\parallel l_4$
+(1) 若空间中四条不同的直线 $l_1$, $l_2$, $l_3$, $l_4$ 满足 $l_1\perp{}l_2$, $l_2\perp{}l_3$, $l_3\perp{}l_4$, 则下面结论正确的是（  ）.
+(A) $l_1\perp{}l_4$ (B) $l_1\parallel{}l_4$
 (C) $l_1$, $l_4$ 既不垂直也不平行 (D) $l_1$, $l_4$ 的位置关系不确定
-(2) 设 $l$, $m$, $n$ 均为直线, 其中 $m$, $n$ 在平面 $\alpha$ 内, 则 "$l\perp\alpha$" 是 "$l\perp m$ 且 $l\perp n$" 的（  ）.
+(2) 设 $l$, $m$, $n$ 均为直线, 其中 $m$, $n$ 在平面 $\alpha$ 内, 则 "$l\perp\alpha$" 是 "$l\perp{}m$ 且 $l\perp{}n$" 的（  ）.
 (A) 充分不必要条件 (B) 必要不充分条件
 (C) 充要条件 (D) 既不充分也不必要条件
 (3) 直线 $l_1$, $l_2$ 互相平行的一个充分条件是（  ）.
@@ -67,16 +67,16 @@
 (3) 如果平面 $\alpha\perp$ 平面 $\beta$, 平面 $\beta\perp$ 平面 $\gamma$, 那么平面 $\alpha\perp$ 平面 $\gamma$.
 
 4. 如图, 在直三棱柱 $ABC-A_1B_1C_1$ 中, $CA=CB$, $P$ 为 $A_1B$ 的中点, $Q$ 为棱 $C_1C$ 的中点. 求证:
-(1) $PQ\perp AB$; (2) $PQ\perp C_1C$; (3) $PQ\perp A_1B$.
+(1) $PQ\perp{}AB$; (2) $PQ\perp{}C_1C$; (3) $PQ\perp{}A_1B$.
 (图: 直三棱柱 $ABC-A_1B_1C_1$, $A_1B$ 中点 $P$, $C_1C$ 中点 $Q$, 连 $PQ$)
 
-5. 如图, 在三棱锥 $P-ABC$ 中, $CD\perp AB$, 垂足为 $D$, $PO\perp$ 底面 $ABC$, 垂足为 $O$, 且 $O$ 在 $CD$ 上, 求证 $AB\perp PC$.
-(图: 三棱锥 $P-ABC$, 底面 $ABC$ 内 $CD\perp AB$ 于 $D$, $PO$ 垂直底面, $O$ 落在 $CD$ 上)
+5. 如图, 在三棱锥 $P-ABC$ 中, $CD\perp{}AB$, 垂足为 $D$, $PO\perp$ 底面 $ABC$, 垂足为 $O$, 且 $O$ 在 $CD$ 上, 求证 $AB\perp{}PC$.
+(图: 三棱锥 $P-ABC$, 底面 $ABC$ 内 $CD\perp{}AB$ 于 $D$, $PO$ 垂直底面, $O$ 落在 $CD$ 上)
 
 6. 如图, 在正方体 $ABCD-A'B'C'D'$ 中, 平面 $ABC'D'$ 与正方体的各个面所在的平面所成的二面角的大小分别是多少?
 (图: 正方体 $ABCD-A'B'C'D'$, 截面 $ABC'D'$ 标蓝)
 
-7. 如图, 在三棱锥 $V-ABC$ 中, 已知 $\angle VAB=\angle VAC=\angle ABC=90^\circ$, 判断平面 $VAB$ 与平面 $VBC$ 的位置关系, 并说明理由.
+7. 如图, 在三棱锥 $V-ABC$ 中, 已知 $\angle{}VAB=\angle{}VAC=\angle{}ABC=90^\circ$, 判断平面 $VAB$ 与平面 $VBC$ 的位置关系, 并说明理由.
 (图: 三棱锥 $V-ABC$, 棱 $VA$, $AB$, $BC$ 两两垂直的示意)
 
 8. 求证: 如果共点的三条直线两两垂直, 那么它们中每两条直线确定的平面也两两垂直.
@@ -87,7 +87,7 @@
 
 综合运用
 
-11. 如下页图, 在正方体 $ABCD-A_1B_1C_1D_1$ 中, 点 $P$, $Q$ 分别为棱 $AD$, $CC_1$ 的中点. 求证 $A_1P\perp BQ$.
+11. 如下页图, 在正方体 $ABCD-A_1B_1C_1D_1$ 中, 点 $P$, $Q$ 分别为棱 $AD$, $CC_1$ 的中点. 求证 $A_1P\perp{}BQ$.
 (图: 正方体 $ABCD-A_1B_1C_1D_1$, $AD$ 中点 $P$, $CC_1$ 中点 $Q$, 连 $A_1P$ 与 $BQ$)
 
 12. 如图, $m$, $n$ 是两条相交直线, $l_1$, $l_2$ 是与 $m$, $n$ 都垂直的两条直线, 且直线 $l$ 与 $l_1$, $l_2$ 都相交, 求证 $\angle1=\angle2$.
@@ -95,7 +95,7 @@
 
 13. 求证: 两条平行直线与同一个平面所成的角相等.
 
-14. 如图, 在棱锥 $V-ABC$ 中, $VO\perp$ 平面 $ABC$, $O\in CD$, $VA=VB$, $AD=BD$, 你能判定 $CD\perp AB$, 以及 $AC=BC$ 吗?
+14. 如图, 在棱锥 $V-ABC$ 中, $VO\perp$ 平面 $ABC$, $O\in{}CD$, $VA=VB$, $AD=BD$, 你能判定 $CD\perp{}AB$, 以及 $AC=BC$ 吗?
 (图: 三棱锥 $V-ABC$, 顶点 $V$, 高 $VO$ 落在底面 $CD$ 上)
 
 15. 如图, 在正方形 $SG_1G_2G_3$ 中, $E$, $F$ 分别是 $G_1G_2$, $G_2G_3$ 的中点, $D$ 是 $EF$ 的中点. 若沿 $SE$, $SF$ 及 $EF$ 把这个正方形折成一个四面体, 使 $G_1$, $G_2$, $G_3$ 三点重合, 重合后的点记为 $G$, 则在四面体 $S-EFG$ 中, 哪些棱与面互相垂直?
@@ -110,10 +110,10 @@
 
 拓广探索
 
-19. 如图, 在直三棱柱 $ABC-A_1B_1C_1$ 中, $\angle ABC=90^\circ$, $AA_1=AB$, 求证 $A_1C\perp AB_1$.
-(图: 直三棱柱 $ABC-A_1B_1C_1$, 底面 $\angle ABC=90^\circ$, 连 $A_1C$ 与 $AB_1$; 另附圆锥 $V-AB$, 底面上标出 $E$, $D$, $O$)
+19. 如图, 在直三棱柱 $ABC-A_1B_1C_1$ 中, $\angle{}ABC=90^\circ$, $AA_1=AB$, 求证 $A_1C\perp{}AB_1$.
+(图: 直三棱柱 $ABC-A_1B_1C_1$, 底面 $\angle{}ABC=90^\circ$, 连 $A_1C$ 与 $AB_1$; 另附圆锥 $V-AB$, 底面上标出 $E$, $D$, $O$)
 
-20. 如上页图, $AB$ 是 $\odot O$ 的直径, 点 $C$ 是 $\odot O$ 上的动点, 过动点 $C$ 的直线 $VC$ 垂直于 $\odot O$ 所在平面, $D$, $E$ 分别是 $VA$, $VC$ 的中点. 判断直线 $DE$ 与平面 $VBC$ 的位置关系, 并说明理由.
+20. 如上页图, $AB$ 是 $\odot{}O$ 的直径, 点 $C$ 是 $\odot{}O$ 上的动点, 过动点 $C$ 的直线 $VC$ 垂直于 $\odot{}O$ 所在平面, $D$, $E$ 分别是 $VA$, $VC$ 的中点. 判断直线 $DE$ 与平面 $VBC$ 的位置关系, 并说明理由.
 
 21. 如图, 在四棱锥 $P-ABCD$ 中, 底面 $ABCD$ 为正方形, $PA\perp$ 底面 $ABCD$, $PA=AB$, $E$ 为线段 $PB$ 的中点, $F$ 为线段 $BC$ 上的动点. 平面 $AEF$ 与平面 $PBC$ 是否互相垂直? 如果垂直, 请证明; 如果不垂直, 请说明理由.
 (图: 四棱锥 $P-ABCD$, 底面正方形, $PB$ 中点 $E$, $BC$ 上动点 $F$, 截面 $AEF$ 标出)
@@ -121,4 +121,5 @@
 ## 练习 | 9.1 随机抽样 (分层随机抽样)
 
 1. 数据 $x_1$, $x_2$, $\cdots$, $x_m$ 的平均数为 $\overline{x}$, 数据 $y_1$, $y_2$, $\cdots$, $y_n$ 的平均数为 $\overline{y}$, 证明:
+
 $$\frac{\sum_{i=1}^{m}x_i+\sum_{i=1}^{n}y_i}{m+n}=\frac{m}{m+n}\overline{x}+\frac{n}{m+n}\overline{y}.$$

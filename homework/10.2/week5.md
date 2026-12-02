@@ -3,12 +3,12 @@
 ## 习题 7.2 | 7.2 复数的四则运算
 
 3. 计算:
-(1) $(-8-7\mathrm{i})(-3\mathrm{i})$; (2) $(4-3\mathrm{i})(-5-4\mathrm{i})$;
-(3) $\left(-\frac{1}{2}+\frac{\sqrt{3}}{2}\mathrm{i}\right)(1+\mathrm{i})$; (4) $\left(\frac{\sqrt{3}}{2}\mathrm{i}-\frac{1}{2}\right)\left(-\frac{1}{2}+\frac{\sqrt{3}}{2}\mathrm{i}\right)$;
-(5) $(1+\mathrm{i})(1-\mathrm{i})+(-1+\mathrm{i})$.
+(1) $\left(-8-7\mathrm{i}\right)\left(-3\mathrm{i}\right)$; (2) $\left(4-3\mathrm{i}\right)\left(-5-4\mathrm{i}\right)$;
+(3) $\left(-\frac{1}{2}+\frac{\sqrt{3}}{2}\mathrm{i}\right)\left(1+\mathrm{i}\right)$; (4) $\left(\frac{\sqrt{3}}{2}\mathrm{i}-\frac{1}{2}\right)\left(-\frac{1}{2}+\frac{\sqrt{3}}{2}\mathrm{i}\right)$;
+(5) $\left(1+\mathrm{i}\right)\left(1-\mathrm{i}\right)+\left(-1+\mathrm{i}\right)$.
 
 4. 计算:
-(1) $\frac{2\mathrm{i}}{2-\mathrm{i}}$; (2) $\frac{2+\mathrm{i}}{7+4\mathrm{i}}$; (3) $\frac{1}{(2-\mathrm{i})^2}$; (4) $\frac{5(4+\mathrm{i})^2}{\mathrm{i}(2+\mathrm{i})}$.
+(1) $\frac{2\mathrm{i}}{2-\mathrm{i}}$; (2) $\frac{2+\mathrm{i}}{7+4\mathrm{i}}$; (3) $\frac{1}{\left(2-\mathrm{i}\right)^2}$; (4) $\frac{5\left(4+\mathrm{i}\right)^2}{\mathrm{i}\left(2+\mathrm{i}\right)}$.
 
 综合运用
 
@@ -21,10 +21,10 @@
 
 拓广探索
 
-8. 利用公式 $a^2+b^2=(a+b\mathrm{i})(a-b\mathrm{i})$, 把下列各式分解成一次因式的积:
+8. 利用公式 $a^2+b^2=\left(a+b\mathrm{i}\right)\left(a-b\mathrm{i}\right)$, 把下列各式分解成一次因式的积:
 (1) $x^2+4$; (2) $a^4-b^4$.
 
-9. 若 $z=x+y\mathrm{i}\,(x,y\in\mathbf{R})$, 则复平面内满足 $|z-(2+\mathrm{i})|=3$ 的点 $Z$ 的集合是什么图形?
+9. 若 $z=x+y\mathrm{i}\,\left(x,y\in\mathbf{R}\right)$, 则复平面内满足 $\left|z-\left(2+\mathrm{i}\right)\right|=3$ 的点 $Z$ 的集合是什么图形?
 
 10. 使用信息技术手段进行试验: 尝试在复数集中对实系数多项式进行因式分解, 观察并记录所发现的规律.
 
@@ -84,9 +84,10 @@
 
 5. (1) 求证 $\frac{1}{\cos\theta+\mathrm{i}\sin\theta}=\cos\theta-\mathrm{i}\sin\theta$;
 (2) 写出下列复数 $z$ 的倒数 $\frac{1}{z}$ 的模与辐角:
-\[
-z=4\left(\cos\frac{\pi}{12}+\mathrm{i}\sin\frac{\pi}{12}\right),\quad z=\cos\frac{\pi}{6}-\mathrm{i}\sin\frac{\pi}{6},\quad z=\frac{\sqrt{2}}{2}(1-\mathrm{i}).
-\]
+
+$$
+z=4\left(\cos\frac{\pi}{12}+\mathrm{i}\sin\frac{\pi}{12}\right),\quad{}z=\cos\frac{\pi}{6}-\mathrm{i}\sin\frac{\pi}{6},\quad{}z=\frac{\sqrt{2}}{2}\left(1-\mathrm{i}\right).
+$$
 
 6. 求证:
 (1) $\left(\cos75^\circ+\mathrm{i}\sin75^\circ\right)\left(\cos15^\circ+\mathrm{i}\sin15^\circ\right)=\mathrm{i}$;
@@ -100,13 +101,15 @@ z=4\left(\cos\frac{\pi}{12}+\mathrm{i}\sin\frac{\pi}{12}\right),\quad z=\cos\fra
 
 拓广探索
 
-9. 如下页图, 复平面内的 $\triangle ABC$ 是等边三角形, 它的两个顶点 $A$, $B$ 的坐标分别为 $(1,0)$, $(2,1)$, 求点 $C$ 的坐标.
-(图: 复平面内等边三角形 $ABC$, $A$ 在 $(1,0)$, $B$ 在 $(2,1)$)
+9. 如下页图, 复平面内的 $\triangle{}ABC$ 是等边三角形, 它的两个顶点 $A$, $B$ 的坐标分别为 $\left(1,0\right)$, $\left(2,1\right)$, 求点 $C$ 的坐标.
+(图: 复平面内等边三角形 $ABC$, $A$ 在 $\left(1,0\right)$, $B$ 在 $\left(2,1\right)$)
 
 10. 如下页图, 已知平面内并列的三个全等的正方形, 利用复数证明
-\[
+
+$$
 \angle1+\angle2+\angle3=\frac{\pi}{2}.
-\]
+$$
+
 (图: 三个并排全等正方形, 底边上依次标出三个角 $\angle1$, $\angle2$, $\angle3$)
 
 ## 练习 | 8.1 基本立体图形 (棱柱、棱锥、棱台)
