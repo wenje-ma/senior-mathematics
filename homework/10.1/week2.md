@@ -2,20 +2,20 @@
 
 ## 习题 1.3 | 1.3 集合的基本运算
 
-2. 设 $A=\{x\mid x$ 是小于 $9$ 的正整数$\}$, $B=\{1,2,3\}$, $C=\{3,4,5,6\}$. 求 $A\cap B$, $A\cap C$, $A\cap(B\cup C)$, $A\cup(B\cap C)$.
+2. 设 $A=\{x\mid{}x$ 是小于 $9$ 的正整数$\}$, $B=\{1,2,3\}$, $C=\{3,4,5,6\}$. 求 $A\cap{}B$, $A\cap{}C$, $A\cap(B\cup{}C)$, $A\cup(B\cap{}C)$.
 
-3. 学校开运动会, 设 $A=\{x\mid x$ 是参加 $100\,\mathrm{m}$ 跑的同学$\}$, $B=\{x\mid x$ 是参加 $200\,\mathrm{m}$ 跑的同学$\}$, $C=\{x\mid x$ 是参加 $400\,\mathrm{m}$ 跑的同学$\}$, 学校规定, 每个参加上述比赛的同学最多只能参加两项比赛, 请你用集合的运算说明这项规定, 并解释以下集合运算的含义:
-(1) $A\cup B$; (2) $A\cap C$.
+3. 学校开运动会, 设 $A=\{x\mid{}x$ 是参加 $100\,\mathrm{m}$ 跑的同学$\}$, $B=\{x\mid{}x$ 是参加 $200\,\mathrm{m}$ 跑的同学$\}$, $C=\{x\mid{}x$ 是参加 $400\,\mathrm{m}$ 跑的同学$\}$, 学校规定, 每个参加上述比赛的同学最多只能参加两项比赛, 请你用集合的运算说明这项规定, 并解释以下集合运算的含义:
+(1) $A\cup{}B$; (2) $A\cap{}C$.
 
 综合运用
 
-4. 已知集合 $A=\{x\mid 3\le x<7\}$, $B=\{x\mid 2<x<10\}$, 求 $\complement_\mathbf{R}(A\cup B)$, $\complement_\mathbf{R}(A\cap B)$, $(\complement_\mathbf{R} A)\cap B$, $A\cup(\complement_\mathbf{R} B)$.
+4. 已知集合 $A=\{x\mid3\le{}x<7\}$, $B=\{x\mid2<{}x<10\}$, 求 $\complement_\mathbf{R}(A\cup{}B)$, $\complement_\mathbf{R}(A\cap{}B)$, $(\complement_\mathbf{R}A)\cap{}B$, $A\cup(\complement_\mathbf{R}B)$.
 
-5. 设集合 $A=\{x\mid (x-3)(x-a)=0, a\in\mathbf{R}\}$, $B=\{x\mid (x-4)(x-1)=0\}$, 求 $A\cup B$, $A\cap B$.
+5. 设集合 $A=\{x\mid(x-3)(x-a)=0,a\in\mathbf{R}\}$, $B=\{x\mid(x-4)(x-1)=0\}$, 求 $A\cup{}B$, $A\cap{}B$.
 
 拓广探索
 
-6. 已知全集 $U=A\cup B=\{x\in\mathbf{N}\mid 0\le x\le10\}$, $A\cap(\complement_U B)=\{1,3,5,7\}$, 试求集合 $B$.
+6. 已知全集 $U=A\cup{}B=\{x\in\mathbf{N}\mid0\le{}x\le10\}$, $A\cap(\complement_UB)=\{1,3,5,7\}$, 试求集合 $B$.
 
 ## 练习 | 4.1 指数 (4.1.1 根式与分数指数幂)
 
@@ -48,11 +48,13 @@
 
 2. 选择题
 (1) 设 $a>0$, 则下列运算中正确的是（  ）.
-(A) $a^{\frac{2}{3}}a^{\frac{3}{2}}=a$ (B) $a\div a^{\frac{2}{3}}=a^{\frac{2}{3}}$ (C) $a^{\frac{2}{3}}a^{-\frac{2}{3}}=0$ (D) $(a^{\frac{1}{2}})^3=a$
+(A) $a^{\frac{2}{3}}a^{\frac{3}{2}}=a$ (B) $a\div{}a^{\frac{2}{3}}=a^{\frac{2}{3}}$ (C) $a^{\frac{2}{3}}a^{-\frac{2}{3}}=0$ (D) $(a^{\frac{1}{2}})^3=a$
 (2) 设 $a>0$, $m$, $n$ 是正整数, 且 $n>1$, 则下列各式
+
 \[
-a^{\frac{m}{n}}=\sqrt[n]{a^m},\quad a^0=1,\quad a^{-\frac{m}{n}}=\frac{1}{\sqrt[n]{a^m}},
+a^{\frac{m}{n}}=\sqrt[n]{a^m},\quad{}a^0=1,\quad{}a^{-\frac{m}{n}}=\frac{1}{\sqrt[n]{a^m}},
 \]
+
 正确的个数是（  ）.
 (A) 3 (B) 2 (C) 1 (D) 0
 
@@ -64,12 +66,12 @@ a^{\frac{m}{n}}=\sqrt[n]{a^m},\quad a^0=1,\quad a^{-\frac{m}{n}}=\frac{1}{\sqrt[
 (1) $\sqrt{\frac{b^3}{a}\sqrt{\frac{a}{b^5}}}$; (2) $\sqrt{a\sqrt[3]{a\sqrt{a}}}$; (3) $\frac{\sqrt{m\sqrt[3]{m\sqrt{m}}}}{(\sqrt[6]{m})^5}m^{\frac{1}{4}}$.
 
 5. 计算下列各式 (式中字母均为正数):
-(1) $a^{\frac{1}{3}}a^{\frac{3}{4}}a^{\frac{7}{12}}$; (2) $a^{\frac{1}{3}}a^{\frac{3}{4}}\div a^{\frac{5}{6}}$.
+(1) $a^{\frac{1}{3}}a^{\frac{3}{4}}a^{\frac{7}{12}}$; (2) $a^{\frac{1}{3}}a^{\frac{3}{4}}\div{}a^{\frac{5}{6}}$.
 (3) $(x^{\frac{1}{2}}y^{-\frac{1}{3}})^{12}$; (4) $4a^{\frac{2}{3}}b^{-\frac{1}{3}}\div(-\frac{2}{3}a^{-\frac{1}{3}}b^{-\frac{1}{3}})$.
 
 综合运用
 
-6. 如果在某种细菌培养过程中, 细菌每 $10\ \mathrm{min}$ 分裂 1 次 (1 个分裂成 2 个), 那么经过 $1\ \mathrm{h}$, 1 个这种细菌可以分裂成______个.
+6. 如果在某种细菌培养过程中, 细菌每 $10\,\mathrm{min}$ 分裂 1 次 (1 个分裂成 2 个), 那么经过 $1\,\mathrm{h}$, 1 个这种细菌可以分裂成______个.
 
 7. (1) 已知 $10^m=2$, $10^n=3$, 求 $10^{\frac{3m-2n}{2}}$ 的值;
 (2) 已知 $a^{2x}=3$, 求 $\frac{a^{3x}+a^{-3x}}{a^x+a^{-x}}$ 的值.
