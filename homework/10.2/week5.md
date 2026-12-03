@@ -3,101 +3,101 @@
 ## 习题 7.2 | 7.2 复数的四则运算
 
 3. 计算:
-(1) $(-8-7\rm{i})(-3\rm{i})$; (2) $(4-3\rm{i})(-5-4\rm{i})$;
-(3) $(-\fr{1}{2}+\fr{\sqrt{3}}{2}\rm{i})(1+\rm{i})$; (4) $(\fr{\sqrt{3}}{2}\rm{i}-\fr{1}{2})(-\fr{1}{2}+\fr{\sqrt{3}}{2}\rm{i})$;
-(5) $(1+\rm{i})(1-\rm{i})+(-1+\rm{i})$.
+(1) $(-8-7\mathrm{i})(-3\mathrm{i})$; (2) $(4-3\mathrm{i})(-5-4\mathrm{i})$;
+(3) $(-\frac{1}{2}+\frac{\sqrt{3}}{2}\mathrm{i})(1+\mathrm{i})$; (4) $(\frac{\sqrt{3}}{2}\mathrm{i}-\frac{1}{2})(-\frac{1}{2}+\frac{\sqrt{3}}{2}\mathrm{i})$;
+(5) $(1+\mathrm{i})(1-\mathrm{i})+(-1+\mathrm{i})$.
 
 4. 计算:
-(1) $\fr{2\rm{i}}{2-\rm{i}}$; (2) $\fr{2+\rm{i}}{7+4\rm{i}}$; (3) $\fr{1}{(2-\rm{i})^2}$; (4) $\fr{5(4+\rm{i})^2}{\rm{i}(2+\rm{i})}$.
+(1) $\frac{2\mathrm{i}}{2-\mathrm{i}}$; (2) $\frac{2+\mathrm{i}}{7+4\mathrm{i}}$; (3) $\frac{1}{(2-\mathrm{i})^2}$; (4) $\frac{5(4+\mathrm{i})^2}{\mathrm{i}(2+\mathrm{i})}$.
 
 综合运用
 
-5. 四边形 $ABCD$ 是复平面内的平行四边形, $A$, $B$, $C$ 三点对应的复数分别是 $1+3\rm{i}$, $-\rm{i}$, $2+\rm{i}$, 求点 $D$ 对应的复数.
+5. 四边形 $ABCD$ 是复平面内的平行四边形, $A$, $B$, $C$ 三点对应的复数分别是 $1+3\mathrm{i}$, $-\mathrm{i}$, $2+\mathrm{i}$, 求点 $D$ 对应的复数.
 
 6. 在复数范围内解下列方程:
 (1) $x^2+4x+5=0$; (2) $2x^2-3x+4=0$.
 
-7. 已知 $2\rm{i}-3$ 是关于 $x$ 的方程 $2x^2+px+q=0$ 的一个根, 求实数 $p$, $q$ 的值.
+7. 已知 $2\mathrm{i}-3$ 是关于 $x$ 的方程 $2x^2+px+q=0$ 的一个根, 求实数 $p$, $q$ 的值.
 
 拓广探索
 
-8. 利用公式 $a^2+b^2=(a+b\rm{i})(a-b\rm{i})$, 把下列各式分解成一次因式的积:
+8. 利用公式 $a^2+b^2=(a+b\mathrm{i})(a-b\mathrm{i})$, 把下列各式分解成一次因式的积:
 (1) $x^2+4$; (2) $a^4-b^4$.
 
-9. 若 $z=x+y\rm{i}\,(x,y\in\mathbf{R})$, 则复平面内满足 $\lv{}z-(2+\rm{i})\rv=3$ 的点 $Z$ 的集合是什么图形?
+9. 若 $z=x+y\mathrm{i}\,(x,y\in\mathbf{R})$, 则复平面内满足 $\lvert{}z-(2+\mathrm{i})\rvert=3$ 的点 $Z$ 的集合是什么图形?
 
 10. 使用信息技术手段进行试验: 尝试在复数集中对实系数多项式进行因式分解, 观察并记录所发现的规律.
 
 ## 练习 | 7.3 复数的三角表示 (三角形式)
 
 1. 画出下列复数对应的向量, 并把这些复数表示成三角形式:
-(1) $4$; (2) $-\rm{i}$; (3) $2\sqrt{3}+2\rm{i}$; (4) $-\fr{1}{2}-\fr{\sqrt{3}}{2}\rm{i}$.
+(1) $4$; (2) $-\mathrm{i}$; (3) $2\sqrt{3}+2\mathrm{i}$; (4) $-\frac{1}{2}-\frac{\sqrt{3}}{2}\mathrm{i}$.
 
 2. 下列复数是不是三角形式? 如果不是, 把它们表示成三角形式.
-(1) $\fr{1}{2}(\cos\fr{\pi}{4}-\rm{i}\sin\fr{\pi}{4})$; (2) $-\fr{1}{2}(\cos\fr{\pi}{3}+\rm{i}\sin\fr{\pi}{3})$;
-(3) $\fr{1}{2}(\rm{i}\sin\fr{5\pi}{12}+\rm{i}\cos\fr{5\pi}{12})$; (4) $\cos\fr{7\pi}{5}+\rm{i}\sin\fr{7\pi}{5}$;
-(5) $2(\cos\fr{\pi}{3}+\rm{i}\sin\fr{\pi}{6})$.
+(1) $\frac{1}{2}(\cos\frac{\pi}{4}-\mathrm{i}\sin\frac{\pi}{4})$; (2) $-\frac{1}{2}(\cos\frac{\pi}{3}+\mathrm{i}\sin\frac{\pi}{3})$;
+(3) $\frac{1}{2}(\mathrm{i}\sin\frac{5\pi}{12}+\mathrm{i}\cos\frac{5\pi}{12})$; (4) $\cos\frac{7\pi}{5}+\mathrm{i}\sin\frac{7\pi}{5}$;
+(5) $2(\cos\frac{\pi}{3}+\mathrm{i}\sin\frac{\pi}{6})$.
 
 3. 把下列复数表示成代数形式:
-(1) $6(\cos\fr{3\pi}{2}+\rm{i}\sin\fr{3\pi}{2})$; (2) $2(\cos\fr{5\pi}{3}+\rm{i}\sin\fr{5\pi}{3})$.
+(1) $6(\cos\frac{3\pi}{2}+\mathrm{i}\sin\frac{3\pi}{2})$; (2) $2(\cos\frac{5\pi}{3}+\mathrm{i}\sin\frac{5\pi}{3})$.
 
 ## 练习 | 7.3 复数的三角表示 (乘、除运算的三角表示)
 
 1. 计算:
-(1) $8(\cos\fr{\pi}{6}+\rm{i}\sin\fr{\pi}{6})\times2(\cos\fr{\pi}{4}+\rm{i}\sin\fr{\pi}{4})$;
-(2) $2(\cos\fr{4\pi}{3}+\rm{i}\sin\fr{4\pi}{3})\times4(\cos\fr{5\pi}{6}+\rm{i}\sin\fr{5\pi}{6})$;
-(3) $\sqrt{2}(\cos240^\circ+\rm{i}\sin240^\circ)\times\fr{\sqrt{3}}{2}(\cos60^\circ+\rm{i}\sin60^\circ)$;
-(4) $3(\cos18^\circ+\rm{i}\sin18^\circ)\times2(\cos54^\circ+\rm{i}\sin54^\circ)\times5(\cos108^\circ+\rm{i}\sin108^\circ)$.
+(1) $8(\cos\frac{\pi}{6}+\mathrm{i}\sin\frac{\pi}{6})\times2(\cos\frac{\pi}{4}+\mathrm{i}\sin\frac{\pi}{4})$;
+(2) $2(\cos\frac{4\pi}{3}+\mathrm{i}\sin\frac{4\pi}{3})\times4(\cos\frac{5\pi}{6}+\mathrm{i}\sin\frac{5\pi}{6})$;
+(3) $\sqrt{2}(\cos240^\circ+\mathrm{i}\sin240^\circ)\times\frac{\sqrt{3}}{2}(\cos60^\circ+\mathrm{i}\sin60^\circ)$;
+(4) $3(\cos18^\circ+\mathrm{i}\sin18^\circ)\times2(\cos54^\circ+\mathrm{i}\sin54^\circ)\times5(\cos108^\circ+\mathrm{i}\sin108^\circ)$.
 
 2. 计算:
-(1) $12(\cos\fr{7\pi}{4}+\rm{i}\sin\fr{7\pi}{4})\div[6(\cos\fr{2\pi}{3}+\rm{i}\sin\fr{2\pi}{3})]$;
-(2) $\sqrt{3}(\cos150^\circ+\rm{i}\sin150^\circ)\div[\sqrt{2}(\cos225^\circ+\rm{i}\sin225^\circ)]$;
-(3) $2\div(\cos\fr{\pi}{4}+\rm{i}\sin\fr{\pi}{4})$;
-(4) $-\rm{i}\div[2(\cos120^\circ+\rm{i}\sin120^\circ)]$.
+(1) $12(\cos\frac{7\pi}{4}+\mathrm{i}\sin\frac{7\pi}{4})\div[6(\cos\frac{2\pi}{3}+\mathrm{i}\sin\frac{2\pi}{3})]$;
+(2) $\sqrt{3}(\cos150^\circ+\mathrm{i}\sin150^\circ)\div[\sqrt{2}(\cos225^\circ+\mathrm{i}\sin225^\circ)]$;
+(3) $2\div(\cos\frac{\pi}{4}+\mathrm{i}\sin\frac{\pi}{4})$;
+(4) $-\mathrm{i}\div[2(\cos120^\circ+\mathrm{i}\sin120^\circ)]$.
 
-3. 在复平面内, 把与复数 $3-\sqrt{3}\rm{i}$ 对应的向量绕原点 $O$ 按顺时针方向旋转 $60^\circ$, 求与所得的向量对应的复数 (用代数形式表示).
+3. 在复平面内, 把与复数 $3-\sqrt{3}\mathrm{i}$ 对应的向量绕原点 $O$ 按顺时针方向旋转 $60^\circ$, 求与所得的向量对应的复数 (用代数形式表示).
 
 ## 习题 7.3 | 7.3 复数的三角表示
 
 复习巩固
 
 1. 画出下列复数对应的向量, 并把这些复数表示成三角形式:
-(1) $6$; (2) $1+\rm{i}$; (3) $1-\sqrt{3}\rm{i}$; (4) $-\fr{\sqrt{3}}{2}+\fr{1}{2}\rm{i}$.
+(1) $6$; (2) $1+\mathrm{i}$; (3) $1-\sqrt{3}\mathrm{i}$; (4) $-\frac{\sqrt{3}}{2}+\frac{1}{2}\mathrm{i}$.
 
 2. 把下列复数表示成代数形式:
-(1) $3\sqrt{2}(\cos\fr{\pi}{4}+\rm{i}\sin\fr{\pi}{4})$; (2) $8(\cos\fr{11\pi}{6}+\rm{i}\sin\fr{11\pi}{6})$;
-(3) $9(\cos\pi+\rm{i}\sin\pi)$; (4) $6(\cos\fr{4\pi}{3}+\rm{i}\sin\fr{4\pi}{3})$.
+(1) $3\sqrt{2}(\cos\frac{\pi}{4}+\mathrm{i}\sin\frac{\pi}{4})$; (2) $8(\cos\frac{11\pi}{6}+\mathrm{i}\sin\frac{11\pi}{6})$;
+(3) $9(\cos\pi+\mathrm{i}\sin\pi)$; (4) $6(\cos\frac{4\pi}{3}+\mathrm{i}\sin\frac{4\pi}{3})$.
 
 3. 计算:
-(1) $3(\cos\fr{\pi}{3}+\rm{i}\sin\fr{\pi}{3})\times3(\cos\fr{\pi}{6}+\rm{i}\sin\fr{\pi}{6})$;
-(2) $\sqrt{10}(\cos\fr{\pi}{2}+\rm{i}\sin\fr{\pi}{2})\times\sqrt{2}(\cos\fr{\pi}{4}+\rm{i}\sin\fr{\pi}{4})$;
-(3) $10(\cos\fr{2\pi}{3}+\rm{i}\sin\fr{2\pi}{3})\div[5(\cos\fr{\pi}{3}+\rm{i}\sin\fr{\pi}{3})]$;
-(4) $12(\cos\fr{3\pi}{2}+\rm{i}\sin\fr{3\pi}{2})\div[6(\cos\fr{\pi}{6}+\rm{i}\sin\fr{\pi}{6})]$.
+(1) $3(\cos\frac{\pi}{3}+\mathrm{i}\sin\frac{\pi}{3})\times3(\cos\frac{\pi}{6}+\mathrm{i}\sin\frac{\pi}{6})$;
+(2) $\sqrt{10}(\cos\frac{\pi}{2}+\mathrm{i}\sin\frac{\pi}{2})\times\sqrt{2}(\cos\frac{\pi}{4}+\mathrm{i}\sin\frac{\pi}{4})$;
+(3) $10(\cos\frac{2\pi}{3}+\mathrm{i}\sin\frac{2\pi}{3})\div[5(\cos\frac{\pi}{3}+\mathrm{i}\sin\frac{\pi}{3})]$;
+(4) $12(\cos\frac{3\pi}{2}+\mathrm{i}\sin\frac{3\pi}{2})\div[6(\cos\frac{\pi}{6}+\mathrm{i}\sin\frac{\pi}{6})]$.
 
 4. 计算下列各式, 并作出几何解释:
-(1) $\sqrt{2}(\cos\fr{2\pi}{3}+\rm{i}\sin\fr{2\pi}{3})\times2\sqrt{2}(\cos\fr{\pi}{3}+\rm{i}\sin\fr{\pi}{3})$;
-(2) $2(\cos75^\circ+\rm{i}\sin75^\circ)\times(\fr{1}{2}-\fr{1}{2}\rm{i})$;
-(3) $4(\cos300^\circ+\rm{i}\sin300^\circ)\div[\sqrt{2}(\cos\fr{3\pi}{4}+\rm{i}\sin\fr{3\pi}{4})]$;
-(4) $(-\fr{1}{2}+\fr{\sqrt{3}}{2}\rm{i})\div[2(\cos\fr{\pi}{3}+\rm{i}\sin\fr{\pi}{3})]$.
+(1) $\sqrt{2}(\cos\frac{2\pi}{3}+\mathrm{i}\sin\frac{2\pi}{3})\times2\sqrt{2}(\cos\frac{\pi}{3}+\mathrm{i}\sin\frac{\pi}{3})$;
+(2) $2(\cos75^\circ+\mathrm{i}\sin75^\circ)\times(\frac{1}{2}-\frac{1}{2}\mathrm{i})$;
+(3) $4(\cos300^\circ+\mathrm{i}\sin300^\circ)\div[\sqrt{2}(\cos\frac{3\pi}{4}+\mathrm{i}\sin\frac{3\pi}{4})]$;
+(4) $(-\frac{1}{2}+\frac{\sqrt{3}}{2}\mathrm{i})\div[2(\cos\frac{\pi}{3}+\mathrm{i}\sin\frac{\pi}{3})]$.
 
 综合运用
 
-5. (1) 求证 $\fr{1}{\cos\theta+\rm{i}\sin\theta}=\cos\theta-\rm{i}\sin\theta$;
-(2) 写出下列复数 $z$ 的倒数 $\fr{1}{z}$ 的模与辐角:
+5. (1) 求证 $\frac{1}{\cos\theta+\mathrm{i}\sin\theta}=\cos\theta-\mathrm{i}\sin\theta$;
+(2) 写出下列复数 $z$ 的倒数 $\frac{1}{z}$ 的模与辐角:
 
 $$
-z=4(\cos\fr{\pi}{12}+\rm{i}\sin\fr{\pi}{12}),\quad{}z=\cos\fr{\pi}{6}-\rm{i}\sin\fr{\pi}{6},\quad{}z=\fr{\sqrt{2}}{2}(1-\rm{i}).
+z=4(\cos\frac{\pi}{12}+\mathrm{i}\sin\frac{\pi}{12}),\quad{}z=\cos\frac{\pi}{6}-\mathrm{i}\sin\frac{\pi}{6},\quad{}z=\frac{\sqrt{2}}{2}(1-\mathrm{i}).
 $$
 
 6. 求证:
-(1) $(\cos75^\circ+\rm{i}\sin75^\circ)(\cos15^\circ+\rm{i}\sin15^\circ)=\rm{i}$;
-(2) $(\cos3\theta-\rm{i}\sin3\theta)(\cos2\theta-\rm{i}\sin2\theta)=\cos5\theta-\rm{i}\sin5\theta$.
+(1) $(\cos75^\circ+\mathrm{i}\sin75^\circ)(\cos15^\circ+\mathrm{i}\sin15^\circ)=\mathrm{i}$;
+(2) $(\cos3\theta-\mathrm{i}\sin3\theta)(\cos2\theta-\mathrm{i}\sin2\theta)=\cos5\theta-\mathrm{i}\sin5\theta$.
 
 7. 化简:
-(1) $\fr{(\cos7\theta+\rm{i}\sin7\theta)(\cos2\theta+\rm{i}\sin2\theta)}{(\cos5\theta+\rm{i}\sin5\theta)(\cos3\theta+\rm{i}\sin3\theta)}$;
-(2) $\fr{\cos\varphi-\rm{i}\sin\varphi}{\cos\varphi+\rm{i}\sin\varphi}$.
+(1) $\frac{(\cos7\theta+\mathrm{i}\sin7\theta)(\cos2\theta+\mathrm{i}\sin2\theta)}{(\cos5\theta+\mathrm{i}\sin5\theta)(\cos3\theta+\mathrm{i}\sin3\theta)}$;
+(2) $\frac{\cos\varphi-\mathrm{i}\sin\varphi}{\cos\varphi+\mathrm{i}\sin\varphi}$.
 
-8. 设 $z=\sqrt{3}-\rm{i}$ 对应的向量为 $\ov{OZ}$, 将 $\ov{OZ}$ 绕点 $O$ 按逆时针方向和顺时针方向分别旋转 $45^\circ$ 和 $60^\circ$, 求所得向量对应的复数 (用代数形式表示).
+8. 设 $z=\sqrt{3}-\mathrm{i}$ 对应的向量为 $\overrightarrow{OZ}$, 将 $\overrightarrow{OZ}$ 绕点 $O$ 按逆时针方向和顺时针方向分别旋转 $45^\circ$ 和 $60^\circ$, 求所得向量对应的复数 (用代数形式表示).
 
 拓广探索
 
@@ -107,7 +107,7 @@ $$
 10. 如下页图, 已知平面内并列的三个全等的正方形, 利用复数证明
 
 $$
-\angle1+\angle2+\angle3=\fr{\pi}{2}.
+\angle1+\angle2+\angle3=\frac{\pi}{2}.
 $$
 
 (图: 三个并排全等正方形, 底边上依次标出三个角 $\angle1$, $\angle2$, $\angle3$)
