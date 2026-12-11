@@ -10,11 +10,11 @@
 (3) $\sin{}a\sin\beta=-\frac{1}{2}[\cos(a+\beta)-\cos(a-\beta)]$.
 
 5. 求证:
-(1) $\sin\theta-\sin\varphi=2\cos\frac{\theta+\varphi}{2}\sin\frac{\theta-\varphi}{2}$;
-(2) $\cos\theta+\cos\varphi=2\cos\frac{\theta+\varphi}{2}\cos\frac{\theta-\varphi}{2}$;
-(3) $\cos\theta-\cos\varphi=-2\sin\frac{\theta+\varphi}{2}\sin\frac{\theta-\varphi}{2}$.
+(1) $\sin\theta-\sin\phi=2\cos\frac{\theta+\phi}{2}\sin\frac{\theta-\phi}{2}$;
+(2) $\cos\theta+\cos\phi=2\cos\frac{\theta+\phi}{2}\cos\frac{\theta-\phi}{2}$;
+(3) $\cos\theta-\cos\phi=-2\sin\frac{\theta+\phi}{2}\sin\frac{\theta-\phi}{2}$.
 
-## 练习 | 5.5 三角恒等变换 (函数 $y=A\sin(\omega{}x+\varphi)$ 的化归)
+## 练习 | 5.5 三角恒等变换 (函数 $y=A\sin(\omega{}x+\phi)$ 的化归)
 
 1. 求下列函数的周期, 最大值和最小值:
 (1) $y=5\cos{}x-12\sin{}x$; (2) $y=\cos{}x+2\sin{}x$.
@@ -46,7 +46,7 @@
 
 8. 求证:
 (1) $(\sin2a-\cos2a)^2=1-\sin4a$; (2) $\tan(\frac{x}{2}+\frac{\pi}{4})+\tan(\frac{x}{2}-\frac{\pi}{4})=2\tan{}x$;
-(3) $\frac{1+\sin2\varphi}{\cos\varphi+\sin\varphi}=\cos\varphi+\sin\varphi$; (4) $\frac{1-2\sin{}a\cos{}a}{\cos^2a-\sin^2a}=\frac{1-\tan{}a}{1+\tan{}a}$;
+(3) $\frac{1+\sin2\phi}{\cos\phi+\sin\phi}=\cos\phi+\sin\phi$; (4) $\frac{1-2\sin{}a\cos{}a}{\cos^2a-\sin^2a}=\frac{1-\tan{}a}{1+\tan{}a}$;
 (5) $\frac{1-\cos2\theta}{1+\cos2\theta}=\tan^2\theta$; (6) $\frac{1+\sin2\theta-\cos2\theta}{1+\sin2\theta+\cos2\theta}=\tan\theta$.
 
 9. 已知 $\sin(a+\beta)=\frac{1}{2}$, $\sin(a-\beta)=\frac{1}{3}$, 求证:

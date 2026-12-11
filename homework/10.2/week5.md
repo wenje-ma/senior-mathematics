@@ -24,7 +24,7 @@
 8. 利用公式 $a^2+b^2=(a+bi)(a-bi)$, 把下列各式分解成一次因式的积:
 (1) $x^2+4$; (2) $a^4-b^4$.
 
-9. 若 $z=x+yi\,(x,y\in\mathbf{R})$, 则复平面内满足 $\lvert{}z-(2+i)\rvert=3$ 的点 $Z$ 的集合是什么图形?
+9. 若 $z=x+yi\,(x,y\in\mathbf{R})$, 则复平面内满足 $|z-(2+i)|=3$ 的点 $Z$ 的集合是什么图形?
 
 10. 使用信息技术手段进行试验: 尝试在复数集中对实系数多项式进行因式分解, 观察并记录所发现的规律.
 
@@ -95,7 +95,7 @@ $$
 
 7. 化简:
 (1) $\frac{(\cos7\theta+i\sin7\theta)(\cos2\theta+i\sin2\theta)}{(\cos5\theta+i\sin5\theta)(\cos3\theta+i\sin3\theta)}$;
-(2) $\frac{\cos\varphi-i\sin\varphi}{\cos\varphi+i\sin\varphi}$.
+(2) $\frac{\cos\phi-i\sin\phi}{\cos\phi+i\sin\phi}$.
 
 8. 设 $z=\sqrt{3}-i$ 对应的向量为 $\overrightarrow{OZ}$, 将 $\overrightarrow{OZ}$ 绕点 $O$ 按逆时针方向和顺时针方向分别旋转 $45^\circ$ 和 $60^\circ$, 求所得向量对应的复数 (用代数形式表示).
 

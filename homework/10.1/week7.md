@@ -51,7 +51,7 @@
 
 1. 已知 $\cos\alpha=-\frac{4}{5}$, 且 $\alpha$ 为第三象限角, 求 $\sin\alpha$, $\tan\alpha$ 的值.
 
-2. 已知 $\tan\varphi=-\sqrt{3}$, 求 $\sin\varphi$, $\cos\varphi$ 的值.
+2. 已知 $\tan\phi=-\sqrt{3}$, 求 $\sin\phi$, $\cos\phi$ 的值.
 
 3. 已知 $\sin\theta=0.35$, 求 $\cos\theta$, $\tan\theta$ 的值 (精确到 0.01).
 
